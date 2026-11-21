@@ -829,7 +829,7 @@ html, body { max-width: 100%; overflow-x: hidden; }
 }
 
 
-/* Relationship Play Check - Alignment Checkpoint Tab */
+/* Relationship Play Check - Checkpoint Tab */
 .relationship-play-panel{
   margin-top:12px;
   border:1px solid rgba(216,181,106,.22);
@@ -1467,7 +1467,7 @@ html, body { max-width: 100%; overflow-x: hidden; }
 }
 
 
-/* Relationship Chessboard - Alignment Checkpoint Tab */
+/* Relationship Chessboard - Checkpoint Tab */
 .relationship-chess-panel{
   margin-top:12px;
   border:1px solid rgba(216,181,106,.24);
@@ -2295,7 +2295,7 @@ html, body { max-width: 100%; overflow-x: hidden; }
 }
 
 
-/* Alignment Checkpoint split sections */
+/* Checkpoint split sections */
 .dashboard-subsection-pill{
   margin-top:16px;
   margin-bottom:10px;
@@ -2306,7 +2306,7 @@ html, body { max-width: 100%; overflow-x: hidden; }
 }
 
 
-/* Alignment Checkpoint true split layout */
+/* Checkpoint true split layout */
 .checkpoint-split-wrap{
   display:grid;
   grid-template-columns:1fr;
@@ -3315,7 +3315,7 @@ html, body { max-width: 100%; overflow-x: hidden; }
 .cup-nav-footer .cup-back{margin-bottom:0}
 @media(max-width:700px){.cup-nav-footer{flex-direction:column}.cup-nav-footer .cup-back{width:100%}}
 
-/* The Cup: Relationship Checkpoint */
+/* The Cup: The Relationship Checkpoint */
 .cup-panel{max-width:860px;margin:0 auto;background:linear-gradient(145deg,rgba(216,181,106,.08),rgba(140,108,240,.07));border:1px solid rgba(216,181,106,.24);border-radius:22px;padding:clamp(16px,3vw,28px)}
 .cup-panel h2{font-size:clamp(1.4rem,3.5vw,2rem);line-height:1.16;margin:0 0 18px;color:#f5dfaa}
 .cup-panel h3{font-size:1.13rem;margin:22px 0 10px;color:#f5dfaa}
@@ -3335,7 +3335,7 @@ html, body { max-width: 100%; overflow-x: hidden; }
 .cup-response-body{padding:0 16px 16px;border-top:1px solid rgba(255,255,255,.08)}
 .cup-response-body p{font-size:.96rem;line-height:1.55}
 @media(max-width:650px){.cup-panel{padding:14px}.cup-response summary{padding:11px}.cup-response-title{font-size:.94rem}}
-/* Two direct paths from the Relationship Checkpoint Cup card */
+/* Two direct paths from the The Relationship Checkpoint Cup card */
 .cup-dashboard-card{display:flex;flex-direction:column;cursor:default;min-width:0}
 .cup-dashboard-actions{display:flex;flex-direction:column;gap:9px;margin-top:auto;padding-top:18px}
 .cup-dashboard-action{display:block;width:100%;min-height:43px;padding:10px 12px;text-align:center;font-weight:800;font-size:.91rem;cursor:pointer;border-radius:11px;white-space:normal;line-height:1.2}
@@ -3631,7 +3631,7 @@ html, body { max-width: 100%; overflow-x: hidden; }
   .site-nav-footer .site-nav-tab {width:100%;min-height:54px;padding:14px 16px;font-size:.92rem !important;}
 }
 
-/* Standalone Muscle Testing Prompt Library */
+/* Standalone Prompt Library */
 .prompt-library-landing{border:1px solid rgba(216,181,106,.26);border-radius:24px;background:#121318;padding:clamp(18px,3vw,30px);margin:22px 0}
 .prompt-library-landing h2{margin:0 0 12px;font-size:clamp(1.5rem,3vw,2.1rem);color:#f4f1ea}
 .prompt-library-landing p{color:#d5d0c6;line-height:1.55;margin:0 0 18px}
@@ -3660,7 +3660,7 @@ html, body { max-width: 100%; overflow-x: hidden; }
 [hidden].prompt-view{display:none!important}
 @media(max-width:650px){.prompt-library-wrap{padding:14px}.prompt-answer-row{gap:8px}.prompt-library-button{padding:12px 9px}}
 
-/* Compact, directly accessible Prompt Library, before Relationship Checkpoint */
+/* Compact, directly accessible Prompt Library, before The Relationship Checkpoint */
 #prompt-library-home.prompt-library-landing{margin:0;padding:16px;border-radius:20px;background:rgba(255,255,255,.025);border:1px solid rgba(216,181,106,.18);max-width:none}
 #prompt-library-home .dashboard-subsection-pill{margin:0 0 10px}
 #prompt-library-home .prompt-library-tagline{margin:0 0 12px;color:var(--muted);line-height:1.4;font-size:.96rem}
@@ -3760,7 +3760,7 @@ html, body { max-width: 100%; overflow-x: hidden; }
   #prompt-library-experiences-intro > h2{font-size:1.13rem !important;line-height:1.3 !important;}
 }
 
-/* Two independent groups within the existing Muscle Testing Prompt Library. */
+/* Two independent groups within the existing Prompt Library. */
 .prompt-library-group-list{display:grid;gap:18px;margin-top:16px}
 .prompt-library-group{border:1px solid rgba(216,181,106,.24);border-radius:18px;background:rgba(255,255,255,.025);padding:18px}
 #prompt-library-home .prompt-library-group-title{color:#f5dfaa;font-size:clamp(1.2rem,2.3vw,1.55rem);margin:0 0 7px;line-height:1.22}
@@ -4834,6 +4834,47 @@ html, body { max-width: 100%; overflow-x: hidden; }
   }
 }
 
+
+/* Inward Relationship AM I? — independent, mobile-safe inline drilldowns */
+.relationship-ami-heading{color:#f5dfaa;font-size:1.2rem;margin:26px 0 10px}
+.relationship-ami-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px;align-items:start}
+.relationship-ami-category{min-width:0;border:1px solid rgba(216,181,106,.35);border-radius:15px;background:#17181f;overflow:hidden}
+.relationship-ami-category>summary{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:62px;padding:14px;cursor:pointer;list-style:none;color:#f5dfaa;font-weight:800}
+.relationship-ami-category>summary::-webkit-details-marker,.relationship-ami-tile>summary::-webkit-details-marker{display:none}
+.relationship-ami-category[open]{border-color:#d8b56a}.relationship-ami-category[open]>summary span,.relationship-ami-tile[open]>summary span{transform:rotate(45deg)}
+.relationship-ami-questions{display:grid;grid-template-columns:1fr;gap:9px;padding:12px;border-top:1px solid rgba(216,181,106,.22)}
+.relationship-ami-tile{min-width:0;border:1px solid rgba(216,181,106,.24);border-radius:12px;background:rgba(255,255,255,.035);overflow:hidden;align-self:start}
+.relationship-ami-tile>summary{display:flex;align-items:center;justify-content:space-between;gap:10px;cursor:pointer;list-style:none;padding:13px;color:#fff;min-height:56px}
+.relationship-ami-tile>summary span{color:#f5dfaa;font-size:1.2rem;transition:transform .15s}
+.relationship-ami-tile[open]{border-color:#d8b56a;background:rgba(216,181,106,.075)}
+.relationship-ami-tile-body{padding:12px;border-top:1px solid rgba(216,181,106,.2)}
+.relationship-ami-tile-body p{margin:0 0 12px;color:#d5d0c6;line-height:1.4}
+.relationship-ami-tile-body .relationship-play-prompt{font-size:.9rem}
+.relationship-ami-obstructions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px;align-items:start}
+.relationship-ami-followup{padding:15px;margin-top:22px;border:1px solid rgba(216,181,106,.3);border-radius:14px;background:rgba(216,181,106,.065)}
+.relationship-ami-followup strong{color:#f5dfaa}.relationship-ami-followup p{color:#d5d0c6;line-height:1.45}
+@media(max-width:700px){.relationship-ami-groups,.relationship-ami-obstructions{grid-template-columns:minmax(0,1fr)}.relationship-ami-panel{padding:13px}.relationship-ami-tile-body .relationship-play-prompt{overflow-wrap:anywhere}}
+</style>
+<style id="ami-checkpoint-corrected">
+.relationship-ami-question-button{width:100%;min-width:0;text-align:left;display:flex;align-items:center;gap:10px;padding:13px;border:1px solid rgba(216,181,106,.3);border-radius:12px;background:#191a20;color:white;cursor:pointer}
+.relationship-ami-question-button strong{font-size:.97rem;color:#f5dfaa;flex:0 0 26%}.relationship-ami-question-button small{font-size:.88rem;flex:1;line-height:1.3}.relationship-ami-question-button span{color:#f5dfaa}
+.relationship-ami-step-label{color:#f5dfaa;font-size:.78rem;letter-spacing:.07em;font-weight:800;margin:24px 0 10px}
+.relationship-ami-current-question{font-size:clamp(1.3rem,3vw,1.8rem);color:#fff;margin:0 0 12px}
+.relationship-ami-answer-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0}
+.relationship-ami-answer{min-height:55px;cursor:pointer;font-weight:800;font-size:1.05rem;border:1px solid #d8b56a;color:#f5dfaa;background:rgba(216,181,106,.1)}
+.relationship-ami-answer:hover,.relationship-ami-question-button:hover{background:rgba(216,181,106,.2)}
+.relationship-ami-next{border-top:1px solid rgba(216,181,106,.3);padding:8px 0 18px}
+.relationship-ami-next h3{color:#f5dfaa}
+.relationship-ami-chart-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0}
+.relationship-ami-chart-button{cursor:pointer;min-height:60px;border:1px solid rgba(216,181,106,.4);background:#191a20;color:#f5dfaa;font-weight:750}
+.relationship-ami-panel [hidden]{display:none!important}
+@media(max-width:700px){.relationship-ami-chart-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.relationship-ami-question-button strong{flex-basis:30%}}
+[data-section="selfrole"] [hidden], [data-section="selfobstruction"] [hidden],
+[data-section="theyrole"] [hidden], [data-section="theyobstruction"] [hidden]{display:none!important}
+@media(max-width:700px){[data-section="selfrole"] .relationship-ami-question-button,
+[data-section="selfobstruction"] .relationship-ami-question-button,
+[data-section="theyrole"] .relationship-ami-question-button,
+[data-section="theyobstruction"] .relationship-ami-question-button{min-height:60px}}
 </style>
 <style id="haven-hidden-styles">
 #haven-hidden-cover{margin-top:14px}#haven-hidden-cover[hidden],#haven-hidden-workspace[hidden],#haven-hidden-intro[hidden]{display:none!important}
@@ -5084,13 +5125,15 @@ body:has(#prompt-library-inline-results.haven-eight-chart-active:not([hidden])) 
   <div class="search-panel">
       <div class="pill dashboard-jump-label">Quick Links<span class="mobile-slide-more"> - Slide for More</span></div>
       <div class="dashboard-jump-tabs" aria-label="Dashboard group shortcuts">
-        <button class="dashboard-jump-tab" type="button" onclick="jumpToDashboardGroup('alignment-checkpoint')">Alignment Checkpoint</button>
-        <button class="dashboard-jump-tab" type="button" onclick="jumpToDashboardGroup('sensory-checks-section')">Sensory/Energetic Check</button>
-        <button class="dashboard-jump-tab" type="button" onclick="jumpToDashboardGroup('relationship-checkpoint')">Relationship Checkpoint</button>
-        <button class="dashboard-jump-tab" type="button" onclick="jumpToDashboardGroup('alignment-clearing-charts')">Alignment Clearing Charts</button>
-        <button class="dashboard-jump-tab" type="button" onclick="jumpToDashboardGroup('alignment-reference-vault')">Alignment Reference Vault</button>
-        <button class="dashboard-jump-tab" type="button" onclick="window.location.href='healers-corner.html'">Healer's Corner</button>
-        <button class="dashboard-jump-tab" type="button" onclick="jumpToDashboardGroup('prompt-library-home')">Muscle Testing Prompts</button>
+        <button class="dashboard-jump-tab" type="button" onclick="jumpToDashboardGroup('readiness-checkpoint')">The Readiness Checkpoint</button>
+        <button class="dashboard-jump-tab" type="button" onclick="jumpToDashboardGroup('grounding-protocol')">The Grounding Protocol</button>
+        <button class="dashboard-jump-tab" type="button" onclick="jumpToDashboardGroup('alignment-checkpoint')">The Self Checkpoint</button>
+        <button class="dashboard-jump-tab" type="button" onclick="jumpToDashboardGroup('sensory-checks-section')">The Sensory/Energetic Check</button>
+        <button class="dashboard-jump-tab" type="button" onclick="jumpToDashboardGroup('relationship-checkpoint')">The Relationship Checkpoint</button>
+        <button class="dashboard-jump-tab" type="button" onclick="jumpToDashboardGroup('prompt-library-home')">The Prompt Library</button>
+        <button class="dashboard-jump-tab" type="button" onclick="jumpToDashboardGroup('alignment-clearing-charts')">The Clearing Charts</button>
+        <button class="dashboard-jump-tab" type="button" onclick="jumpToDashboardGroup('alignment-reference-vault')">The Reference Vault</button>
+        <button class="dashboard-jump-tab" type="button" onclick="window.location.href='healers-corner.html'">The Healer's Corner</button>
       </div>
       <div class="search-row">
         <input id="global-search" type="text" placeholder="Search a code, phrase, wound, loop, trap, or restore..." />
@@ -5136,7 +5179,7 @@ Ask: Is this person...?</option>
   <div class="floating-tools-drawer" id="floatingToolsDrawer">
     <button class="floating-tools-toggle" id="floatingToolsToggle" type="button" aria-expanded="false" aria-controls="floatingToolsPanel" aria-label="Open Toolbox">Toolbox</button>
     <div class="floating-tools-panel" id="floatingToolsPanel">
-      <button class="floating-clearing-charts-btn" id="clearingChartsFloatBtn">Clearing Charts</button>
+      <button class="floating-clearing-charts-btn" id="clearingChartsFloatBtn">The Clearing Charts</button>
       <button class="floating-clearing-charts-btn" id="powerBlocksFloatBtn">Power Blocks</button>
       <button class="floating-clearing-charts-btn" id="coreBlocksFloatBtn">Core Blocks</button>
       <button class="floating-clearing-charts-btn" id="universalChartAFloatBtn">Universal Chart A</button>
@@ -5146,7 +5189,7 @@ Ask: Is this person...?</option>
       <button class="floating-location-chart-btn" id="locationFloatBtn">Clearing Location</button>
       <button class="floating-glossary-btn" id="glossaryFloatBtn">Glossary / Definitions</button>
       <button class="floating-age-stage-btn" id="ageStageFloatBtn">Age &amp; Stage Chart</button>
-      <button class="floating-self-check-btn checkpoint-float-btn" id="selfCheckFloatBtn">Self Check</button>
+      <button class="floating-self-check-btn checkpoint-float-btn" id="selfCheckFloatBtn">The Self Checkpoint</button>
       <button class="floating-relationship-check-btn checkpoint-float-btn" id="relationshipCheckFloatBtn">Relationship Check</button>
       <button class="floating-section-top-btn" id="topBtn">Back to Top</button>
       <button class="floating-home-btn" id="homeFloatBtn">Back Home</button>
@@ -5281,7 +5324,9 @@ const selfCheckCards = [
   { label: 'Systems Check\nSystem Alignment & Balance', desc: 'Locate the system, check its signal, then use the clearing charts to find what needs to be cleared.', tab: 'systemsalignment' },
   { label: 'Needs Check\nIdentifying Your Needs', desc: 'Check what may need to be added: love, compassion, trust, safety, rest, and more.', tab: 'need' },
   { label: 'Body Check\nPhysical Balance & Regulation', desc: 'Check hormones, pressure, nervous system, brain, chakras, body systems, oxygen, repair, drainage, bones, joints, and nutrients.', tab: 'vitals' },
-  { label: 'Signal Check\nYour Next Step Toward Green', desc: 'Check the signal to determine what the next step requires. The goal is Green.', tab: 'signalcheck' }
+  { label: 'Signal Check\nYour Next Step Toward Green', desc: 'Check the signal to determine what the next step requires. The goal is Green.', tab: 'signalcheck' },
+  { label: 'My Role and Responsibility\nAsk: Am I...?', desc: 'Examine your contributions, accountability, behavior, communication, expectations, and alignment.', tab: 'selfrole' },
+  { label: 'What Kind of Obstruction Am I Creating?\nAsk: Am I creating...?', desc: 'Identify a ripple, friction, kink, loop, leak, bottleneck, or dam in your own patterns.', tab: 'selfobstruction' }
 ];
 
 const relationshipCheckpointCards = [
@@ -5290,6 +5335,8 @@ const relationshipCheckpointCards = [
   { label: 'Relationship Status Check\nAsk: Play, pause, or stop?', desc: 'Check whether the connection is active, paused, or stopped before deciding what to do.', tab: 'relationshipplay' },
   { label: 'What Do I Need To Do?\nAsk: What does this require?', desc: 'Decide whether the situation needs a boundary, clearing, conversation, time, distance, an ending, or more information.', tab: 'boundaryclearing' },
   { label: 'Am I Being...?\nAsk: Am I being...?', desc: 'Check what is happening to you in the interaction before you respond.', tab: 'amibeing' },
+  { label: 'Their Role and Responsibility\nAsk: Are they...?', desc: 'Examine another person’s contributions, accountability, behavior, communication, expectations, and alignment.', tab: 'theyrole' },
+  { label: 'What Kind of Obstruction Are They Creating?\nAsk: Are they creating...?', desc: 'Explore whether another person’s patterns may involve a ripple, friction, kink, loop, leak, bottleneck, or dam.', tab: 'theyobstruction' },
   { label: 'Relationship Chessboard\nAsk: Who am I really playing?', desc: 'Scan the board to identify who or what is influencing the relationship dynamic, then choose the piece, objective, and next move.', tab: 'relationshipchess' },
   { label: 'The Cup: What Should You Do With It?', desc: 'Learn when to hold, return, receive, release, or transform what someone hands you.', tab: 'cupintro' },
 ];
@@ -5640,18 +5687,35 @@ function renderQuickStart() {
 
   document.getElementById('quickStartStatic').innerHTML = `
     <div class="quick-start-full">
-      <div class="pill" id="alignment-checkpoint">Alignment Checkpoint</div>
+      <section class="haven-prep-section" id="readiness-checkpoint" aria-labelledby="readiness-heading">
+<div class="pill dashboard-subsection-pill">The Readiness Checkpoint</div>
+<h2 id="readiness-heading">Before You Begin</h2>
+<p class="haven-prep-lead">Review the essentials before personal clearing, practitioner work, or an instructional session. Choose a session type, then review each item. Permission questions used in your spiritual practice never replace another person's consent or real-world safety judgment.</p>
+<div class="haven-prep-mode" role="group" aria-label="Session type"><button type="button" class="haven-prep-mode-btn is-selected" data-prep-mode="client" aria-pressed="true">Working With a Client</button><button type="button" class="haven-prep-mode-btn" data-prep-mode="self" aria-pressed="false">Working on Myself</button></div>
+<div class="haven-prep-list"><fieldset class="haven-prep-question" data-readiness-item="0"><legend><span class="haven-prep-number">01</span> Personal Readiness</legend><p>Am I physically, mentally, and emotionally able to give this session my attention?</p><div class="haven-prep-options" role="group" aria-label="Personal Readiness status"><label><input type="radio" name="readiness-0" value="ready"> Confirmed</label><label><input type="radio" name="readiness-0" value="needs"> Needs attention</label><label><input type="radio" name="readiness-0" value="na"> Not applicable</label></div></fieldset><fieldset class="haven-prep-question" data-readiness-item="1"><legend><span class="haven-prep-number">02</span> Grounding</legend><p>Have I centered myself and checked whether I need a grounding routine?</p><div class="haven-prep-options" role="group" aria-label="Grounding status"><label><input type="radio" name="readiness-1" value="ready"> Confirmed</label><label><input type="radio" name="readiness-1" value="needs"> Needs attention</label><label><input type="radio" name="readiness-1" value="na"> Not applicable</label></div></fieldset><fieldset class="haven-prep-question" data-readiness-item="2"><legend><span class="haven-prep-number">03</span> Permission Within My Practice</legend><p>Have I asked my personal practice-based permission questions, without treating the answer as a substitute for consent or safety?</p><div class="haven-prep-options" role="group" aria-label="Permission Within My Practice status"><label><input type="radio" name="readiness-2" value="ready"> Confirmed</label><label><input type="radio" name="readiness-2" value="needs"> Needs attention</label><label><input type="radio" name="readiness-2" value="na"> Not applicable</label></div></fieldset><fieldset class="haven-prep-question" data-readiness-item="3"><legend><span class="haven-prep-number">04</span> Client Consent</legend><p>Has the client freely agreed to the purpose and activities of this session, and do they understand they can stop?</p><div class="haven-prep-options" role="group" aria-label="Client Consent status"><label><input type="radio" name="readiness-3" value="ready"> Confirmed</label><label><input type="radio" name="readiness-3" value="needs"> Needs attention</label><label><input type="radio" name="readiness-3" value="na"> Not applicable</label></div></fieldset><fieldset class="haven-prep-question" data-readiness-item="4"><legend><span class="haven-prep-number">05</span> Boundaries</legend><p>Have I established my personal and professional boundaries?</p><div class="haven-prep-options" role="group" aria-label="Boundaries status"><label><input type="radio" name="readiness-4" value="ready"> Confirmed</label><label><input type="radio" name="readiness-4" value="needs"> Needs attention</label><label><input type="radio" name="readiness-4" value="na"> Not applicable</label></div></fieldset><fieldset class="haven-prep-question" data-readiness-item="5"><legend><span class="haven-prep-number">06</span> Purpose</legend><p>Do I understand what we are working on today without forcing an outcome?</p><div class="haven-prep-options" role="group" aria-label="Purpose status"><label><input type="radio" name="readiness-5" value="ready"> Confirmed</label><label><input type="radio" name="readiness-5" value="needs"> Needs attention</label><label><input type="radio" name="readiness-5" value="na"> Not applicable</label></div></fieldset><fieldset class="haven-prep-question" data-readiness-item="6"><legend><span class="haven-prep-number">07</span> Scope</legend><p>Is this session within my abilities and appropriate for the client’s needs?</p><div class="haven-prep-options" role="group" aria-label="Scope status"><label><input type="radio" name="readiness-6" value="ready"> Confirmed</label><label><input type="radio" name="readiness-6" value="needs"> Needs attention</label><label><input type="radio" name="readiness-6" value="na"> Not applicable</label></div></fieldset><fieldset class="haven-prep-question" data-readiness-item="7"><legend><span class="haven-prep-number">08</span> Environment</legend><p>Is the setting private, comfortable, and reasonably free of distractions?</p><div class="haven-prep-options" role="group" aria-label="Environment status"><label><input type="radio" name="readiness-7" value="ready"> Confirmed</label><label><input type="radio" name="readiness-7" value="needs"> Needs attention</label><label><input type="radio" name="readiness-7" value="na"> Not applicable</label></div></fieldset><fieldset class="haven-prep-question" data-readiness-item="8"><legend><span class="haven-prep-number">09</span> Client Readiness</legend><p>Have I checked directly that the client is comfortable and willing to participate?</p><div class="haven-prep-options" role="group" aria-label="Client Readiness status"><label><input type="radio" name="readiness-8" value="ready"> Confirmed</label><label><input type="radio" name="readiness-8" value="needs"> Needs attention</label><label><input type="radio" name="readiness-8" value="na"> Not applicable</label></div></fieldset><fieldset class="haven-prep-question" data-readiness-item="9"><legend><span class="haven-prep-number">10</span> Energy and Capacity</legend><p>Do I have the time, stamina, and attention for this work?</p><div class="haven-prep-options" role="group" aria-label="Energy and Capacity status"><label><input type="radio" name="readiness-9" value="ready"> Confirmed</label><label><input type="radio" name="readiness-9" value="needs"> Needs attention</label><label><input type="radio" name="readiness-9" value="na"> Not applicable</label></div></fieldset><fieldset class="haven-prep-question" data-readiness-item="10"><legend><span class="haven-prep-number">11</span> Stop Conditions</legend><p>Do I know when to pause, stop, or suggest professional support if distress or health concerns arise?</p><div class="haven-prep-options" role="group" aria-label="Stop Conditions status"><label><input type="radio" name="readiness-10" value="ready"> Confirmed</label><label><input type="radio" name="readiness-10" value="needs"> Needs attention</label><label><input type="radio" name="readiness-10" value="na"> Not applicable</label></div></fieldset><fieldset class="haven-prep-question" data-readiness-item="11"><legend><span class="haven-prep-number">12</span> Final Review</legend><p>Is there anything else I need to address before starting?</p><div class="haven-prep-options" role="group" aria-label="Final Review status"><label><input type="radio" name="readiness-11" value="ready"> Confirmed</label><label><input type="radio" name="readiness-11" value="needs"> Needs attention</label><label><input type="radio" name="readiness-11" value="na"> Not applicable</label></div></fieldset></div>
+<div class="haven-prep-status" id="readiness-status" role="status" aria-live="polite">0 of 12 items reviewed. Review any items needing attention before starting.</div>
+<div class="haven-prep-actions"><button type="button" class="haven-prep-reset" id="readiness-reset">Reset This Checkpoint</button></div>
+</section>
+<section class="haven-prep-section" id="grounding-protocol" aria-labelledby="grounding-heading">
+<div class="pill dashboard-subsection-pill">The Grounding Protocol</div>
+<h2 id="grounding-heading">Center Yourself Before the Work</h2>
+<p class="haven-prep-lead">Select the simple grounding routine that fits the type of session. No elaborate ritual is required: focus on being present, clear about your role, and ready to pause if needed.</p>
+<div class="haven-client-prep"><h3>Before Your Client Arrives</h3><p class="haven-prep-lead">A four-part preparation and follow-through routine for individualized student-client work, including sessions like your lessons with Asia.</p>
+<ol class="haven-client-prep-steps"><li><strong>Center Yourself</strong><span>Place your feet on the ground. Take three comfortable breaths. Relax your shoulders and bring your attention into the present moment.</span></li><li><strong>Establish Your Teaching Intention</strong><span>Know the purpose of the session without forcing an outcome. Use your teaching approach while checking directly with the student about their needs and understanding.</span></li><li><strong>Establish the Teacher–Student Boundary</strong><span>Guide without carrying the student's entire experience. Invite the student to describe, question, disagree, and pause.</span></li><li><strong>Check Yourself Afterward</strong><span>Check your energy, emotional state, and attention after the session. Allow time to re-center before returning to your other responsibilities.</span></li></ol></div>
+
+<div class="haven-protocol-grid"><details class="haven-protocol-card"><summary>General Grounding<span aria-hidden="true">+</span></summary><div class="haven-protocol-body"><p>For everyday personal check-ins or ordinary sessions.</p><ol><li>Place both feet on the floor and take three comfortable breaths.</li><li>Relax your jaw, shoulders, and hands.</li><li>Notice where you are and name your intention.</li><li>Begin when your attention feels steady.</li></ol></div></details><details class="haven-protocol-card"><summary>Emotional Grounding<span aria-hidden="true">+</span></summary><div class="haven-protocol-body"><p>For sessions involving grief, anger, fear, or strong emotions.</p><ol><li>Notice your own emotional state before engaging.</li><li>Slow your pace and let your breathing remain natural.</li><li>Offer support without taking responsibility for someone else’s feelings.</li><li>Pause when the conversation becomes overwhelming.</li></ol></div></details><details class="haven-protocol-card"><summary>Spiritual Development Grounding<span aria-hidden="true">+</span></summary><div class="haven-protocol-body"><p>For intuitive exercises, gift development, and guided spiritual exploration.</p><ol><li>Orient to the present moment and your surroundings.</li><li>Name the learning objective and agree on boundaries.</li><li>Let the student interpret and describe their own experience without pressure.</li><li>Pause or stop an exercise whenever needed.</li></ol></div></details><details class="haven-protocol-card"><summary>Intensive Session Grounding<span aria-hidden="true">+</span></summary><div class="haven-protocol-body"><p>For work you anticipate may be emotionally demanding or tiring.</p><ol><li>Check your energy and whether today is a suitable day.</li><li>Set a session limit and plan breaks.</li><li>Keep water available and ensure a comfortable environment.</li><li>Stop or slow down if distress, dizziness, or difficulty staying present develops.</li></ol></div></details><details class="haven-protocol-card"><summary>Client Session Grounding<span aria-hidden="true">+</span></summary><div class="haven-protocol-body"><p>For one-on-one teaching and agreed guided work.</p><ol><li>Review the agreed goal and set aside distractions.</li><li>Center yourself before the client joins.</li><li>Explain the work, confirm consent, and invite questions.</li><li>Keep your professional boundaries and do not force an outcome.</li></ol></div></details><details class="haven-protocol-card"><summary>Post-Session Re-Centering<span aria-hidden="true">+</span></summary><div class="haven-protocol-body"><p>A brief personal reset after the conversation or exercise.</p><ol><li>State clearly that the session is finished.</li><li>Take comfortable breaths and stretch or walk briefly.</li><li>Drink water or eat if you need to.</li><li>Record relevant notes and check whether you need rest before your next activity.</li></ol></div></details></div>
+</section>
+<div class="pill" id="alignment-checkpoint">The Self Checkpoint</div>
 
       <div class="checkpoint-split-wrap">
         <div class="checkpoint-split-section" id="self-check-section">
-          <div class="pill dashboard-subsection-pill">Self Check</div>
           <div class="quick-check-grid self-check-grid">
             ${selfCheckCards.map(renderCard).join('')}
           </div>
         </div>
 
         <div class="checkpoint-split-section" id="sensory-checks-section">
-          <div class="pill dashboard-subsection-pill">Sensory/Energetic Check</div>
+          <div class="pill dashboard-subsection-pill">The Sensory/Energetic Check</div>
           <div class="quick-check-grid self-check-grid">
             <button type="button" class="quick-start-card-static" id="sensory-trigger-open" aria-expanded="false" aria-controls="sensory-trigger-tool">
               <div class="quick-start-title">Sensory &amp; Energetic Assessment</div>
@@ -5667,7 +5731,7 @@ function renderQuickStart() {
           <div class="sensory-trigger-tool" id="sensory-regulation-tool" hidden>
             <div class="sensory-tool-head">
               <div><h3>Sensory/Energetic Regulation</h3><p>Select a regulation area, then explore the methods available.</p></div>
-              <button type="button" class="ghost-btn sensory-close-btn" id="sensory-regulation-close">Back to Sensory/Energetic Check</button>
+              <button type="button" class="ghost-btn sensory-close-btn" id="sensory-regulation-close">Back to The Sensory/Energetic Check</button>
             </div>
             <section id="sensory-regulation-menu"><div class="sensory-regulation-menu-grid" id="sensory-regulation-areas"></div></section>
             <section id="sensory-regulation-method" hidden>
@@ -5780,7 +5844,7 @@ function renderQuickStart() {
           <div class="sensory-trigger-tool" id="sensory-trigger-tool" hidden>
             <div class="sensory-tool-head">
               <div><h3>Sensory &amp; Energetic Assessment</h3><p>Select a category to identify the specific trigger, block, or clearing target. Test each entry directly using your established process.</p></div>
-              <button type="button" class="ghost-btn sensory-close-btn" id="sensory-trigger-close">Back to Sensory/Energetic Check</button>
+              <button type="button" class="ghost-btn sensory-close-btn" id="sensory-trigger-close">Back to The Sensory/Energetic Check</button>
             </div>
             <div class="sensory-categories" role="group" aria-label="Sensory check areas">
               <button type="button" class="sensory-category active" data-sensory="physical" aria-pressed="true">1. Physical</button>
@@ -5804,7 +5868,7 @@ function renderQuickStart() {
         </div>
 
         <div class="checkpoint-split-section" id="relationship-checkpoint-section">
-          <div class="pill dashboard-subsection-pill" id="relationship-checkpoint">Relationship Checkpoint</div>
+          <div class="pill dashboard-subsection-pill" id="relationship-checkpoint">The Relationship Checkpoint</div>
           <div class="quick-check-grid relationship-check-grid">
             ${relationshipCheckpointCards.map(renderCard).join('')}
           </div>
@@ -5814,21 +5878,8 @@ function renderQuickStart() {
 
       </div>
 
-      <div class="clearing-charts-header-row">
-        <div class="pill dashboard-section-pill" id="alignment-clearing-charts">Alignment Clearing Charts</div>
-        <div class="clearing-charts-return-slot" id="clearing-charts-return-slot"></div>
-      </div>
-      <div class="main-section-grid">
-        ${clearingChartCards.map(renderCard).join('')}
-      </div>
-
-      <div class="pill dashboard-section-pill" id="alignment-reference-vault">Alignment Reference Vault</div>
-      <div class="main-section-grid more-section-grid">
-        ${referenceVaultCards.map(renderCard).join('')}
-      </div>
-
-        <div class="prompt-library-landing" id="prompt-library-home">
-          <div class="pill dashboard-subsection-pill">Muscle Testing Prompt Library</div>
+      <div class="prompt-library-landing" id="prompt-library-home">
+          <div class="pill dashboard-subsection-pill">The Prompt Library</div>
           <p class="prompt-library-tagline">Not sure what to ask? Find an everyday question, then use the same numbered Odd or Even chart system to locate your Quick Link and chart.</p>
           <div class="prompt-library-group-list" id="prompt-library-group-list">
             <div class="prompt-library-group haven-eight-collection" id="haven-eight-collection">
@@ -5940,7 +5991,7 @@ function renderQuickStart() {
             <h2>Emotional Experiences — Introduction</h2>
             <p>Welcome to Emotional Experiences: Find It to Clear It. This collection gives you specific starting questions to explore sadness, anger, loneliness, fear, guilt, and anxiety.</p>
             <p>Select one of the six areas and choose the question that best describes what you are experiencing. Each area has twelve questions. You can use the numbered Odd / Even chart system and the existing Clearing Charts for further personal exploration.</p>
-            <p>These questions do not assume that every emotion requires clearing. For questions involving a particular person, you can also visit the Relationship Checkpoint.</p>
+            <p>These questions do not assume that every emotion requires clearing. For questions involving a particular person, you can also visit the The Relationship Checkpoint.</p>
             <h3>An Important Reminder</h3>
             <p>The Emotional Experiences Prompt Library supports self-reflection, spiritual exploration, and energetic awareness. It does not diagnose mental health conditions or establish the cause of an emotional experience.</p>
                         <p>Muscle testing and energetic clearing have not been scientifically established as reliable diagnostic methods. These questions cannot determine another person's intentions, feelings, or thoughts. Questions about relationships, pauses, or a personal mission do not establish that a relationship should end or that a spiritual interpretation is fact.</p>
@@ -5966,6 +6017,21 @@ function renderQuickStart() {
             <div id="prompt-library-inline-content"></div>
           </div>
         </div>
+
+      <div class="clearing-charts-header-row">
+        <div class="pill dashboard-section-pill" id="alignment-clearing-charts">The Clearing Charts</div>
+        <div class="clearing-charts-return-slot" id="clearing-charts-return-slot"></div>
+      </div>
+      <div class="main-section-grid">
+        ${clearingChartCards.map(renderCard).join('')}
+      </div>
+
+      <div class="pill dashboard-section-pill" id="alignment-reference-vault">The Reference Vault</div>
+      <div class="main-section-grid more-section-grid">
+        ${referenceVaultCards.map(renderCard).join('')}
+      </div>
+
+        
 
     </div>`;
   // Sensory/Energetic Regulation — additive. Other regulation branches are starter suggestions pending review.
@@ -7138,7 +7204,7 @@ function returnFromPowerBlocks() {
 }
 
 
-// Muscle Testing Prompt Library: first approved pathway, with room for additional prompts.
+// Prompt Library: first approved pathway, with room for additional prompts.
 const promptCategories = [
   ['General Body Awareness','Balance, comfort, and physical awareness'],
   ['Discomfort & Sensation','Explore discomfort and sensation patterns'],
@@ -7167,14 +7233,14 @@ let activePromptPathway = promptPathways[10];
 
 function renderPromptLibrarySection(){
   return `<section class="section" data-section="prompt-library">
-    <div class="section-head"><span class="pill">Muscle Testing Prompt Library</span><button class="ghost-btn" type="button" onclick="goToSection('dashboard')">Back to Home</button></div>
+    <div class="section-head"><span class="pill">Prompt Library</span><button class="ghost-btn" type="button" onclick="goToSection('dashboard')">Back to Home</button></div>
     <div class="prompt-library-wrap">
       <div id="prompt-library-intro" class="prompt-view" hidden>
         <div class="cup-panel prompt-intro-page">
           <button class="cup-back" type="button" onclick="goToSection('dashboard')">← Back to Prompt Library</button>
           <h2>When You Don't Know What to Ask</h2>
           <p>Sometimes you know something feels different, but you don't know where to begin. You may be uncomfortable, tired, overwhelmed, or simply trying to understand what you've been noticing. The hardest part can be finding the first question.</p>
-          <p>That's why I created this guide. The Muscle Testing Prompt Library gives you a place to start. It doesn't tell you what your experience means, and it doesn't decide anything for you. It helps you put what you're noticing into simple questions so you can explore it for yourself.</p>
+          <p>That's why I created this guide. The Prompt Library gives you a place to start. It doesn't tell you what your experience means, and it doesn't decide anything for you. It helps you put what you're noticing into simple questions so you can explore it for yourself.</p>
           <h3>How to Use This Guide</h3>
           <p>Choose the category that feels closest to what you're experiencing. Pick a starting question and follow the YES or NO response to the next question. There are three guided levels. When you reach the end, you can continue asking your own questions, choose another prompt, or finish your check-in. There's no need to force an answer.</p>
           <p>If you want to explore where you're feeling something, use the app's Clearing Location section and return to your prompts. The charts are additional reference tools, not explanations of a medical condition.</p>
@@ -7403,10 +7469,10 @@ function havenReturnToQuestions(){if(window.havenLocationNativeLinks){window.hav
 // The question library uses the app's ORIGINAL numbered Odd / Even / Show All filter.
 const promptFinderQuestions = [["Why am I feeling pain?", "Why am I feeling uncomfortable in my body?", "Why do I keep getting tense?", "Why am I having trouble sleeping?", "Why do I feel restless?", "Why is my body feeling heavy?", "Why am I feeling physically unsettled?", "Why do I feel different today?", "Why does this sensation keep returning?", "Why do I feel uncomfortable in certain places?", "Why do I feel so sensitive today?", "Why am I having trouble relaxing?", "Why am I holding tension?", "Why am I feeling physically overwhelmed?", "Why am I noticing this change in my body?", "Why am I having trouble getting comfortable?"], ["Why am I noticing this discomfort?", "Why does this area feel tense?", "Why does this sensation keep coming back?", "Why am I uncomfortable after certain activities?", "Why do I notice discomfort in certain surroundings?", "Why do I feel tightness when I am stressed?", "Why do I notice this sensation at night?", "Why does my stomach feel uneasy?", "Why am I having trouble settling down?", "Why does my back feel tense?", "Why does my neck feel tight?", "Why do I feel sensitive to touch?", "Why do I keep noticing this physical pattern?", "Why am I feeling out of balance?", "Why is this feeling getting my attention?", "Why does my body react this way when I am upset?"], ["Why am I always so tired?", "Why does my energy change around certain people?", "Why do I feel drained after conversations?", "Why am I struggling to feel motivated?", "Why do I feel exhausted after resting?", "Why do I feel energized at the wrong time?", "Why do I have trouble slowing down?", "Why does my energy drop during the day?", "Why do I feel stuck in the same routine?", "Why am I having trouble focusing?", "Why am I taking on too much?", "Why do I feel stretched too thin?", "Why does my mood affect my energy?", "Why am I not making time to rest?", "Why do I wake up feeling overwhelmed?", "Why do I feel depleted after certain activities?"], ["Why can't I find love?", "Why do I keep choosing the same kind of relationship?", "Why am I afraid to trust someone?", "Why do I feel rejected?", "Why do I keep putting other people first?", "Why do I feel emotionally unavailable?", "Why do I keep repeating the same argument?", "Why am I holding on to the past?", "Why do I feel lonely around other people?", "Why is it hard for me to accept love?", "Why do I feel guilty setting boundaries?", "Why am I afraid to ask for what I need?", "Why do I keep overthinking this connection?", "Why am I struggling to forgive?", "Why do I feel responsible for everyone's feelings?", "Why am I afraid of being vulnerable?"], ["Why do I feel uneasy in this room?", "Why does noise bother me today?", "Why am I overwhelmed?", "Why does the atmosphere feel tense?", "Why do I feel comfortable in negative surroundings?", "Why am I sensitive to bright lights?", "Why do I have trouble focusing?", "Why does this place overwhelm me?", "Why am I affected by changes in my space?", "Why does this environment feel draining?", "Why do I feel on edge around certain people?", "Why do I need more space from this person?", "Why do I feel uncomfortable with unexpected touch?", "Why do I feel restless in this place?", "Why does my energy change in this environment?", "Why am I distracted?"], ["Why does this keep happening to me?", "Why am I repeating the same pattern?", "Why do I keep postponing my goals?", "Why do I feel stuck?", "Why do I keep doubting myself?", "Why am I afraid to make this decision?", "Why do I feel like I am waiting for something?", "Why am I not following through?", "Why do I keep attracting the same situations?", "Why does this issue return after I think it is resolved?", "Why am I avoiding this conversation?", "Why do I keep second-guessing myself?", "Why do I feel blocked creatively?", "Why is it hard for me to move forward?", "Why do I keep changing my mind?", "Why do I feel disconnected from my priorities?"], ["Why do I keep attracting the same kind of partner?", "Why am I having difficulty connecting with my spouse?", "Why do I feel distant from my partner?", "Why do I struggle to communicate what I need in a relationship?", "Why am I having difficulty trusting this person?", "Why does this friendship feel one-sided?", "Why am I having trouble maintaining friendships?", "Why do I feel obligated to keep this friendship?", "Why am I struggling with this family member?", "Why do I feel responsible for everyone in my family?", "Why am I having difficulty setting boundaries with my relatives?", "Why am I having trouble understanding my child's behavior?", "Why am I struggling to communicate with my child?", "Why does parenting feel overwhelming right now?", "Why am I holding on to this relationship?", "Why is it difficult for me to let this relationship change?"], ["Why is my business not growing the way I expected?", "Why am I having trouble attracting clients?", "Why am I struggling to keep customers?", "Why am I hesitant to raise my prices?", "Why do I feel uncomfortable asking to be paid?", "Why do I keep undercharging for my work?", "Why am I having trouble making a business decision?", "Why am I afraid to launch this idea?", "Why do I keep delaying this project?", "Why am I struggling to delegate responsibilities?", "Why do I feel overwhelmed running my business?", "Why am I having trouble trusting my business partner?", "Why am I struggling with this client?", "Why am I having trouble leading my team?", "Why do I feel stuck financially in my business?", "Why am I afraid of my business becoming successful?"], ["Why do I feel stuck in my life?", "Why am I afraid to make a change?", "Why do I keep putting myself last?", "Why am I struggling to make a decision?", "Why do I keep second-guessing myself?", "Why am I afraid to try something new?", "Why am I holding on to an old version of myself?", "Why do I feel disconnected from my goals?", "Why do I keep procrastinating?", "Why am I struggling to stay consistent?", "Why do I feel guilty choosing myself?", "Why do I have trouble saying no?", "Why am I afraid to speak up for myself?", "Why do I compare my progress to others?", "Why am I having trouble accepting this life transition?", "Why do I feel unsure about what comes next?"]];
 const promptFinderQuickLinks = [
-  {label:'Alignment Checkpoint',cards:selfCheckCards},
-  {label:'Sensory/Energetic Check',cards:[]},
-  {label:'Relationship Checkpoint',cards:relationshipCheckpointCards},
-  {label:'Alignment Clearing Charts',cards:[
+  {label:'The Self Checkpoint',cards:selfCheckCards},
+  {label:'The Sensory/Energetic Check',cards:[]},
+  {label:'The Relationship Checkpoint',cards:relationshipCheckpointCards},
+  {label:'Clearing Chart',cards:[
     {label:'Universal Chart A',tab:'charta'},{label:'Universal Chart B',tab:'chartb'},
     ...clearingChartCards.filter(x=>!['charta','chartb'].includes(x.tab))
   ]}
@@ -8522,6 +8588,149 @@ function renderRelationshipPlayCheck() {
 
 
 
+
+/* Self-Alignment: four independent, matching question flows. */
+function renderSelfAlignmentChecks() {
+ const groups = [
+  ['My Contribution',[
+    ['Asset','Am I an asset?','Am I contributing support, growth, stability, or something valuable to this relationship?'],
+    ['Liability','Am I a liability?','Are my choices or actions adding avoidable difficulty?'],
+    ['Contributing','Am I contributing positively?','Am I adding something constructive through my words or actions?'],
+    ['Obstacle','Am I standing in the way?','Am I blocking progress through my own decisions or behavior?']]],
+  ['My Accountability',[
+    ['Responsible','Am I taking responsibility?','Am I acknowledging my part without taking responsibility for everything?'],
+    ['Avoiding','Am I avoiding accountability?','Am I sidestepping consequences or necessary conversations?'],
+    ['Excuses','Am I making excuses?','Am I explaining away behavior that needs to change?'],
+    ['Repair','Am I willing to repair what I damaged?','Am I prepared to make meaningful changes?']]],
+  ['My Behavior',[
+    ['Controlling','Am I being controlling?','Am I trying to direct someone else’s choices or responses?'],
+    ['Manipulative','Am I being manipulative?','Am I using guilt, pressure, fear, or indirect tactics?'],
+    ['Dismissive','Am I being dismissive?','Am I minimizing another person’s experience?'],
+    ['Unfair','Am I being unfair?','Am I using unequal standards or expectations?']]],
+  ['My Resistance',[
+    ['Resisting','Am I resisting change?','Am I rejecting adjustments that would help?'],
+    ['Rejecting Support','Am I rejecting help?','Am I refusing support while wanting circumstances to improve?'],
+    ['Self-Sabotaging','Am I sabotaging progress?','Do my actions conflict with the outcome I say I want?'],
+    ['Guarded','Am I refusing to let anything through?','Have I made myself unavailable to support, connection, or change?']]],
+  ['My Communication',[
+    ['Listening','Am I listening?','Am I genuinely hearing the other person?'],
+    ['Honest','Am I being honest?','Am I speaking truthfully with myself and others?'],
+    ['Withholding','Am I withholding information?','Am I keeping back something essential to understanding?'],
+    ['Defensive','Am I reacting defensively?','Am I treating feedback as an attack?']]],
+  ['My Expectations',[
+    ['Demanding','Am I demanding too much?','Am I expecting more than is fair or agreed upon?'],
+    ['Unrealistic','Am I being unrealistic?','Do my expectations match the actual circumstances?'],
+    ['Delegating My Work','Am I expecting someone else to do my work?','Am I assigning someone else responsibility for my own growth?'],
+    ['Reciprocity','Am I offering what I expect to receive?','Am I practicing the same standards I request?']]],
+  ['My Emotional Responses',[
+    ['Projecting','Am I projecting?','Am I assigning my fears or past experiences to someone else?'],
+    ['Fear','Am I responding from fear?','Is fear driving my decisions in this interaction?'],
+    ['Resentment','Am I holding resentment?','Am I carrying unresolved anger into the present?'],
+    ['Displaced Reaction','Am I reacting to something older than this moment?','Is the intensity connected to an earlier experience?']]],
+  ['My Relationship Patterns',[
+    ['Repeating','Am I repeating a cycle?','Am I recreating a familiar pattern?'],
+    ['Conflict','Am I creating conflict?','Am I increasing tension through my own actions?'],
+    ['Maintaining','Am I maintaining an unhealthy dynamic?','Do my choices keep the dynamic in place?'],
+    ['Preventing Progress','Am I the reason this relationship cannot move forward?','Is my contribution currently preventing forward movement?']]],
+  ['My Readiness',[
+    ['Ready','Am I ready to change?','Am I genuinely ready for different choices?'],
+    ['Willing','Am I willing to do the work?','Will I follow through beyond recognizing the issue?'],
+    ['Committed','Am I committed to growth?','Am I prepared to act consistently?'],
+    ['Open','Am I open to receiving support?','Can I receive help without automatically rejecting it?']]],
+  ['My Alignment',[
+    ['Aligned','Am I acting in alignment with what I say I want?','Do my actions reflect my stated intentions?'],
+    ['Boundaries','Am I honoring my own boundaries?','Am I protecting my limits without controlling others?'],
+    ['Integrity','Am I acting with integrity?','Am I behaving according to my values?'],
+    ['Asset and Dam','Am I both an asset and a dam?','Can I contribute something valuable while simultaneously blocking progress?']]]
+ ];
+ const obstructions = [
+  ['Ripple','A temporary disturbance: an action or reaction unsettles the flow, without necessarily stopping progress.','Am I creating a ripple?'],
+  ['Friction','Resistance adds difficulty, although movement remains possible.','Am I creating friction?'],
+  ['Kink','A particular age, experience, belief, or unresolved pattern restricts the line at a specific point.','Am I creating a kink?'],
+  ['Loop','A recurring response or choice keeps returning the situation to a familiar place.','Am I creating a loop?'],
+  ['Leak','Time, trust, attention, or other resources are being depleted.','Am I creating a leak?'],
+  ['Bottleneck','Progress gets through, but more slowly or in smaller amounts; clearing alone may not be enough and practical changes may be needed.','Am I creating a bottleneck?'],
+  ['Dam','A wall or entrenched pattern is stopping forward movement; sustained action is needed to address the barrier.','Am I creating a dam?']
+ ];
+ const chartOptions = [['Power Blocks','power'],['Core Blocks','core'],['Root Blocks','rootblocks'],['Universal Chart A','charta'],['Universal Chart B','chartb'],['Control Blocks','spells'],['System Blocks','systemlocks'],['Wound Clearings','wounds'],['Suppression Blocks','suppression'],['Clearing Location','locations'],['Age/Stage Location Chart','ageself']];
+ // Translate the mirrored question without changing the original inward-facing set.
+ const toThey = (q) => q.replace(/^Am I\b/, 'Are they').replace(/^Do my\b/, 'Do their').replace(/^Is my\b/, 'Is their');
+ const descriptionsForThey = (d) => d.replace(/\bmyself\b/gi,'themselves').replace(/\bmy own\b/gi,'their own').replace(/\bmy\b/gi,'their').replace(/\bI\b/g,'they').replace(/\bme\b/gi,'them');
+ const groupNameForThey = name => name.replace(/^My /,'Their ');
+ const configs=[
+  {key:'selfrole',mine:true,obstruction:false,title:'My Role and Responsibility',kicker:'AM I?',intro:'Examine your contributions, behaviors, choices, and responsibilities in a situation or relationship.'},
+  {key:'selfobstruction',mine:true,obstruction:true,title:'What Kind of Obstruction Am I Creating?',kicker:'AM I?',intro:'Explore seven distinct patterns that may restrict or prevent progress. These are not mandatory stages.'},
+  {key:'theyrole',mine:false,obstruction:false,title:'Their Role and Responsibility',kicker:'ARE THEY?',intro:'Use the same questions to consider the other person’s role. These are reflection prompts, not proof of someone’s intentions.'},
+  {key:'theyobstruction',mine:false,obstruction:true,title:'What Kind of Obstruction Are They Creating?',kicker:'ARE THEY?',intro:'Explore the same seven patterns as they may appear in another person’s behavior. These are not mandatory stages.'}
+ ];
+ const tile=(name,question,description)=>`<button type="button" class="relationship-ami-question-button" data-question="${encodeURIComponent(question)}" data-description="${encodeURIComponent(description)}" onclick="selfAlignmentSelectQuestion(this)"><strong>${name}</strong><small>${question}</small><span aria-hidden="true">→</span></button>`;
+ return configs.map(c=>{
+  const questionArea = c.obstruction
+   ? `<div class="relationship-ami-obstructions">${obstructions.map(([name,description,q])=>tile(name,c.mine?q:toThey(q),c.mine?description:descriptionsForThey(description))).join('')}</div>`
+   : `<div class="relationship-ami-groups">${groups.map(([name,items])=>`<details class="relationship-ami-category"><summary>${c.mine?name:groupNameForThey(name)}<span aria-hidden="true">+</span></summary><div class="relationship-ami-questions">${items.map(([title,q,d])=>tile(title,c.mine?q:toThey(q),c.mine?d:descriptionsForThey(d))).join('')}</div></details>`).join('')}</div>`;
+  return `<section class="section" data-section="${c.key}">
+   <div class="section-head"><div class="pill">The Self Checkpoint</div><button type="button" class="ghost-btn" onclick="selfAlignmentBackHome()">Back to Self Check</button></div>
+   <div class="relationship-play-panel relationship-ami-panel">
+    <div class="relationship-play-kicker">${c.kicker}</div><h2 class="relationship-play-title">${c.title}</h2>
+    <p class="relationship-play-sub">${c.intro}</p>
+    <div class="self-alignment-question-list">
+      <div class="relationship-play-prompt" style="margin-top:16px">Ask: ${c.mine?'Am I...?':'Are they...?'}</div>
+      <p class="relationship-play-sub" style="margin-top:16px">${c.obstruction?'Choose an obstruction to begin the YES/NO check.':'Open a category, then choose a question to begin the YES/NO check.'}</p>
+      ${questionArea}
+    </div>
+    <div class="self-alignment-drilldown" hidden aria-live="polite">
+     <button type="button" class="relationship-chess-back-btn" onclick="selfAlignmentBackToQuestions(this)">← Back to Questions</button>
+     <div class="relationship-ami-step-label">QUESTION 1 · YES OR NO</div>
+     <h3 class="self-alignment-current-question relationship-ami-current-question"></h3>
+     <p class="self-alignment-current-description relationship-play-sub"></p>
+     <div class="relationship-ami-answer-row"><button type="button" class="relationship-ami-answer" onclick="selfAlignmentAnswer(this,true)">YES</button><button type="button" class="relationship-ami-answer" onclick="selfAlignmentAnswer(this,false)">NO</button></div>
+     <div class="self-alignment-no-response relationship-ami-next" hidden><h3>No indicated for this question</h3><p>Return to the questions to examine another possibility. A NO does not establish what another person is doing.</p><button type="button" class="relationship-chess-action-btn" onclick="selfAlignmentBackToQuestions(this)">Choose Another Question</button></div>
+     <div class="self-alignment-yes-response relationship-ami-next" hidden>
+      <div class="relationship-ami-step-label">QUESTION 2 · NEXT STEP</div>
+      <h3>Does anything identified need to be cleared?</h3>
+      <div class="relationship-ami-answer-row"><button type="button" class="relationship-ami-answer" onclick="selfAlignmentClearingAnswer(this,true)">YES</button><button type="button" class="relationship-ami-answer" onclick="selfAlignmentClearingAnswer(this,false)">NO</button></div>
+      <div class="self-alignment-clearing-charts" hidden><h3>Which chart is needed?</h3><p class="relationship-play-sub">Select the chart indicated to open its existing drilldown.</p><div class="relationship-ami-chart-grid">
+       ${chartOptions.map(([label,key])=>`<button type="button" class="relationship-ami-chart-button" onclick="goToSection('${key}')">${label}</button>`).join('')}
+      </div></div>
+      <div class="self-alignment-no-clearing" hidden><p>No clearing indicated. Consider whether communication, accountability, a changed choice, boundaries, or ongoing practical action are needed.</p></div>
+     </div>
+    </div>
+    <div class="relationship-chess-button-row"><button type="button" class="relationship-chess-action-btn relationship-chess-secondary-btn" onclick="selfAlignmentBackHome()">Back to Self Check</button></div>
+   </div>
+  </section>`;
+ }).join('');
+}
+function selfAlignmentRoot(button){return button.closest('.section[data-section]');}
+function selfAlignmentSelectQuestion(button){
+ const root=selfAlignmentRoot(button);if(!root)return;
+ root.querySelector('.self-alignment-current-question').textContent=decodeURIComponent(button.dataset.question||'');
+ root.querySelector('.self-alignment-current-description').textContent=decodeURIComponent(button.dataset.description||'');
+ root.querySelector('.self-alignment-question-list').hidden=true;
+ root.querySelector('.self-alignment-drilldown').hidden=false;
+ root.querySelectorAll('.self-alignment-no-response,.self-alignment-yes-response,.self-alignment-clearing-charts,.self-alignment-no-clearing').forEach(el=>el.hidden=true);
+ root.querySelector('.self-alignment-drilldown').scrollIntoView({block:'start',behavior:'instant'});
+}
+function selfAlignmentAnswer(button,yes){
+ const root=selfAlignmentRoot(button);if(!root)return;
+ root.querySelector('.self-alignment-no-response').hidden=!!yes;
+ root.querySelector('.self-alignment-yes-response').hidden=!yes;
+ root.querySelector('.self-alignment-clearing-charts').hidden=true;
+ root.querySelector('.self-alignment-no-clearing').hidden=true;
+ (yes?root.querySelector('.self-alignment-yes-response'):root.querySelector('.self-alignment-no-response')).scrollIntoView({block:'nearest'});
+}
+function selfAlignmentClearingAnswer(button,yes){
+ const root=selfAlignmentRoot(button);if(!root)return;
+ root.querySelector('.self-alignment-clearing-charts').hidden=!yes;
+ root.querySelector('.self-alignment-no-clearing').hidden=!!yes;
+ (yes?root.querySelector('.self-alignment-clearing-charts'):root.querySelector('.self-alignment-no-clearing')).scrollIntoView({block:'nearest'});
+}
+function selfAlignmentBackToQuestions(button){
+ const root=selfAlignmentRoot(button);if(!root)return;
+ root.querySelector('.self-alignment-drilldown').hidden=true;
+ root.querySelector('.self-alignment-question-list').hidden=false;
+ root.querySelector('.self-alignment-question-list').scrollIntoView({block:'start',behavior:'instant'});
+}
+function selfAlignmentBackHome(){goToSection('dashboard');requestAnimationFrame(()=>document.getElementById('self-check-section')?.scrollIntoView({block:'start',behavior:'instant'}));}
 
 function toggleAmIBeingSelection(el) {
   el.classList.toggle('is-selected');
@@ -10902,6 +11111,7 @@ function renderSections() {
     renderCupIntroductionSection(),
     renderCupResponsesSection(),
     renderAmIBeingSection(),
+    renderSelfAlignmentChecks(),
     renderRelationshipChessboardSection(),
     renderBoundaryClearingSection(),
     renderSystemsAlignmentSection(),
@@ -10989,6 +11199,12 @@ function normalizeSearchSectionKey(item) {
     'self action check': 'ami',
     'find the play of your relationship': 'relationshipplay',
     'relationship status check': 'relationshipplay',
+    'my role and responsibility': 'selfrole',
+    'am i asset': 'selfrole',
+    'am i a dam': 'selfobstruction',
+    'obstruction am i creating': 'selfobstruction',
+    'are they': 'theyrole',
+    'are they creating an obstruction': 'theyobstruction',
     'am i being...?': 'amibeing',
     'am i being': 'amibeing',
     'being check': 'amibeing',
@@ -11457,11 +11673,11 @@ const havenEightParts=[{"group": "Software", "name": "Higher Self", "description
 const havenEightInvestigations={"Higher Self": [["Have I crowded out quiet reflection?", "Am I dismissing an insight because it is inconvenient?", "Am I expecting guidance to arrive in a particular form?", "Am I distracted by other people’s expectations?", "Am I mistaking urgency for clarity?", "Have I stopped checking whether my actions match my values?"], ["Am I overlooking a pattern in this situation?", "Am I focused only on what might go wrong?", "Am I avoiding a perspective that challenges me?", "Am I trying to solve everything immediately?", "Am I missing what I can actually influence?", "Have I given myself time to consider alternatives?"], ["Am I calling anxiety an intuitive warning?", "Am I hoping for a particular answer?", "Am I interpreting a strong emotion as certainty?", "Am I ignoring contradictory information?", "Am I projecting an earlier experience onto this one?", "Would a pause help me distinguish fear from discernment?"], ["Am I avoiding a truth because it requires action?", "Am I waiting for someone to validate what I know?", "Am I minimizing a concern to keep the peace?", "Am I repeating a decision despite new evidence?", "Am I confusing acknowledgment with obligation?", "What am I afraid will change if I admit this?"], ["Am I only considering the immediate outcome?", "Am I assuming another person’s motives?", "Am I losing sight of my longer-term priorities?", "Am I ignoring the broader context?", "Am I treating one setback as the whole story?", "Would another viewpoint change my understanding?"], ["Am I changing my judgment to gain approval?", "Am I letting criticism override my discernment?", "Am I seeking advice from too many sources?", "Am I afraid to disagree with an authority figure?", "Am I relying on popularity rather than evidence?", "Do I know which values are guiding my choice?"], ["Am I trying to control another person’s response?", "Am I demanding certainty before moving?", "Am I resisting an outcome I cannot change?", "Am I confusing understanding with agreement?", "Am I exhausting myself by predicting every possibility?", "What could I release without abandoning responsibility?"], ["Am I repeatedly asking others for reassurance?", "Am I avoiding sitting with uncertainty?", "Am I discounting my own observations?", "Am I searching for a perfect answer?", "Am I taking in so much advice that I feel less clear?", "Can I name what I already know?"], ["Am I repeating a familiar reaction without examining it?", "Am I overlooking how my choices affected the outcome?", "Am I focused on blame rather than learning?", "Am I refusing to adjust an old belief?", "Am I ignoring a boundary this experience revealed?", "What could I approach differently next time?"], ["Am I filling silence with screens or activity?", "Am I afraid of what I might notice in stillness?", "Am I expecting immediate answers from reflection?", "Am I postponing time alone with my thoughts?", "Am I confusing busyness with progress?", "Could a short daily pause help me listen?"], ["Am I deciding under pressure?", "Am I ignoring an important fact?", "Am I confusing obligation with desire?", "Am I assuming there are only two options?", "Am I giving fear more weight than evidence?", "Do I need more time or information?"], ["Am I rushing into the next step?", "Am I overlooking a consequence for myself?", "Am I ignoring a boundary that matters?", "Am I mistaking another person’s urgency for my own?", "Am I ready to accept uncertainty?", "Do I understand why I want to proceed?"]], "Soul Traveler": [["Am I giving a past experience too much authority over today?", "Am I trying to find meaning before acknowledging feelings?", "Am I confusing a recurring image with a confirmed memory?", "Am I avoiding a difficult present choice?", "Am I noticing a pattern I could document?", "Would reflecting on this experience support my current life?"], ["Am I holding a belief because it once brought comfort?", "Am I afraid of losing my identity if this belief changes?", "Am I treating one interpretation as the only possibility?", "Am I feeling obligated to repeat an old story?", "Am I ignoring how this belief affects my choices?", "Could I keep the lesson without keeping the limitation?"], ["Am I choosing familiar situations without noticing?", "Am I repeating an expectation in different relationships?", "Am I responding to the present as if it were the past?", "Am I overlooking my part in the pattern?", "Am I mistaking coincidence for proof?", "What observable behavior keeps repeating?"], ["Am I interpreting attachment as destiny?", "Am I overlooking how this connection affects me today?", "Am I afraid to let go of a familiar role?", "Am I assuming a spiritual meaning requires continued contact?", "Am I ignoring my boundaries?", "Could I honor the connection and still choose distance?"], ["Am I expecting the same lesson to appear in every setback?", "Am I changing my behavior or only recognizing the pattern?", "Am I overlooking practical steps I can take?", "Am I blaming my journey for choices I can change?", "Am I afraid to move beyond a familiar challenge?", "What would demonstrate that I have learned something?"], ["Am I calling discomfort a sign I should stay?", "Am I assuming familiarity means belonging?", "Am I reluctant to try something new?", "Am I overlooking whether this choice is healthy now?", "Am I confusing recognition with compatibility?", "Could I evaluate this situation on its present merits?"], ["Am I replaying an experience to find a different ending?", "Am I avoiding grief or disappointment?", "Am I expecting another person to repair the past?", "Am I overlooking what I survived or learned?", "Am I making the experience my entire identity?", "Could acknowledgment be enough for now?"], ["Am I limiting myself because of a story about who I was?", "Am I assuming my past determines my future?", "Am I using spiritual explanations to avoid current action?", "Am I comparing myself with an imagined earlier self?", "Am I missing opportunities available now?", "What can I choose independently of that story?"], ["Am I expecting this person to behave like someone else?", "Am I overlooking their actual actions?", "Am I feeling unusually responsible for this bond?", "Am I ignoring current warning signs?", "Am I assuming a recurring dynamic is unavoidable?", "What boundaries would help me assess this relationship?"], ["Am I calling unfamiliarity a warning?", "Am I afraid of starting without a guarantee?", "Am I comparing every new step with a past setback?", "Am I avoiding beginner-level mistakes?", "Am I waiting until I feel entirely ready?", "What small new experience could I safely try?"], ["Am I clinging to one explanation of my journey?", "Am I resisting a belief that no longer fits?", "Am I worried changing my understanding erases my experiences?", "Am I relying on others to define my story?", "Am I overlooking what my present values tell me?", "Could curiosity replace the need for certainty?"], ["Am I insisting on answers that are unavailable?", "Am I delaying decisions until I understand every pattern?", "Am I confusing unanswered questions with unfinished obligations?", "Am I afraid to outgrow an old identity?", "Am I overlooking present needs?", "What can I release while staying open to learning?"]], "Shadow": [["Am I hiding this trait because I fear judgment?", "Did I learn that this part of me was unacceptable?", "Am I confusing acknowledgment with acting on it?", "Am I afraid this changes how I see myself?", "Am I trying to be perfect rather than whole?", "Could I approach this part without labeling it bad?"], ["Am I criticizing myself for having a difficult feeling?", "Am I trying to eliminate a reaction before understanding it?", "Am I holding myself to harsher rules than others?", "Did someone teach me to distrust this part of me?", "Am I confusing compassion with excusing harmful actions?", "What would a less judgmental response look like?"], ["Am I afraid of the intensity of this emotion?", "Am I worried others will see it?", "Am I treating discomfort as danger?", "Did I learn to hide this emotion to stay accepted?", "Am I expressing it indirectly instead?", "Can I name it without immediately acting?"], ["Am I ashamed to need help?", "Am I worried my need will inconvenience someone?", "Have I learned that independence means needing nothing?", "Am I afraid of being refused?", "Am I minimizing a legitimate boundary?", "Could I state this need clearly and respectfully?"], ["Am I afraid admitting this will change how others see me?", "Am I judging myself by an old mistake?", "Am I assuming one thought defines my character?", "Did someone use shame to control me?", "Am I hiding rather than repairing something?", "Can I acknowledge this without punishing myself?"], ["Am I using humor to avoid naming the hurt?", "Am I telling myself it was not serious?", "Am I afraid of creating conflict?", "Am I suppressing an emotional response?", "Am I comparing my experience to someone else’s?", "What would I admit if nobody judged me?"], ["Am I afraid of anger or rejection?", "Am I relying on someone else’s approval for safety?", "Am I unsure what my limit actually is?", "Have I learned to prioritize peace over consent?", "Am I predicting a reaction without evidence?", "Could I practice setting this boundary in a safe way?"], ["Am I repeating a criticism I heard growing up?", "Am I confusing someone’s opinion with my identity?", "Am I afraid of being seen as difficult?", "Am I hiding a strength because it attracts attention?", "Am I rejecting a harmless preference?", "Could I choose my own view of this trait?"], ["Am I afraid anger will make me lose control?", "Am I using anger to mask hurt or fear?", "Am I suppressing it until it builds?", "Am I directing it at the wrong person?", "Is there an unmet need or boundary beneath it?", "How can I express it without harming anyone?"], ["Am I afraid honesty will cost me approval?", "Am I pretending agreement to avoid tension?", "Am I minimizing how I really feel?", "Am I worried about being called selfish?", "Am I expecting others to guess my feelings?", "Can I share what is true with appropriate boundaries?"], ["Am I holding myself responsible for something beyond my control?", "Am I avoiding accountability for something I can repair?", "Am I defining myself by one decision?", "Am I waiting for someone else to grant forgiveness?", "Am I confusing forgiveness with forgetting?", "What would self-forgiveness allow me to do differently?"], ["Am I rushing to fix what first needs attention?", "Am I afraid to sit with an uncomfortable truth?", "Am I trying to make this part disappear?", "Am I imposing a deadline on my healing?", "Am I listening only to what I want to hear?", "Could acknowledgment be the next step rather than change?"]], "Source Self": [["Am I expecting connection to feel a specific way?", "Am I comparing my experience with someone else’s?", "Am I distracted by an obligation to perform spiritually?", "Am I overlooking ordinary moments of connection?", "Am I interpreting uncertainty as absence?", "What practices genuinely help me feel connected?"], ["Am I afraid I have done something spiritually wrong?", "Am I interpreting ordinary difficulty as punishment?", "Am I letting someone else’s warnings shape my beliefs?", "Am I confusing fear with reverence?", "Am I avoiding questions about my faith?", "Can I approach connection without threatening myself?"], ["Am I waiting for someone to declare me worthy?", "Am I measuring worth by what I accomplish?", "Am I confusing acceptance with approval?", "Am I repeating a judgment someone taught me?", "Am I withholding compassion from myself?", "What would change if worth were not something to earn?"], ["Am I holding this belief out of habit rather than conviction?", "Am I afraid to examine it?", "Am I confusing a tradition with a personal truth?", "Am I relying on fear of consequences?", "Am I ignoring how the belief affects my well-being?", "Can I examine it without needing an immediate conclusion?"], ["Am I expecting flawless behavior before I can connect?", "Am I treating mistakes as spiritual failure?", "Am I comparing my progress with an ideal?", "Am I using spiritual practice to punish myself?", "Am I afraid of being imperfect in front of others?", "Could sincerity matter more than perfection?"], ["Am I rushing stillness because I want a message?", "Am I uncomfortable without stimulation?", "Am I demanding a particular result?", "Am I afraid of unanswered questions?", "Am I judging quiet time as unproductive?", "Can stillness be valuable without an answer?"], ["Am I copying someone else’s spiritual routine?", "Am I afraid to disappoint a teacher or community?", "Am I questioning whether my beliefs are my own?", "Am I keeping a practice that causes distress?", "Am I hesitant to set a spiritual boundary?", "Can I define connection in language that fits me?"], ["Am I ashamed of a feeling or aspect of myself?", "Am I repeating a message that I am unclean or unworthy?", "Am I equating difference with separation?", "Am I afraid my questions will be rejected?", "Am I withholding kindness from myself?", "Could I explore belonging without excluding part of me?"], ["Have I abandoned a practice that helped me feel steady?", "Am I trying to do too many rituals at once?", "Am I treating rest as a spiritual failure?", "Am I making spiritual practice another obligation?", "Am I overlooking simple grounding habits?", "What manageable practice would support me today?"], ["Am I expecting constant certainty?", "Am I interpreting a quiet period as abandonment?", "Am I comparing today with an intense past experience?", "Am I seeking repeated reassurance?", "Am I afraid to admit doubt?", "Can uncertainty coexist with meaningful connection?"], ["Am I feeling compelled to meet someone else’s standard?", "Am I worried I must always feel positive?", "Am I pushing past physical or emotional limits?", "Am I equating service with self-sacrifice?", "Am I afraid to say no to spiritual expectations?", "Which expectations can I choose to release?"], ["Am I trying to prove something to other people?", "Am I expecting signs on demand?", "Am I dismissing a quiet experience as inadequate?", "Am I afraid my connection will not be believed?", "Am I seeking validation instead of meaning?", "Can I allow this experience to remain personal?"]], "Brain": [["Am I switching tasks too frequently?", "Am I taking in information without breaks?", "Am I trying to make decisions while exhausted?", "Am I treating everything as urgent?", "Am I leaving no time to organize what I learn?", "Could reducing inputs ease this overload?"], ["Am I being interrupted repeatedly?", "Am I juggling more priorities than I can hold?", "Am I distracted by unresolved worries?", "Am I working in an overstimulating environment?", "Am I skipping planning or task boundaries?", "Would one task at a time be more effective?"], ["Am I sacrificing sleep for productivity?", "Am I treating downtime as wasted time?", "Am I staying mentally active right up to bedtime?", "Am I neglecting breaks during long tasks?", "Am I ignoring signs of fatigue?", "What could I change to protect recovery time?"], ["Am I rehearsing a worst-case scenario?", "Am I repeating a harsh self-judgment?", "Am I trying to solve something outside my control?", "Am I using repetition as a substitute for action?", "Am I overlooking evidence that contradicts the thought?", "Could writing it down expose the pattern?"], ["Am I reacting to a possibility as if it is certain?", "Am I overlooking the source of this thought?", "Am I jumping from one example to a general rule?", "Am I confusing a memory with current evidence?", "Am I relying on assumptions about others?", "What facts could I verify before deciding?"], ["Am I trying to learn without enough context?", "Am I expecting myself to understand immediately?", "Am I using a method that does not suit the task?", "Am I afraid to ask a clarifying question?", "Am I missing an example or demonstration?", "Would breaking the information into steps help?"], ["Am I relying on memory when I could use reminders?", "Am I taking on too many commitments?", "Am I losing track of information spread across places?", "Am I avoiding writing things down?", "Am I forgetting because I am distracted or tired?", "Could a consistent system reduce the burden?"], ["Am I replaying possibilities without making a plan?", "Am I researching past the point of usefulness?", "Am I mistaking worry for preparation?", "Am I seeking impossible certainty?", "Am I revisiting a decision already made?", "What concrete next step would move me forward?"], ["Am I making this decision under a deadline?", "Am I emotionally activated right now?", "Am I missing important information?", "Am I responding to someone else’s urgency?", "Am I assuming I must decide immediately?", "What would I gain by taking more time?"], ["Am I consuming too much news or social media?", "Am I exposed to constant sound or notifications?", "Am I staying in bright or crowded spaces too long?", "Am I ignoring signs of irritability or fatigue?", "Am I unable to find uninterrupted quiet?", "Which input could I reduce first?"], ["Am I pushing through mistakes that signal fatigue?", "Am I struggling to retain simple information?", "Am I becoming unusually impatient?", "Am I losing focus despite trying harder?", "Am I skipping meals, hydration, or sleep?", "Can I pause before returning to this task?"], ["Am I trying to keep every task in my head?", "Am I avoiding a written plan?", "Am I uncertain which task comes first?", "Am I carrying work I could delegate or discuss?", "Am I treating asking for support as failure?", "Would a small checklist make the next step clearer?"]], "Body": [["Am I sleeping fewer hours than I need?", "Am I ignoring fatigue to finish tasks?", "Am I missing recovery after physical exertion?", "Am I using caffeine to override tiredness?", "Am I resting only when I feel unwell?", "What safe adjustment would support rest?"], ["Am I skipping meals because I am busy?", "Am I overlooking thirst during the day?", "Am I eating in ways that leave me uncomfortable?", "Am I ignoring changing appetite cues?", "Am I putting other people’s schedules ahead of meals?", "Would planning basic food and water breaks help?"], ["Am I dismissing recurring pain?", "Am I staying in an uncomfortable position too long?", "Am I ignoring how activities affect symptoms?", "Am I postponing appropriate medical advice?", "Am I confusing discomfort with something I must tolerate?", "What could help me describe this symptom accurately?"], ["Am I pushing through exhaustion to meet expectations?", "Am I ignoring pain during an activity?", "Am I comparing my limits with someone else’s?", "Am I skipping rest between demanding tasks?", "Am I afraid to slow down?", "What boundary would make this demand manageable?"], ["Am I sitting still for longer than feels comfortable?", "Am I avoiding gentle movement because of uncertainty?", "Am I doing movements that aggravate discomfort?", "Am I expecting exercise to look a particular way?", "Am I missing opportunities to change positions?", "What movement is appropriate for my current abilities?"], ["Am I scheduling demanding activities without recovery?", "Am I expecting immediate energy after exertion?", "Am I neglecting sleep following a busy day?", "Am I taking on tasks despite ongoing fatigue?", "Am I overlooking cumulative strain?", "Could spacing activities make recovery easier?"], ["Am I waking without feeling rested?", "Am I noticing a persistent energy change?", "Am I keeping an irregular sleep schedule?", "Am I overlooking changes that warrant medical evaluation?", "Am I relying on stimulants to manage fatigue?", "What observations could I track and share with a clinician?"], ["Am I too warm or too cold in this space?", "Am I uncomfortable with the lighting or noise?", "Am I staying in a position that causes strain?", "Am I unable to access rest or water?", "Am I ignoring an environmental trigger?", "What practical adjustment can I make safely?"], ["Am I reacting strongly to certain sounds?", "Am I bothered by textures or tight clothing?", "Am I overwhelmed by lights or movement?", "Am I missing opportunities to step away?", "Am I judging myself for needing sensory relief?", "What accommodation might reduce discomfort?"], ["Am I delaying eating or drinking?", "Am I putting off using the bathroom?", "Am I ignoring a need to change position?", "Am I postponing medication or care prescribed for me?", "Am I overlooking rest because of obligations?", "Which basic need can I address now?"], ["Am I maintaining a routine that disrupts sleep?", "Am I scheduling too many activities close together?", "Am I overlooking accessible food and water?", "Am I leaving no recovery time?", "Am I expecting my energy to be identical every day?", "What simple routine change can I test?"], ["Have I noticed how long this symptom has lasted?", "Am I minimizing a symptom because it comes and goes?", "Am I delaying care because I am worried?", "Am I relying on a self-test to explain a physical condition?", "Am I tracking severity or associated changes?", "Do I need professional advice or urgent care for concerning symptoms?"]], "Heart": [["Am I afraid of feeling vulnerable?", "Am I distracting myself whenever this emotion appears?", "Am I telling myself this feeling is unacceptable?", "Am I worried about how others will respond?", "Am I confusing feeling with needing to act?", "Can I name this feeling without judging it?"], ["Am I regularly comforting others while exhausted?", "Am I struggling to ask for support?", "Am I afraid of appearing needy?", "Am I feeling responsible for everyone’s mood?", "Am I overlooking my own emotional limits?", "What support would help restore balance?"], ["Am I minimizing a meaningful loss?", "Am I trying to rush past sadness?", "Am I comparing my grief with someone else’s?", "Am I avoiding reminders because they are painful?", "Am I expecting grief to follow a timetable?", "Could I make space for acknowledgment and support?"], ["Am I anticipating disappointment before anything happens?", "Am I dismissing positive moments?", "Am I afraid happiness will not last?", "Am I expecting myself to stay guarded?", "Am I confusing joy with carelessness?", "Can I appreciate a good moment without guarantees?"], ["Am I avoiding an uncomfortable conversation?", "Am I afraid the person will reject my feelings?", "Am I unsure what I want to communicate?", "Am I expecting them to guess how I feel?", "Am I worried honesty will create conflict?", "How can I express myself respectfully and safely?"], ["Am I equating attention with affection?", "Am I giving more than I can sustain?", "Am I afraid I will be abandoned if I stop helping?", "Am I measuring my worth by usefulness?", "Am I ignoring whether care is reciprocal?", "What does being valued look like beyond being needed?"], ["Am I afraid to share that I feel unheard?", "Am I repeatedly choosing the wrong time to talk?", "Am I hoping someone will notice without being told?", "Am I dismissing my own need for listening?", "Am I remaining in conversations that invalidate me?", "What boundary or request might support understanding?"], ["Am I replaying a hurtful interaction?", "Am I waiting for an apology before processing my feelings?", "Am I avoiding support because it feels exposing?", "Am I minimizing the impact of what happened?", "Am I confusing letting go with approving the hurt?", "What would support me in processing this safely?"], ["Am I uncomfortable accepting help?", "Am I expecting affection to come with conditions?", "Am I pushing people away when they get close?", "Am I mistrusting sincere care because of past experiences?", "Am I afraid to depend on anyone at all?", "Could I practice receiving support in a small way?"], ["Am I dismissing a feeling because it seems irrational?", "Am I trying to explain it before naming it?", "Am I embarrassed by the intensity?", "Am I overlooking a recent trigger?", "Am I confusing feelings with facts?", "Can I allow uncertainty while still acknowledging the feeling?"], ["Am I expecting another person to calm me every time?", "Am I avoiding learning self-soothing skills?", "Am I blaming someone else for my internal reaction?", "Am I neglecting to communicate a specific need?", "Am I expecting mind-reading instead of conversation?", "What emotional regulation tools can I practice?"], ["Am I holding back because I fear judgment?", "Am I expressing distress in ways that hurt me or others?", "Am I unsure what boundary would make sharing safe?", "Am I choosing the wrong person or setting to disclose?", "Am I minimizing the importance of my experience?", "Could writing or speaking with a trusted person help?"]], "Chooser (You)": [["Am I making this choice to please someone else?", "Am I afraid of what will happen if I choose differently?", "Am I making this choice out of obligation?", "Am I seeking someone’s approval?", "Am I ignoring what I actually want?", "Am I choosing this because I believe I have no other option?"], ["Am I prioritizing logic while ignoring my feelings?", "Am I allowing my emotions to override information I already have?", "Am I dismissing my physical needs?", "Am I rushing to avoid discomfort?", "Am I missing information that could influence this decision?", "Am I giving someone else’s needs more consideration than my own?"], ["Am I afraid to take responsibility for the outcome?", "Do I believe this person’s judgment is better than mine?", "Am I trying to avoid conflict?", "Have I become dependent on someone else’s approval?", "Am I afraid of disappointing this person?", "Have I forgotten that I am allowed to choose for myself?"], ["Am I afraid of making the wrong decision?", "Am I afraid of losing someone or something?", "Am I expecting a past experience to repeat itself?", "Am I afraid of being judged?", "Am I afraid of what will change if I move forward?", "Am I interpreting uncertainty as danger?"], ["Am I avoiding responsibility for the outcome?", "Am I afraid my decision will hurt someone’s feelings?", "Am I hoping the situation will resolve without my involvement?", "Am I resisting a necessary change?", "Am I afraid of losing something familiar?", "Am I postponing a decision because I do not trust myself?"], ["Am I staying with what I know because change feels uncomfortable?", "Am I confusing familiarity with safety?", "Am I repeating a decision pattern learned earlier in life?", "Am I afraid I cannot manage something different?", "Am I holding on because I have already invested so much?", "Am I dismissing better options because they are unfamiliar?"], ["Am I afraid someone will reject me?", "Do I feel guilty when I say no?", "Am I afraid of disappointing someone?", "Do I believe my needs are less important?", "Am I trying to avoid an argument?", "Am I afraid someone will stop loving or supporting me?"], ["Am I avoiding a boundary because I fear someone’s reaction?", "Have I allowed an exception to become an expectation?", "Am I unclear about what I am willing to accept?", "Do I feel responsible for managing someone else’s feelings?", "Have I been inconsistent in maintaining this boundary?", "Am I afraid of what I might lose by enforcing it?"], ["Am I blaming my emotions for a choice I made?", "Am I using fear to justify avoiding responsibility?", "Am I blaming my body for not meeting unrealistic expectations?", "Am I ignoring information that another part of me is communicating?", "Am I criticizing myself instead of evaluating my decision?", "Am I allowing myself to learn from the outcome?"], ["Am I afraid to act without a guarantee?", "Am I seeking repeated reassurance before deciding?", "Am I confusing preparation with delaying?", "Am I afraid of making a mistake?", "Am I expecting to know every possible outcome?", "Am I overlooking a manageable next step?"], ["Am I refusing to reconsider because I already committed?", "Am I afraid changing my mind will make me look unreliable?", "Am I ignoring evidence that challenges my original decision?", "Am I staying with my decision out of pride?", "Am I worried about disappointing someone if I change direction?", "Am I allowing myself to adjust when circumstances change?"], ["Am I ignoring my body’s needs to satisfy someone else?", "Am I allowing my emotions to determine another person’s choices?", "Am I sacrificing my boundaries to maintain a relationship?", "Am I dismissing an important concern from one part of myself?", "Am I trying to control an outcome that involves another person’s autonomy?", "Am I taking responsibility for my needs without expecting someone else to meet all of them?"]]};
 const havenEightState={part:null,group:'Software',parity:null,question:null,screen:'intro',history:[],chartParity:null,fromChart:false};
 const havenEightQuick=[
- ['Alignment Checkpoint','alignment-checkpoint'],
- ['Sensory/Energetic Check','sensory-checks-section'],
- ['Muscle Testing Prompts','prompt-library-home'],
- ['Relationship Checkpoint','relationship-checkpoint'],
- ['Alignment Clearing Charts','alignment-clearing-charts']
+ ['The Self Checkpoint','alignment-checkpoint'],
+ ['The Sensory/Energetic Check','sensory-checks-section'],
+ ['Prompt Library','prompt-library-home'],
+ ['The Relationship Checkpoint','relationship-checkpoint'],
+ ['Clearing Chart','alignment-clearing-charts']
 ];
 const havenEightCharts=[
  ['Power Blocks','power'],['Core Blocks','core'],['Wound Clearings','wounds'],
@@ -11590,7 +11806,7 @@ function havenEightRender(){
    html+='<h3 style="color:#f5dfaa">Choose Odd or Even</h3><p>Use the same chart filter system as the other sections.</p><div class="locations-jumpbar">'+['odd','even'].map(v=>'<button type="button" class="locations-jumpchip" aria-pressed="'+(s.chartParity===v)+'" onclick="havenEightSetChartParity(\''+v+'\')">'+v[0].toUpperCase()+v.slice(1)+'</button>').join('')+'</div>';
    if(s.chartParity)html+=btn('Open Clearing Chart Choices','havenEightNativeCharts()');
   }
-  if(s.screen==='charts')html+='<p>Use the existing Alignment Clearing Charts below.</p>'+btn('Open Chart Choices','havenEightNativeCharts()');
+  if(s.screen==='charts')html+='<p>Use the existing Clearing Chart below.</p>'+btn('Open Chart Choices','havenEightNativeCharts()');
   if(s.screen==='stop')html+='<div class="prompt-question-box haven-eight-end-message" role="status"><h3>Go No Further</h3><p>You have your answer. No additional questions or clearing are needed for this check-in. Leave it here.</p></div>';
  }
  if(s.screen!=='intro')html+='<div class="prompt-utility"><button class="cup-back" type="button" onclick="havenEightBack()">← Go Back</button></div>';
@@ -12297,6 +12513,65 @@ body:has(#prompt-library-home .haven-inplace-clearing-section.active) #haven-eig
 #prompt-library-home #haven-eight-workspace,
 #prompt-library-home #haven-hidden-workspace,
 #prompt-library-home #haven-location-workspace {scroll-margin-top:16px;}
+
+
+/* The Readiness Checkpoint: clear a single selection without resetting the form. */
+.haven-prep-clear-one{flex:0 0 auto;min-height:28px;padding:4px 9px;font-size:.78rem;cursor:pointer;border-radius:8px;border:1px solid rgba(216,181,106,.35);background:rgba(216,181,106,.06);color:#f5dfaa;margin-left:auto}
+.haven-prep-clear-one:hover,.haven-prep-clear-one:focus-visible{background:rgba(216,181,106,.16);border-color:#d8b56a}
+
+/* Decoder only: dedicated preparation sections, before The Self Checkpoint */
+.haven-prep-section{scroll-margin-top:18px;border:1px solid rgba(216,181,106,.24);border-radius:20px;padding:clamp(14px,2.5vw,22px);margin:0 0 22px;background:rgba(255,255,255,.025)}
+.haven-prep-section h2{color:#f5dfaa;font-size:clamp(1.25rem,2.5vw,1.65rem);margin:4px 0 10px}
+.haven-prep-lead{color:#d6d0c5;line-height:1.5;margin:0 0 16px}
+.haven-prep-mode,.haven-prep-actions{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+.haven-prep-mode-btn,.haven-prep-reset,.haven-prep-next{cursor:pointer;min-height:44px;flex:1 1 180px;padding:10px 13px;border-radius:12px;font-weight:750;border:1px solid rgba(216,181,106,.42);background:rgba(216,181,106,.08);color:#f5dfaa}
+.haven-prep-mode-btn.is-selected,.haven-prep-next{color:#0a0907;background:linear-gradient(180deg,#cda95c,#9b793b)}
+.haven-prep-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.haven-prep-question{min-width:0;border:1px solid rgba(216,181,106,.22);border-radius:14px;background:rgba(7,7,9,.42);padding:12px}
+.haven-prep-question legend{color:#f5dfaa;font-weight:800;padding:0 5px;line-height:1.3}
+.haven-prep-number{color:#b7b0a0;font-size:.78rem;margin-right:5px}
+.haven-prep-question p{color:#f4f1ea;line-height:1.4;margin:6px 0 12px;font-size:.94rem}
+.haven-prep-options{display:flex;flex-wrap:wrap;gap:12px}
+.haven-prep-options label{font-size:.85rem;color:#e6dfd1;cursor:pointer;display:inline-flex;align-items:center;gap:5px}
+.haven-prep-options input{flex:none;accent-color:#d8b56a;width:16px;height:16px;margin:0}
+.haven-prep-question[data-skipped="true"]{display:none}
+.haven-prep-question:has(input[value="needs"]:checked){border-color:#e0a051}
+.haven-prep-status{color:#f5dfaa;line-height:1.45;background:rgba(216,181,106,.075);border-radius:12px;padding:12px;margin:16px 0}
+.haven-protocol-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:18px;align-items:start}
+.haven-protocol-card{min-width:0;border:1px solid rgba(216,181,106,.27);border-radius:14px;background:#17181f;overflow:hidden}
+.haven-protocol-card[open]{border-color:#d8b56a}
+.haven-protocol-card summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:60px;padding:13px;color:#fff;font-weight:800}
+.haven-protocol-card summary::-webkit-details-marker{display:none}
+.haven-protocol-card summary span{color:#f5dfaa;font-size:1.2rem}
+.haven-protocol-card[open] summary span{transform:rotate(45deg)}
+.haven-protocol-body{padding:12px 16px;border-top:1px solid rgba(216,181,106,.25);color:#d6d0c5;line-height:1.45}
+.haven-protocol-body p{margin:0 0 10px}.haven-protocol-body ol{margin:0;padding-left:20px}.haven-protocol-body li{margin:0 0 9px}
+.haven-client-prep{border:1px solid rgba(216,181,106,.35);border-radius:16px;padding:16px;background:rgba(216,181,106,.045)}
+.haven-client-prep h3{color:#f5dfaa;margin:0 0 8px;font-size:1.16rem}
+.haven-client-prep-steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;list-style:none;counter-reset:prep;margin:0;padding:0}
+.haven-client-prep-steps li{counter-increment:prep;display:flex;flex-direction:column;gap:8px;border:1px solid rgba(255,255,255,.10);border-radius:12px;padding:12px;color:#d6d0c5;line-height:1.42}
+.haven-client-prep-steps li::before{content:counter(prep,decimal-leading-zero);color:#f5dfaa;font-weight:800;font-size:.85rem}
+.haven-client-prep-steps strong{color:#fff}
+@media(max-width:700px){.haven-prep-list,.haven-protocol-grid,.haven-client-prep-steps{grid-template-columns:minmax(0,1fr)}.haven-prep-actions{flex-direction:column}.haven-prep-mode-btn{flex-basis:auto}.haven-prep-question{padding:11px}}
+
+/* Compact readiness cards; keep the mobile single-column checklist and full-size tap targets. */
+#readiness-checkpoint .haven-prep-mode { gap:8px; margin:12px 0; }
+#readiness-checkpoint .haven-prep-mode-btn { min-height:42px; padding:8px 12px; }
+#readiness-checkpoint .haven-prep-list { gap:8px 10px; align-items:start; }
+#readiness-checkpoint .haven-prep-question { padding:8px 10px; border-radius:12px; }
+#readiness-checkpoint .haven-prep-question legend { line-height:1.2; }
+#readiness-checkpoint .haven-prep-question p { margin:4px 0 8px; line-height:1.3; }
+#readiness-checkpoint .haven-prep-options { gap:7px 10px; align-items:center; }
+#readiness-checkpoint .haven-prep-options label { min-height:30px; }
+#readiness-checkpoint .haven-prep-clear-one { min-height:30px; }
+#readiness-checkpoint .haven-prep-actions { margin:10px 0 0; }
+#readiness-checkpoint .haven-prep-reset { flex:0 1 auto; min-width:190px; }
+@media(max-width:700px) {
+  #readiness-checkpoint .haven-prep-question { padding:8px 9px; }
+  #readiness-checkpoint .haven-prep-list { gap:8px; }
+  #readiness-checkpoint .haven-prep-reset { width:100%; }
+}
+
 </style>
 <script id="haven-prompt-all-categories-auto-scroll">
 (function(){
@@ -12358,6 +12633,126 @@ body:has(#prompt-library-home .haven-inplace-clearing-section.active) #haven-eig
     if(!(panel instanceof HTMLDetailsElement) || !panel.open || !panel.closest('#prompt-library-home'))return;
     requestAnimationFrame(()=>{if(visible(panel))panel.scrollIntoView({block:'start',behavior:'instant'});});
   },true);
+})();
+</script>
+
+<script>
+/* Readiness: two distinct, independently tracked checklists. */
+(function(){
+  const initialized=new WeakSet();
+  const selfQuestions=[
+    ['Quiet & Privacy','Am I in a quiet, comfortable, private space where I can participate without being overheard or interrupted?'],
+    ['Distractions','Have I silenced notifications, put aside other tasks, and given myself uninterrupted time for this session?'],
+    ['Emotional Steadiness','Have I given myself a chance to settle after any argument, stressful exchange, or upsetting event so I can be fully present?'],
+    ['Physical Comfort','Have I taken care of immediate needs such as water, food, the restroom, medication as prescribed, or a comfortable seat?'],
+    ['Clear Mind','Am I alert and able to follow the conversation, make my own decisions, and ask questions?'],
+    ['Grounding','Have I taken a few moments to breathe, center myself, and notice how I feel before starting?'],
+    ['Session Intention','Do I know what I would like to explore or ask about, without needing a particular answer?'],
+    ['Openness & Discernment','Am I willing to listen thoughtfully while remembering that I can question, disagree, or decide what does not fit?'],
+    ['Comfort & Consent','Do I understand what kind of reading or session I am receiving, and that I can decline a topic or stop at any time?'],
+    ['Expectations & Boundaries','Have I set realistic expectations, and do I know what I do not want to discuss or share today?'],
+    ['Support & Reflection','Do I have a way to take notes or reflect afterward, and someone I can contact if difficult feelings come up?'],
+    ['Final Personal Check','Am I comfortable beginning now, or is there anything I need to change, ask, or reschedule first?']
+  ];
+  // Keep the practitioner checklist in source data rather than reading it back
+  // from a dashboard that may have been rerendered after the first view.
+  const clientQuestions=[
+    ['Personal Readiness','Am I physically, mentally, and emotionally able to give this session my attention?'],
+    ['Grounding','Have I centered myself and checked whether I need a grounding routine?'],
+    ['Permission Within My Practice','Have I asked my personal practice-based permission questions, without treating the answer as a substitute for consent or safety?'],
+    ['Client Consent','Has the client freely agreed to the purpose and activities of this session, and do they understand they can stop?'],
+    ['Boundaries','Have I established my personal and professional boundaries?'],
+    ['Purpose','Do I understand what we are working on today without forcing an outcome?'],
+    ['Scope','Is this session within my abilities and appropriate for the client’s needs?'],
+    ['Environment','Is the setting private, comfortable, and reasonably free of distractions?'],
+    ['Client Readiness','Have I checked directly that the client is comfortable and willing to participate?'],
+    ['Energy and Capacity','Do I have the time, stamina, and attention for this work?'],
+    ['Stop Conditions','Do I know when to pause, stop, or suggest professional support if distress or health concerns arise?'],
+    ['Final Review','Is there anything else I need to address before starting?']
+  ];
+  const practitionerLead='Prepare as the practitioner before teaching, reading, or clearing with someone else. Review your readiness, their informed consent, your scope, boundaries, and stop conditions.';
+  const recipientLead='Prepare as the person receiving a reading or doing your own work. Make sure your space, body, attention, intentions, and boundaries are ready. These checks are for you—not the practitioner.';
+  function initialize(root){
+    if(!root || initialized.has(root))return;
+    initialized.add(root);
+    const items=Array.from(root.querySelectorAll('[data-readiness-item]'));
+    const buttons=Array.from(root.querySelectorAll('[data-prep-mode]'));
+    const status=root.querySelector('#readiness-status');
+    const lead=root.querySelector('.haven-prep-lead');
+    const answers={client:Array(items.length).fill(null),self:Array(items.length).fill(null)};
+    let mode=root.querySelector('[data-prep-mode][aria-pressed="true"]')?.dataset.prepMode||'client';
+    const allQuestions={client:clientQuestions,self:selfQuestions};
+    function saveAnswers(){
+      items.forEach((item,i)=>{answers[mode][i]=item.querySelector('input[type="radio"]:checked')?.value||null;});
+    }
+    function paint(){
+      const questions=allQuestions[mode];
+      items.forEach((item,i)=>{
+        const entry=questions[i];
+        if(!entry)return;
+        const legend=item.querySelector('legend');
+        const number=legend?.querySelector('.haven-prep-number');
+        if(legend){legend.replaceChildren();if(number)legend.appendChild(number);legend.appendChild(document.createTextNode(' '+entry[0]));}
+        const prompt=item.querySelector('p'); if(prompt)prompt.textContent=entry[1];
+        const options=item.querySelector('.haven-prep-options');
+        if(options)options.setAttribute('aria-label',entry[0]+' status');
+        item.dataset.skipped='false';
+        item.querySelectorAll('input[type="radio"]').forEach(r=>{r.checked=answers[mode][i]===r.value;});
+        item.querySelector('.haven-prep-clear-one')?.setAttribute('aria-label','Clear answer for '+entry[0]);
+      });
+      if(lead)lead.textContent=mode==='client'?practitionerLead:recipientLead;
+      buttons.forEach(button=>{
+        const active=button.dataset.prepMode===mode;
+        button.classList.toggle('is-selected',active);
+        button.setAttribute('aria-pressed',String(active));
+      });
+      refresh();
+    }
+    function refresh(){
+      let reviewed=0,needs=0;
+      items.forEach((item,i)=>{
+        const answer=item.querySelector('input[type="radio"]:checked')?.value;
+        if(answer){reviewed++;if(answer==='needs')needs++;}
+      });
+      if(!status)return;
+      const who=mode==='client'?'practitioner':'personal';
+      if(needs)status.textContent=`${reviewed} of ${items.length} ${who} items reviewed. ${needs} item(s) need attention. Address these before beginning.`;
+      else if(reviewed===items.length)status.textContent=`All ${items.length} ${who} items reviewed. Confirm your answers support proceeding; a completed checklist does not guarantee safety or consent.`;
+      else status.textContent=`${reviewed} of ${items.length} ${who} items reviewed. Complete your review before beginning.`;
+    }
+    items.forEach((item,i)=>{
+      const options=item.querySelector('.haven-prep-options');
+      if(options && !options.querySelector('.haven-prep-clear-one')){
+        const clear=document.createElement('button');
+        clear.type='button';clear.className='haven-prep-clear-one';clear.textContent='Clear answer';
+        clear.addEventListener('click',()=>{
+          answers[mode][i]=null;
+          item.querySelectorAll('input[type="radio"]').forEach(r=>r.checked=false);
+          refresh();
+        });
+        options.appendChild(clear);
+      }
+      item.querySelectorAll('input[type="radio"]').forEach(r=>r.addEventListener('change',()=>{saveAnswers();refresh();}));
+    });
+    buttons.forEach(button=>button.addEventListener('click',()=>{
+      if(mode===button.dataset.prepMode)return;
+      saveAnswers(); mode=button.dataset.prepMode; paint();
+    }));
+    root.querySelector('#readiness-reset')?.addEventListener('click',()=>{
+      answers[mode].fill(null);
+      items.forEach(item=>item.querySelectorAll('input[type="radio"]').forEach(r=>r.checked=false));
+      refresh();
+    });
+    paint();
+  }
+  const observer=new MutationObserver(()=>initialize(document.getElementById('readiness-checkpoint')));
+  function start(){
+    initialize(document.getElementById('readiness-checkpoint'));
+    const dashboard=document.getElementById('quickStartStatic');
+    observer.observe(dashboard||document.body,{childList:true,subtree:!dashboard});
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start,{once:true});
+  else start();
 })();
 </script>
 </body>
