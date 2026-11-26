@@ -4896,6 +4896,173 @@ html, body { max-width: 100%; overflow-x: hidden; }
   .haven-footer-link-copy small{font-size:.79rem;}
   .haven-footer-soon{font-size:.57rem;padding:6px;}
 }
+
+/* Separate client and personal grounding without changing readiness controls. */
+#grounding-protocol .haven-prep-mode{gap:8px;margin:12px 0 16px}
+#grounding-protocol .haven-prep-mode-btn{min-height:44px;padding:9px 12px}
+#grounding-protocol .haven-grounding-content[hidden]{display:none!important}
+#grounding-protocol .haven-client-prep{margin-bottom:16px}
+#grounding-protocol .haven-protocol-grid{margin-bottom:0}
+@media(max-width:700px){
+ #grounding-protocol .haven-prep-mode{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ #grounding-protocol .haven-prep-mode-btn{min-width:0;flex:none;padding:10px 7px;font-size:.84rem;line-height:1.2}
+}
+
+/* Direct-select preparation — client and personal modes, no parity drilldown. */
+#readiness-checkpoint .haven-prep-focus-picker{border:1px solid rgba(216,181,106,.23);border-radius:14px;background:rgba(216,181,106,.035);padding:12px;margin:14px 0}
+#readiness-checkpoint .haven-prep-focus-picker h3{font-size:1.02rem;color:#f5dfaa;margin:0 0 6px}
+#readiness-checkpoint .haven-prep-focus-picker .haven-prep-lead{font-size:.89rem;margin:0 0 12px;line-height:1.42}
+#readiness-checkpoint .haven-prep-focus-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+#readiness-checkpoint .haven-prep-focus-button{min-width:0;display:flex;align-items:center;gap:8px;min-height:42px;text-align:left;padding:9px 10px;border-radius:10px;border:1px solid rgba(216,181,106,.26);background:#17181f;cursor:pointer;color:var(--text);font-weight:700;font-size:.83rem;line-height:1.2}
+#readiness-checkpoint .haven-prep-focus-button:hover,#readiness-checkpoint .haven-prep-focus-button[aria-pressed="true"]{border-color:#d8b56a;background:rgba(216,181,106,.15)}
+#readiness-checkpoint .haven-prep-focus-num{color:#f5dfaa;flex:0 0 auto;font-size:.74rem}
+#readiness-checkpoint .haven-prep-question.is-focus{border-color:#d8b56a;box-shadow:0 0 0 2px rgba(216,181,106,.14),0 0 16px rgba(216,181,106,.08)}
+#grounding-protocol .haven-prep-step-picker{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:12px 0 14px}
+#grounding-protocol .haven-prep-step{min-width:0;border:1px solid rgba(216,181,106,.27);border-radius:13px;background:rgba(255,255,255,.035);overflow:hidden;align-self:start}
+#grounding-protocol .haven-prep-step summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:9px;min-height:60px;padding:11px;color:var(--text);font-size:.94rem;font-weight:750;line-height:1.25}
+#grounding-protocol .haven-prep-step summary::-webkit-details-marker{display:none}
+#grounding-protocol .haven-prep-step[open]{border-color:#d8b56a;background:rgba(216,181,106,.08)}
+#grounding-protocol .haven-prep-step-num{color:#f5dfaa;font-size:.77rem;flex:0 0 auto}
+#grounding-protocol .haven-prep-step-plus{color:#f5dfaa;font-size:1.25rem;margin-left:auto}
+#grounding-protocol .haven-prep-step[open] .haven-prep-step-plus{font-size:0}
+#grounding-protocol .haven-prep-step[open] .haven-prep-step-plus:after{content:'−';font-size:1.25rem}
+#grounding-protocol .haven-prep-step-body{border-top:1px solid rgba(216,181,106,.18);padding:12px 13px;color:var(--muted);line-height:1.47;font-size:.91rem}
+@media(max-width:850px){#readiness-checkpoint .haven-prep-focus-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){#readiness-checkpoint .haven-prep-focus-picker{padding:10px}#readiness-checkpoint .haven-prep-focus-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}#readiness-checkpoint .haven-prep-focus-button{font-size:.78rem;min-height:49px;padding:8px}#grounding-protocol .haven-prep-step-picker{grid-template-columns:1fr}#grounding-protocol .haven-prep-step summary{min-height:54px}}
+
+
+/* ODD / EVEN direct selection for preparation only; does not waive readiness requirements. */
+.haven-parity-picker{display:flex;gap:9px;flex-wrap:wrap;margin:12px 0 13px}
+.haven-parity-btn{flex:1 1 90px;min-height:43px;cursor:pointer;border:1px solid rgba(216,181,106,.4);border-radius:11px;color:#f5dfaa;background:rgba(216,181,106,.08);font-weight:800;font-size:.89rem;letter-spacing:.04em}
+.haven-parity-btn.is-selected{background:linear-gradient(180deg,#cda95c,#9b793b);border-color:#d8b56a;color:#0a0907}
+.haven-parity-btn:focus-visible{outline:2px solid #f5dfaa;outline-offset:2px}
+#readiness-checkpoint .haven-prep-focus-button[hidden],#grounding-protocol .haven-prep-step[hidden]{display:none!important}
+@media(max-width:650px){.haven-parity-picker{gap:7px;margin:10px 0}.haven-parity-btn{flex:1 1 0;min-height:43px;font-size:.82rem;padding:9px 6px}}
+
+/* Readiness correction routes & ten-step grounding index */
+#readiness-checkpoint .haven-attention-guide { margin:10px 0 4px; padding:13px; border:1px solid rgba(216,181,106,.35); border-radius:13px; background:rgba(216,181,106,.065); min-width:0; }
+#readiness-checkpoint .haven-attention-guide[hidden] { display:none!important; }
+#readiness-checkpoint .haven-attention-guide > strong { color:#f5dfaa; display:block; margin-bottom:6px; }
+#readiness-checkpoint .haven-attention-guide p { color:#d9d3c6; font-size:.89rem; line-height:1.42; margin:5px 0 12px; }
+#readiness-checkpoint .haven-attention-choices { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:9px; }
+#readiness-checkpoint .haven-attention-choices button,#readiness-checkpoint .haven-clearing-route button { border:1px solid rgba(216,181,106,.35); background:#17181f; color:#f5dfaa; border-radius:11px; min-width:0; min-height:43px; padding:10px; font-weight:750; cursor:pointer; }
+#readiness-checkpoint .haven-attention-choices button:hover,#readiness-checkpoint .haven-clearing-route button:hover { border-color:#d8b56a; background:rgba(216,181,106,.16); }
+#readiness-checkpoint .haven-clearing-route { margin-top:13px; border-top:1px solid rgba(216,181,106,.2); padding-top:12px; }
+#readiness-checkpoint .haven-clearing-route[hidden] { display:none!important; }
+#readiness-checkpoint .haven-clearing-route > strong { display:block; color:#f5dfaa; margin-bottom:9px; }
+#readiness-checkpoint .haven-clearing-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; }
+#grounding-protocol .haven-grounding-filter { padding:12px; border:1px solid rgba(216,181,106,.28); background:rgba(216,181,106,.05); border-radius:14px; margin:0 0 16px; }
+#grounding-protocol .haven-grounding-filter .haven-prep-lead { margin:0 0 9px; font-size:.87rem; }
+#grounding-protocol .haven-grounding-filter .haven-parity-picker { margin:0; }
+#grounding-protocol .haven-grounding-number { color:#f5dfaa; font-size:.8rem; font-weight:850; margin-right:11px; flex:0 0 auto; }
+#grounding-protocol .haven-prep-step[hidden],#grounding-protocol .haven-protocol-card[hidden] { display:none!important; }
+@media(max-width:700px){#readiness-checkpoint .haven-clearing-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#readiness-checkpoint .haven-attention-guide{padding:11px}}
+
+
+/* Wound clearing card sentences: readable body weight rather than heavy bold. */
+[data-section="wounds"] .power-modern-choice:not(.power-modern-category) > strong {
+  font-weight:500 !important;
+  line-height:1.38;
+  letter-spacing:normal;
+}
+
+/* Readiness return path: consistent across grounding and clearing charts. */
+.haven-readiness-return-wrap{display:flex;justify-content:flex-start;align-items:center;margin:0 0 14px;gap:8px}
+.haven-readiness-return-btn{cursor:pointer;min-height:42px;border:1px solid rgba(216,181,106,.5)!important;background:rgba(216,181,106,.12)!important;color:#f5dfaa!important;font-weight:750;padding:10px 13px;border-radius:11px;white-space:normal;text-align:left}
+.haven-readiness-return-btn:hover,.haven-readiness-return-btn:focus-visible{background:rgba(216,181,106,.22)!important;border-color:#d8b56a!important}
+.haven-readiness-chart-return{margin:10px 0 15px}
+.haven-readiness-return-highlight{outline:2px solid rgba(216,181,106,.75);outline-offset:3px;box-shadow:0 0 0 4px rgba(216,181,106,.13)!important}
+@media(max-width:700px){.haven-readiness-return-wrap{width:100%}.haven-readiness-return-btn{width:100%;text-align:center;font-size:.9rem}}
+
+/* Typography-only: improve readability in the spacious preparation accordions. */
+#readiness-checkpoint .haven-prep-question legend {font-size:1.08rem;line-height:1.4;}
+#readiness-checkpoint .haven-prep-number {font-size:.91rem;}
+#readiness-checkpoint .haven-prep-question p {font-size:1.06rem;line-height:1.5;}
+#readiness-checkpoint .haven-prep-options label {font-size:.95rem;line-height:1.3;}
+#readiness-checkpoint .haven-prep-clear-one {font-size:.87rem;}
+#readiness-checkpoint .haven-prep-focus-picker h3 {font-size:1.17rem;}
+#readiness-checkpoint .haven-prep-focus-picker .haven-prep-lead {font-size:1rem;line-height:1.5;}
+#readiness-checkpoint .haven-prep-focus-button {font-size:.94rem;line-height:1.3;}
+#readiness-checkpoint .haven-parity-btn,
+#grounding-protocol .haven-parity-btn {font-size:1rem;}
+#readiness-checkpoint .haven-attention-guide,
+#readiness-checkpoint .haven-prep-status {font-size:1rem;line-height:1.5;}
+#readiness-checkpoint .haven-attention-guide button {font-size:.97rem;}
+#readiness-checkpoint .haven-prep-mode-btn,
+#grounding-protocol .haven-prep-mode-btn {font-size:1.02rem;}
+#grounding-protocol .haven-client-prep h3 {font-size:1.28rem;}
+#grounding-protocol .haven-client-prep .haven-prep-lead,
+#grounding-protocol .haven-grounding-filter .haven-prep-lead {font-size:1rem;line-height:1.5;}
+#grounding-protocol .haven-prep-step summary,
+#grounding-protocol .haven-protocol-card summary {font-size:1.06rem;line-height:1.4;}
+#grounding-protocol .haven-prep-step-body,
+#grounding-protocol .haven-protocol-body {font-size:1.01rem;line-height:1.6;}
+@media(max-width:700px){
+ #readiness-checkpoint .haven-prep-question legend {font-size:1rem;}
+ #readiness-checkpoint .haven-prep-question p {font-size:1rem;}
+ #readiness-checkpoint .haven-prep-options label {font-size:.91rem;}
+ #readiness-checkpoint .haven-prep-focus-button {font-size:.91rem;}
+ #grounding-protocol .haven-prep-step summary,
+ #grounding-protocol .haven-protocol-card summary {font-size:1rem;}
+ #grounding-protocol .haven-prep-step-body,
+ #grounding-protocol .haven-protocol-body {font-size:.98rem;}
+}
+
+
+/* DRILLDOWN TYPOGRAPHY RULE — body copy stays regular; existing title weight is untouched. */
+/* Prose and descriptive copy throughout all accordion / drilldown screens. */
+:is(.section, .section-group, .checkpoint-split-section, .prompt-library-wrap, .prompt-library-landing,
+    .relationship-play-panel, .relationship-chess-panel, .cup-panel, .haven-prep-card,
+    #readiness-checkpoint, #grounding-protocol)
+  :is(p:not([class*="title"]):not([class*="heading"]):not(#prompt-active-category),
+      li, dd, blockquote, .context, .note, .quick-start-desc,
+      .table-text, .paired-text, .location-item, .vitals-wide-text,
+      .vitals-bucket-text, .vitals-definition-text,
+      .prompt-library-home-category-copy small, .prompt-library-tagline,
+      .prompt-library-group-description, .prompt-entry-description,
+      .sensory-entry-description, .sensory-emotion-description,
+      .relationship-chess-sub, .relationship-flow-step,
+      .relationship-boundary-explanation, .relationship-chess-move-description,
+      .relationship-chess-piece-description, .relationship-chess-objective-description,
+      .amibeing-body p, .haven-eight-copy, .haven-eight-muted,
+      .precheck-explanation, .glossary-entry p, .glossary-restore-definition,
+      .step-detail, .step-description, .description, .explanation) {
+  font-weight:400 !important;
+}
+/* Explicit emphasis inside prose is still prose, not a heading. */
+:is(.section, .section-group, .checkpoint-split-section, .prompt-library-wrap, .prompt-library-landing,
+    #readiness-checkpoint, #grounding-protocol)
+  :is(p:not([class*="title"]):not([class*="heading"]):not(#prompt-active-category),
+      li, dd, blockquote, .context, .note, .table-text, .paired-text,
+      .location-item, .vitals-wide-text, .vitals-bucket-text,
+      .vitals-definition-text, .description, .explanation,
+      .sensory-entry-description, .sensory-emotion-description)
+  :is(b, strong, em) {font-weight:400 !important;}
+/* Chart statements and clearance sentence bodies (not card titles or number codes). */
+:is(.check-clearing-subject, .check-clearing-description,
+    .check-clearing-text, .check-clearing-phrase,
+    .power-modern-text, .power-modern-description,
+    .wound-text, .wound-statement, .restore-text,
+    .chart-statement, .clearing-statement,
+    .table-row .table-text, .paired-row .paired-text) {
+  font-weight:400 !important;
+}
+
+
+/* Complete Root, Suppression and System drilldowns: readable, mobile-friendly, without changing original cards */
+.haven-block-completion{margin:22px 0;padding:18px;border:1px solid rgba(216,181,106,.3);border-radius:18px;background:rgba(216,181,106,.04)}
+.haven-block-completion h4{margin:0 0 8px;color:#f5dfaa;font-size:1.16rem}
+.haven-block-completion p,.haven-block-note{font-weight:400;line-height:1.5;color:var(--muted)}
+.haven-block-step-title{color:#f5dfaa;font-weight:700;margin:20px 0 10px}
+.haven-block-options{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:9px}
+.haven-block-completion .power-flow-option{min-height:46px;font-weight:400}
+.haven-block-location-label{display:block;font-weight:400;color:var(--text);margin:8px 0 12px}
+.haven-block-location-label input{display:block;min-width:0;width:100%;margin-top:8px;font-weight:400}
+.haven-block-statement{padding:14px;border:1px solid rgba(216,181,106,.18);border-radius:12px;background:rgba(0,0,0,.25);line-height:1.55;font-weight:400}
+.haven-block-return{padding:12px 16px;margin:0 0 14px;border:1px solid rgba(216,181,106,.4);border-radius:14px;background:#18191f}
+.haven-block-return strong{color:#f5dfaa}.haven-block-return p{color:var(--muted);font-weight:400}
+@media(max-width:650px){.haven-block-completion{padding:13px}.haven-block-options{grid-template-columns:repeat(2,minmax(0,1fr))}}
+#search-results[hidden]{display:none!important;}
 </style>
 <style id="ami-checkpoint-corrected">
 .relationship-ami-question-button{width:100%;min-width:0;text-align:left;display:flex;align-items:center;gap:10px;padding:13px;border:1px solid rgba(216,181,106,.3);border-radius:12px;background:#191a20;color:white;cursor:pointer}
@@ -5199,7 +5366,7 @@ body:has(#prompt-library-inline-results.haven-eight-chart-active:not([hidden])) 
         <button class="dashboard-jump-tab" type="button" onclick="window.location.href='healers-corner.html'">The Healer's Corner</button>
       </div>
       <div class="search-row">
-        <input id="global-search" type="text" placeholder="Search a code, phrase, wound, loop, trap, or restore..." />
+        <input id="global-search" type="text" placeholder="Type a word or code to search the workbook app data." aria-label="Search the workbook app data" />
         <select id="section-filter">
           <option value="all">All sections</option>
           <option value="power">Power Codes</option>
@@ -5228,12 +5395,11 @@ Ask: Is this person...?</option>
         </select>
         <button class="clear-btn" id="enterBtn">Clear</button>
       </div>
-      <div id="search-results">Type a word or code to search the workbook app data.</div>
+      <div id="search-results" aria-live="polite" hidden></div>
     </div>
   <div id="quickStartStatic"></div>
   <div id="content"></div>
   <nav class="site-nav-footer haven-footer" aria-label="Explore the Haven and connected experiences">
-    <div class="haven-footer-eyebrow">THE HAVEN OF ALIGNMENT</div>
     <h2 class="haven-footer-heading">Explore More</h2>
     <div class="site-nav-tabs haven-footer-grid">
       <div class="site-nav-tab haven-footer-link haven-footer-placeholder" aria-label="The Haven of Alignment School of the Gifted, coming soon">
@@ -5826,6 +5992,7 @@ function renderQuickStart() {
 <h2 id="readiness-heading">Before You Begin</h2>
 <p class="haven-prep-lead">Review the essentials before personal clearing, practitioner work, or an instructional session. Choose a session type, then review each item. Permission questions used in your spiritual practice never replace another person's consent or real-world safety judgment.</p>
 <div class="haven-prep-mode" role="group" aria-label="Session type"><button type="button" class="haven-prep-mode-btn is-selected" data-prep-mode="client" aria-pressed="true">Working With a Client</button><button type="button" class="haven-prep-mode-btn" data-prep-mode="self" aria-pressed="false">Working on Myself</button></div>
+<div class="haven-prep-focus-picker" aria-label="Choose a readiness focus"><h3>Choose a Readiness Focus</h3><p class="haven-prep-lead">Select the item you need to address, or review the checklist below. Consent, boundaries, and safety still need to be confirmed before work begins.</p><div class="haven-parity-picker" role="group" aria-label="Choose odd or even readiness items"><button type="button" class="haven-parity-btn" data-readiness-parity="odd" aria-pressed="false">ODD</button><button type="button" class="haven-parity-btn" data-readiness-parity="even" aria-pressed="false">EVEN</button><button type="button" class="haven-parity-btn is-selected" data-readiness-parity="all" aria-pressed="true">ALL</button></div><div class="haven-prep-focus-grid" role="group" aria-label="Readiness items"></div></div>
 <div class="haven-prep-list"><fieldset class="haven-prep-question" data-readiness-item="0"><legend><span class="haven-prep-number">01</span> Personal Readiness</legend><p>Am I physically, mentally, and emotionally able to give this session my attention?</p><div class="haven-prep-options" role="group" aria-label="Personal Readiness status"><label><input type="radio" name="readiness-0" value="ready"> Confirmed</label><label><input type="radio" name="readiness-0" value="needs"> Needs attention</label><label><input type="radio" name="readiness-0" value="na"> Not applicable</label></div></fieldset><fieldset class="haven-prep-question" data-readiness-item="1"><legend><span class="haven-prep-number">02</span> Grounding</legend><p>Have I centered myself and checked whether I need a grounding routine?</p><div class="haven-prep-options" role="group" aria-label="Grounding status"><label><input type="radio" name="readiness-1" value="ready"> Confirmed</label><label><input type="radio" name="readiness-1" value="needs"> Needs attention</label><label><input type="radio" name="readiness-1" value="na"> Not applicable</label></div></fieldset><fieldset class="haven-prep-question" data-readiness-item="2"><legend><span class="haven-prep-number">03</span> Permission Within My Practice</legend><p>Have I asked my personal practice-based permission questions, without treating the answer as a substitute for consent or safety?</p><div class="haven-prep-options" role="group" aria-label="Permission Within My Practice status"><label><input type="radio" name="readiness-2" value="ready"> Confirmed</label><label><input type="radio" name="readiness-2" value="needs"> Needs attention</label><label><input type="radio" name="readiness-2" value="na"> Not applicable</label></div></fieldset><fieldset class="haven-prep-question" data-readiness-item="3"><legend><span class="haven-prep-number">04</span> Client Consent</legend><p>Has the client freely agreed to the purpose and activities of this session, and do they understand they can stop?</p><div class="haven-prep-options" role="group" aria-label="Client Consent status"><label><input type="radio" name="readiness-3" value="ready"> Confirmed</label><label><input type="radio" name="readiness-3" value="needs"> Needs attention</label><label><input type="radio" name="readiness-3" value="na"> Not applicable</label></div></fieldset><fieldset class="haven-prep-question" data-readiness-item="4"><legend><span class="haven-prep-number">05</span> Boundaries</legend><p>Have I established my personal and professional boundaries?</p><div class="haven-prep-options" role="group" aria-label="Boundaries status"><label><input type="radio" name="readiness-4" value="ready"> Confirmed</label><label><input type="radio" name="readiness-4" value="needs"> Needs attention</label><label><input type="radio" name="readiness-4" value="na"> Not applicable</label></div></fieldset><fieldset class="haven-prep-question" data-readiness-item="5"><legend><span class="haven-prep-number">06</span> Purpose</legend><p>Do I understand what we are working on today without forcing an outcome?</p><div class="haven-prep-options" role="group" aria-label="Purpose status"><label><input type="radio" name="readiness-5" value="ready"> Confirmed</label><label><input type="radio" name="readiness-5" value="needs"> Needs attention</label><label><input type="radio" name="readiness-5" value="na"> Not applicable</label></div></fieldset><fieldset class="haven-prep-question" data-readiness-item="6"><legend><span class="haven-prep-number">07</span> Scope</legend><p>Is this session within my abilities and appropriate for the client’s needs?</p><div class="haven-prep-options" role="group" aria-label="Scope status"><label><input type="radio" name="readiness-6" value="ready"> Confirmed</label><label><input type="radio" name="readiness-6" value="needs"> Needs attention</label><label><input type="radio" name="readiness-6" value="na"> Not applicable</label></div></fieldset><fieldset class="haven-prep-question" data-readiness-item="7"><legend><span class="haven-prep-number">08</span> Environment</legend><p>Is the setting private, comfortable, and reasonably free of distractions?</p><div class="haven-prep-options" role="group" aria-label="Environment status"><label><input type="radio" name="readiness-7" value="ready"> Confirmed</label><label><input type="radio" name="readiness-7" value="needs"> Needs attention</label><label><input type="radio" name="readiness-7" value="na"> Not applicable</label></div></fieldset><fieldset class="haven-prep-question" data-readiness-item="8"><legend><span class="haven-prep-number">09</span> Client Readiness</legend><p>Have I checked directly that the client is comfortable and willing to participate?</p><div class="haven-prep-options" role="group" aria-label="Client Readiness status"><label><input type="radio" name="readiness-8" value="ready"> Confirmed</label><label><input type="radio" name="readiness-8" value="needs"> Needs attention</label><label><input type="radio" name="readiness-8" value="na"> Not applicable</label></div></fieldset><fieldset class="haven-prep-question" data-readiness-item="9"><legend><span class="haven-prep-number">10</span> Energy and Capacity</legend><p>Do I have the time, stamina, and attention for this work?</p><div class="haven-prep-options" role="group" aria-label="Energy and Capacity status"><label><input type="radio" name="readiness-9" value="ready"> Confirmed</label><label><input type="radio" name="readiness-9" value="needs"> Needs attention</label><label><input type="radio" name="readiness-9" value="na"> Not applicable</label></div></fieldset><fieldset class="haven-prep-question" data-readiness-item="10"><legend><span class="haven-prep-number">11</span> Stop Conditions</legend><p>Do I know when to pause, stop, or suggest professional support if distress or health concerns arise?</p><div class="haven-prep-options" role="group" aria-label="Stop Conditions status"><label><input type="radio" name="readiness-10" value="ready"> Confirmed</label><label><input type="radio" name="readiness-10" value="needs"> Needs attention</label><label><input type="radio" name="readiness-10" value="na"> Not applicable</label></div></fieldset><fieldset class="haven-prep-question" data-readiness-item="11"><legend><span class="haven-prep-number">12</span> Final Review</legend><p>Is there anything else I need to address before starting?</p><div class="haven-prep-options" role="group" aria-label="Final Review status"><label><input type="radio" name="readiness-11" value="ready"> Confirmed</label><label><input type="radio" name="readiness-11" value="needs"> Needs attention</label><label><input type="radio" name="readiness-11" value="na"> Not applicable</label></div></fieldset></div>
 <div class="haven-prep-status" id="readiness-status" role="status" aria-live="polite">0 of 12 items reviewed. Review any items needing attention before starting.</div>
 <div class="haven-prep-actions"><button type="button" class="haven-prep-reset" id="readiness-reset">Reset This Checkpoint</button></div>
@@ -5833,11 +6000,34 @@ function renderQuickStart() {
 <section class="haven-prep-section" id="grounding-protocol" aria-labelledby="grounding-heading">
 <div class="pill dashboard-subsection-pill">The Grounding Protocol</div>
 <h2 id="grounding-heading">Center Yourself Before the Work</h2>
-<p class="haven-prep-lead">Select the simple grounding routine that fits the type of session. No elaborate ritual is required: focus on being present, clear about your role, and ready to pause if needed.</p>
-<div class="haven-client-prep"><h3>Before Your Client Arrives</h3><p class="haven-prep-lead">A four-part preparation and follow-through routine for individualized student-client work, including sessions like your lessons with Asia.</p>
-<ol class="haven-client-prep-steps"><li><strong>Center Yourself</strong><span>Place your feet on the ground. Take three comfortable breaths. Relax your shoulders and bring your attention into the present moment.</span></li><li><strong>Establish Your Teaching Intention</strong><span>Know the purpose of the session without forcing an outcome. Use your teaching approach while checking directly with the student about their needs and understanding.</span></li><li><strong>Establish the Teacher–Student Boundary</strong><span>Guide without carrying the student's entire experience. Invite the student to describe, question, disagree, and pause.</span></li><li><strong>Check Yourself Afterward</strong><span>Check your energy, emotional state, and attention after the session. Allow time to re-center before returning to your other responsibilities.</span></li></ol></div>
+<p class="haven-prep-lead">Choose how you are working, then select the simple grounding routine that fits your session. These are practical ways to center yourself without elaborate rituals.</p>
+<div class="haven-prep-mode" role="group" aria-label="Grounding protocol session type">
+<button type="button" class="haven-prep-mode-btn is-selected" data-grounding-mode="client" aria-pressed="true">Working With a Client</button>
+<button type="button" class="haven-prep-mode-btn" data-grounding-mode="self" aria-pressed="false">Working on Myself</button>
+</div>
+<div id="grounding-client-content" class="haven-grounding-content" aria-label="Grounding protocols for working with a client">
+<div class="haven-grounding-filter" aria-label="Choose an odd or even numbered grounding item"><p class="haven-prep-lead">Choose ODD or EVEN, then open only the numbered step or grounding routine you need.</p><div class="haven-parity-picker" role="group" aria-label="Filter all ten grounding items"><button type="button" class="haven-parity-btn" data-grounding-ten-parity="odd" aria-pressed="false">ODD</button><button type="button" class="haven-parity-btn" data-grounding-ten-parity="even" aria-pressed="false">EVEN</button><button type="button" class="haven-parity-btn is-selected" data-grounding-ten-parity="all" aria-pressed="true">ALL</button></div></div>
 
-<div class="haven-protocol-grid"><details class="haven-protocol-card"><summary>General Grounding<span aria-hidden="true">+</span></summary><div class="haven-protocol-body"><p>For everyday personal check-ins or ordinary sessions.</p><ol><li>Place both feet on the floor and take three comfortable breaths.</li><li>Relax your jaw, shoulders, and hands.</li><li>Notice where you are and name your intention.</li><li>Begin when your attention feels steady.</li></ol></div></details><details class="haven-protocol-card"><summary>Emotional Grounding<span aria-hidden="true">+</span></summary><div class="haven-protocol-body"><p>For sessions involving grief, anger, fear, or strong emotions.</p><ol><li>Notice your own emotional state before engaging.</li><li>Slow your pace and let your breathing remain natural.</li><li>Offer support without taking responsibility for someone else’s feelings.</li><li>Pause when the conversation becomes overwhelming.</li></ol></div></details><details class="haven-protocol-card"><summary>Spiritual Development Grounding<span aria-hidden="true">+</span></summary><div class="haven-protocol-body"><p>For intuitive exercises, gift development, and guided spiritual exploration.</p><ol><li>Orient to the present moment and your surroundings.</li><li>Name the learning objective and agree on boundaries.</li><li>Let the student interpret and describe their own experience without pressure.</li><li>Pause or stop an exercise whenever needed.</li></ol></div></details><details class="haven-protocol-card"><summary>Intensive Session Grounding<span aria-hidden="true">+</span></summary><div class="haven-protocol-body"><p>For work you anticipate may be emotionally demanding or tiring.</p><ol><li>Check your energy and whether today is a suitable day.</li><li>Set a session limit and plan breaks.</li><li>Keep water available and ensure a comfortable environment.</li><li>Stop or slow down if distress, dizziness, or difficulty staying present develops.</li></ol></div></details><details class="haven-protocol-card"><summary>Client Session Grounding<span aria-hidden="true">+</span></summary><div class="haven-protocol-body"><p>For one-on-one teaching and agreed guided work.</p><ol><li>Review the agreed goal and set aside distractions.</li><li>Center yourself before the client joins.</li><li>Explain the work, confirm consent, and invite questions.</li><li>Keep your professional boundaries and do not force an outcome.</li></ol></div></details><details class="haven-protocol-card"><summary>Post-Session Re-Centering<span aria-hidden="true">+</span></summary><div class="haven-protocol-body"><p>A brief personal reset after the conversation or exercise.</p><ol><li>State clearly that the session is finished.</li><li>Take comfortable breaths and stretch or walk briefly.</li><li>Drink water or eat if you need to.</li><li>Record relevant notes and check whether you need rest before your next activity.</li></ol></div></details></div>
+<div class="haven-client-prep"><h3>Before Your Client Arrives</h3><p class="haven-prep-lead">A four-part preparation and follow-through routine for individualized student-client work, including sessions like your lessons with Asia.</p>
+<div class="haven-prep-step-picker" role="group" aria-label="Select an individual preparation step"><details class="haven-prep-step"><summary><span class="haven-prep-step-num">01</span><span>Center Yourself</span><span class="haven-prep-step-plus" aria-hidden="true">+</span></summary><div class="haven-prep-step-body">Place your feet on the ground. Take three comfortable breaths. Relax your shoulders and bring your attention into the present moment.</div></details><details class="haven-prep-step"><summary><span class="haven-prep-step-num">02</span><span>Establish Your Teaching Intention</span><span class="haven-prep-step-plus" aria-hidden="true">+</span></summary><div class="haven-prep-step-body">Know the purpose of the session without forcing an outcome. Use your teaching approach while checking directly with the student about their needs and understanding.</div></details><details class="haven-prep-step"><summary><span class="haven-prep-step-num">03</span><span>Establish the Teacher–Student Boundary</span><span class="haven-prep-step-plus" aria-hidden="true">+</span></summary><div class="haven-prep-step-body">Guide without carrying the student's entire experience. Invite the student to describe, question, disagree, and pause.</div></details><details class="haven-prep-step"><summary><span class="haven-prep-step-num">04</span><span>Check Yourself Afterward</span><span class="haven-prep-step-plus" aria-hidden="true">+</span></summary><div class="haven-prep-step-body">Check your energy, emotional state, and attention after the session. Allow time to re-center before returning to your other responsibilities.</div></details></div></div>
+
+<div class="haven-protocol-grid"><details class="haven-protocol-card"><summary><span class="haven-grounding-number">05</span>General Grounding<span aria-hidden="true">+</span></summary><div class="haven-protocol-body"><p>For everyday personal check-ins or ordinary sessions.</p><ol><li>Place both feet on the floor and take three comfortable breaths.</li><li>Relax your jaw, shoulders, and hands.</li><li>Notice where you are and name your intention.</li><li>Begin when your attention feels steady.</li></ol></div></details><details class="haven-protocol-card"><summary><span class="haven-grounding-number">06</span>Emotional Grounding<span aria-hidden="true">+</span></summary><div class="haven-protocol-body"><p>For sessions involving grief, anger, fear, or strong emotions.</p><ol><li>Notice your own emotional state before engaging.</li><li>Slow your pace and let your breathing remain natural.</li><li>Offer support without taking responsibility for someone else’s feelings.</li><li>Pause when the conversation becomes overwhelming.</li></ol></div></details><details class="haven-protocol-card"><summary><span class="haven-grounding-number">07</span>Spiritual Development Grounding<span aria-hidden="true">+</span></summary><div class="haven-protocol-body"><p>For intuitive exercises, gift development, and guided spiritual exploration.</p><ol><li>Orient to the present moment and your surroundings.</li><li>Name the learning objective and agree on boundaries.</li><li>Let the student interpret and describe their own experience without pressure.</li><li>Pause or stop an exercise whenever needed.</li></ol></div></details><details class="haven-protocol-card"><summary><span class="haven-grounding-number">08</span>Intensive Session Grounding<span aria-hidden="true">+</span></summary><div class="haven-protocol-body"><p>For work you anticipate may be emotionally demanding or tiring.</p><ol><li>Check your energy and whether today is a suitable day.</li><li>Set a session limit and plan breaks.</li><li>Keep water available and ensure a comfortable environment.</li><li>Stop or slow down if distress, dizziness, or difficulty staying present develops.</li></ol></div></details><details class="haven-protocol-card"><summary><span class="haven-grounding-number">09</span>Client Session Grounding<span aria-hidden="true">+</span></summary><div class="haven-protocol-body"><p>For one-on-one teaching and agreed guided work.</p><ol><li>Review the agreed goal and set aside distractions.</li><li>Center yourself before the client joins.</li><li>Explain the work, confirm consent, and invite questions.</li><li>Keep your professional boundaries and do not force an outcome.</li></ol></div></details><details class="haven-protocol-card"><summary><span class="haven-grounding-number">10</span>Post-Session Re-Centering<span aria-hidden="true">+</span></summary><div class="haven-protocol-body"><p>A brief personal reset after the conversation or exercise.</p><ol><li>State clearly that the session is finished.</li><li>Take comfortable breaths and stretch or walk briefly.</li><li>Drink water or eat if you need to.</li><li>Record relevant notes and check whether you need rest before your next activity.</li></ol></div></details></div>
+</div>
+<div id="grounding-self-content" class="haven-grounding-content" aria-label="Grounding protocols for working on myself" hidden>
+<div class="haven-grounding-filter" aria-label="Choose an odd or even numbered grounding item"><p class="haven-prep-lead">Choose ODD or EVEN, then open only the numbered step or grounding routine you need.</p><div class="haven-parity-picker" role="group" aria-label="Filter all ten grounding items"><button type="button" class="haven-parity-btn" data-grounding-ten-parity="odd" aria-pressed="false">ODD</button><button type="button" class="haven-parity-btn" data-grounding-ten-parity="even" aria-pressed="false">EVEN</button><button type="button" class="haven-parity-btn is-selected" data-grounding-ten-parity="all" aria-pressed="true">ALL</button></div></div>
+
+<div class="haven-client-prep"><h3>Before You Begin Your Own Work</h3><p class="haven-prep-lead">Your personal preparation is different from preparing to guide a client. Start with your own space, comfort, intention, and choice.</p>
+<div class="haven-prep-step-picker" role="group" aria-label="Select an individual preparation step"><details class="haven-prep-step"><summary><span class="haven-prep-step-num">01</span><span>Make Space for Yourself</span><span class="haven-prep-step-plus" aria-hidden="true">+</span></summary><div class="haven-prep-step-body">Find a quiet place, minimize interruptions, and make sure you feel physically comfortable.</div></details><details class="haven-prep-step"><summary><span class="haven-prep-step-num">02</span><span>Center Yourself</span><span class="haven-prep-step-plus" aria-hidden="true">+</span></summary><div class="haven-prep-step-body">Take a few comfortable breaths, notice how you feel, and give yourself time to settle.</div></details><details class="haven-prep-step"><summary><span class="haven-prep-step-num">03</span><span>Set Your Intention and Boundaries</span><span class="haven-prep-step-plus" aria-hidden="true">+</span></summary><div class="haven-prep-step-body">Identify what you want to explore. You may question an interpretation, take a break, or stop at any time.</div></details><details class="haven-prep-step"><summary><span class="haven-prep-step-num">04</span><span>Check Yourself Afterward</span><span class="haven-prep-step-plus" aria-hidden="true">+</span></summary><div class="haven-prep-step-body">Reflect on how you feel, what you want to remember, and whether you need rest or support before resuming your day.</div></details></div></div>
+
+<div class="haven-protocol-grid" aria-label="Personal grounding routines">
+<details class="haven-protocol-card"><summary><span class="haven-grounding-number">05</span>General Self-Grounding<span aria-hidden="true">+</span></summary><div class="haven-protocol-body"><p>For a personal check-in, everyday reflection, or quiet time with yourself.</p><ol><li>Put both feet on the floor or sit somewhere comfortable.</li><li>Take three natural breaths and relax your jaw and shoulders.</li><li>Notice your surroundings and how you feel right now.</li><li>Decide what you want to focus on, without rushing yourself.</li></ol></div></details>
+<details class="haven-protocol-card"><summary><span class="haven-grounding-number">06</span>Emotional Self-Grounding<span aria-hidden="true">+</span></summary><div class="haven-protocol-body"><p>For personal work when you are upset, grieving, angry, or overwhelmed.</p><ol><li>Give yourself a moment away from the argument, news, or situation that upset you.</li><li>Name what you are feeling without judging it or trying to force it away.</li><li>Feel the support beneath your feet or seat and breathe comfortably.</li><li>Choose to proceed, take a break, or return when you feel more settled.</li></ol></div></details>
+<details class="haven-protocol-card"><summary><span class="haven-grounding-number">07</span>Personal Spiritual Development<span aria-hidden="true">+</span></summary><div class="haven-protocol-body"><p>For your own intuitive exercises, journaling, or spiritual exploration.</p><ol><li>Find a comfortable place where you are unlikely to be disturbed.</li><li>Center yourself and establish a clear intention for the exercise.</li><li>Set a time limit and remember you can question your impressions.</li><li>Pause if the experience becomes uncomfortable, and return your attention to the present.</li></ol></div></details>
+<details class="haven-protocol-card"><summary><span class="haven-grounding-number">08</span>Personal Clearing Grounding<span aria-hidden="true">+</span></summary><div class="haven-protocol-body"><p>For preparing to use your own reflective or spiritual clearing practice.</p><ol><li>Check your physical comfort, attention, and emotional capacity first.</li><li>Identify one issue you wish to explore, rather than trying to address everything at once.</li><li>Take three comfortable breaths and establish your personal boundaries and intention.</li><li>Stop or rest when needed; spiritual practices do not replace appropriate health care.</li></ol></div></details>
+<details class="haven-protocol-card"><summary><span class="haven-grounding-number">09</span>Before Receiving a Reading or Session<span aria-hidden="true">+</span></summary><div class="haven-protocol-body"><p>For when another practitioner is working with you—such as preparing for a reading from Rebecca.</p><ol><li>Choose a quiet, private space; silence notifications and set aside other tasks.</li><li>Settle after any argument or stressful conversation and attend to water, food, and comfort.</li><li>Think about what you want to explore, while leaving room for unexpected perspectives.</li><li>Remember you may ask questions, disagree, decline a topic, or end the session.</li></ol></div></details>
+<details class="haven-protocol-card"><summary><span class="haven-grounding-number">10</span>Personal Post-Session Re-Centering<span aria-hidden="true">+</span></summary><div class="haven-protocol-body"><p>For returning to your own day after a reading, personal exercise, or clearing.</p><ol><li>Acknowledge that the activity is finished and put away your materials.</li><li>Stretch, walk, or take a few easy breaths; notice your surroundings again.</li><li>Write down anything you want to reflect on later without needing to interpret it immediately.</li><li>Drink water, eat, rest, or seek support if you need it before continuing your day.</li></ol></div></details>
+</div>
+</div>
 </section>
 <div class="pill" id="alignment-checkpoint">The Self Checkpoint</div>
 
@@ -7830,7 +8020,7 @@ function rootNestedRemoval(chart, block, location, origin) {
   const place = String(location || '').trim();
   const loc = place ? (/^my\s/i.test(place) ? place : 'my ' + place) : 'my ______';
   const qualifier = origin === 'absorbed' || origin === 'inherited' ? origin + ' ' : '';
-  return `I remove the ${root.name} of the ${qualifier}${block} from ${loc}.`;
+  return `I remove the ${root.name} of ${qualifier}${block} from ${loc}.`;
 }
 function rootNestedHeading(chart) {
   if (rootBlocksUI.index === '' || rootBlocksUI.chart !== chart) return '';
@@ -10474,7 +10664,7 @@ function renderSuppressionModern(){
    const definition = buildSuppressionDefinition(chosen, 'A named suppression block in this chart.');
    panel.innerHTML=`<div class="power-modern-detail"><button type="button" class="ghost-btn" onclick="suppressionBack()">← Back to Suppression Blocks</button><h3>${st.item+1}. ${escapeHtml(chosen)}</h3>
      <div class="power-modern-pair"><div class="power-modern-value"><span>SUPPRESSION BLOCK</span><strong>${escapeHtml(chosen)}</strong></div><div class="power-modern-value"><span>WHAT IT IS</span><strong style="font-size:1.02rem;line-height:1.5;font-weight:500">${escapeHtml(definition)}</strong></div></div>
-     </div><button class="ghost-btn" onclick="suppressionReset()">← Return to Suppression Blocks</button></div>`;return;
+     </div>${havenBlockFinalChoices('suppression',chosen)}<button class="ghost-btn" onclick="suppressionReset()">← Return to Suppression Blocks</button></div>`;return;
  }
  if(st.stage<0){ panel.innerHTML=`<div class="power-modern-section-title">Choose a Clearing Category — Follow the Order</div>${suppButtons(st.parity,'suppressionParity')}<div class="power-modern-grid">${filtered(suppressionCharts.map((c,i)=>({c,i})),st.parity).map(({c,i})=>suppCard(i+1,c.title,`suppressionSelectStage(${i})`)).join('')}</div>`;return; }
  if(st.group<0){panel.innerHTML=`<div class="power-modern-section-view"><button class="ghost-btn" onclick="suppressionBack()">← Back to Categories</button><h3>${escapeHtml(suppressionCharts[st.stage].title)}</h3><p>Follow the original order within this category.</p>${suppButtons(st.groupParity,'suppressionGroupParity')}<div class="power-modern-grid">${filtered(group.map((g,i)=>({g,i})),st.groupParity).map(({g,i})=>suppCard(i+1,g.title,`suppressionSelectGroup(${i})`)).join('')}</div></div>`;return;}
@@ -10553,6 +10743,42 @@ function renderSuppressionSection() {
 function renderControlSection() {
   return `<section class="section" data-section="control"><div class="section-head"><div class="pill">Control Blocks</div><button class="ghost-btn" onclick="goToSection('dashboard')">Back to Home</button></div><div class="card"><div class="pill">Control Blocks</div><div class="simple-list" style="margin-top:12px;">${appData.controlRows.map(row=>`<div class="list-item"><div style="grid-column: span 3;"><strong>${row.map(escapeHtml).join(' • ')}</strong></div></div>`).join('')}</div></div></section>`;
 }
+/* Complete selection-to-location drilldown for chart entries; uses chart names already present in the Decoder. */
+const havenBlockFinal = { suppression:{origin:'',location:'',chart:''}, systemlocks:{origin:'',location:'',chart:''} };
+function havenBlockFinalChoices(key, item) {
+  const state=havenBlockFinal[key];
+  if(!state) return '';
+  const location=state.location.trim();
+  const locationPhrase=location ? (/^my\s/i.test(location) ? location : 'my '+location) : 'my ______';
+  const source=key==='suppression'?'Suppression Blocks':'System Blocks';
+  const origin=state.origin;
+  const subject=origin==='absorbed'?'absorbed ':origin==='inherited'?'inherited ':'';
+  const wording=`I remove the ${subject}${item} from ${locationPhrase}.`;
+  const esc=escapeHtml;
+  const origins=[['you','Personal'],['absorbed','Absorbed'],['inherited','Inherited']];
+  return `<div class="haven-block-completion" aria-label="${source} clearing steps">
+    <h4>Complete the Clearing Drilldown</h4>
+    <p>Use your usual testing process to identify the origin and location before using the clearing statement.</p>
+    <div class="haven-block-step-title">1. Select the origin</div>
+    <div class="haven-block-options">${origins.map(([id,label])=>`<button type="button" class="power-flow-option ${origin===id?'is-selected':''}" aria-pressed="${origin===id}" onclick="havenBlockSetOrigin('${key}','${id}')">${label}</button>`).join('')}</div>
+    <div class="haven-block-step-title">2. Identify the clearing location</div>
+    <label class="haven-block-location-label">Location <input type="text" id="${key}-final-location" value="${esc(state.location)}" placeholder="Enter the location identified" oninput="havenBlockSetLocation('${key}',this.value)"></label>
+    <button type="button" class="ghost-btn" onclick="havenBlockOpenLocation('${key}')">Open Clearing Location Chart</button>
+    <div class="haven-block-step-title">3. Clearing statement</div>
+    <div class="haven-block-statement" id="${key}-final-statement">${esc(wording)}</div>
+    <p class="haven-block-note">Use the selected chart's established clearing method. No restore code is assigned here unless the selected chart provides one.</p>
+    <div class="haven-block-step-title">4. Continue to a clearing chart</div>
+    <div class="haven-block-options">${rootChartOptions().filter(([id])=>id!==key).map(([id,label])=>`<button type="button" class="power-flow-option" onclick="havenBlockGoChart('${key}','${id}')">${label}</button>`).join('')}</div>
+  </div>`;
+}
+function havenBlockSetOrigin(key,origin){ const st=havenBlockFinal[key]; if(!st)return;st.origin=origin;key==='suppression'?renderSuppressionModern():renderSystemModern(); }
+function havenBlockSetLocation(key,location){const st=havenBlockFinal[key];if(!st)return;st.location=location;const item=key==='suppression'?suppressionGroups(suppressionUI.stage)[suppressionUI.group]?.items?.[suppressionUI.item]:systemModernCharts[systemModernUI.stage]?.items?.[systemModernUI.item];const el=document.getElementById(`${key}-final-statement`);if(el&&item){const loc=location.trim()?(/^my\s/i.test(location.trim())?location.trim():'my '+location.trim()):'my ______';el.textContent=`I remove the ${st.origin==='absorbed'?'absorbed ':st.origin==='inherited'?'inherited ':''}${item} from ${loc}.`;}}
+let havenBlockReturnKey='';
+function havenBlockOpenLocation(key){havenBlockReturnKey=key;goToSection('locations');havenBlockShowReturn(key);}
+function havenBlockShowReturn(key){const target=document.querySelector('.section[data-section="locations"]');if(!target)return;let wrap=document.getElementById('haven-block-location-return');if(!wrap){wrap=document.createElement('div');wrap.id='haven-block-location-return';wrap.className='haven-block-return';target.prepend(wrap);}wrap.innerHTML=`<strong>Clearing Location · ${key==='suppression'?'Suppression Blocks':'System Blocks'}</strong><p>Identify the location, then return to the selected block to enter it.</p><button type="button" class="ghost-btn" onclick="havenBlockReturn('${key}')">← Return to Selected Block</button>`;}
+function havenBlockReturn(key){const wrap=document.getElementById('haven-block-location-return');if(wrap)wrap.remove();havenBlockReturnKey='';goToSection(key);key==='suppression'?renderSuppressionModern():renderSystemModern();}
+function havenBlockGoChart(key,chart){const st=havenBlockFinal[key];if(st)st.chart=chart;goToSection(chart);setTimeout(()=>{const target=document.querySelector(`.section[data-section="${chart}"]`);if(!target)return;let bar=document.getElementById('haven-block-chart-return');if(bar)bar.remove();bar=document.createElement('div');bar.id='haven-block-chart-return';bar.className='haven-block-return';bar.innerHTML=`<button type="button" class="ghost-btn" onclick="havenBlockChartReturn('${key}')">← Return to Selected ${key==='suppression'?'Suppression':'System'} Block</button>`;target.prepend(bar);},50);}
+function havenBlockChartReturn(key){const bar=document.getElementById('haven-block-chart-return');if(bar)bar.remove();goToSection(key);key==='suppression'?renderSuppressionModern():renderSystemModern();}
 const systemModernUI={stage:-1,item:-1,parity:'all',itemParity:'all'};
 let systemModernCharts=[];
 function renderSystemLocksSection() {
@@ -10583,7 +10809,7 @@ function renderSystemModern(){
   const chart=systemModernCharts[st.stage];const chosen=chart?.items?.[st.item];
   if(!chosen){st.item=-1;renderSystemModern();return;}
   const explanation=`This entry appears under ${chart.title}. It is number ${st.item+1} in that category's existing clearing sequence. The chart does not supply a separate definition for this entry.`;
-  panel.innerHTML=`<div class="power-modern-detail"><button type="button" class="ghost-btn" onclick="systemModernBack()">← Back to System Blocks</button><h3>${st.item+1}. ${escapeHtml(chosen)}</h3><div class="power-modern-pair"><div class="power-modern-value"><span>SYSTEM BLOCK</span><strong>${escapeHtml(chosen)}</strong></div><div class="power-modern-value"><span>WHAT IT IS</span><strong style="font-size:1.02rem;line-height:1.5;font-weight:500">${escapeHtml(explanation)}</strong></div></div><button type="button" class="ghost-btn" onclick="systemModernReset()">← Return to System Blocks</button></div>`;return;
+  panel.innerHTML=`<div class="power-modern-detail"><button type="button" class="ghost-btn" onclick="systemModernBack()">← Back to System Blocks</button><h3>${st.item+1}. ${escapeHtml(chosen)}</h3><div class="power-modern-pair"><div class="power-modern-value"><span>SYSTEM BLOCK</span><strong>${escapeHtml(chosen)}</strong></div><div class="power-modern-value"><span>WHAT IT IS</span><strong style="font-size:1.02rem;line-height:1.5;font-weight:500">${escapeHtml(explanation)}</strong></div></div>${havenBlockFinalChoices('systemlocks',chosen)}<button type="button" class="ghost-btn" onclick="systemModernReset()">← Return to System Blocks</button></div>`;return;
  }
  if(st.stage<0){panel.innerHTML=`<div class="power-modern-section-title">Choose a System Block Category — Follow the Order</div>${buttons(st.parity,'systemModernParity')}<div class="power-modern-grid">${filter(systemModernCharts.map((c,i)=>({c,i})),st.parity).map(({c,i})=>card(i+1,c.title,`systemModernStage(${i})`)).join('')}</div>`;return;}
  const chart=systemModernCharts[st.stage];
@@ -10789,7 +11015,9 @@ function setRootBlocksChart(chart) {
   rootBlocksUI.chart = chart;
   rootBlocksUI.location = '';
   goToSection(chart);
+  setTimeout(()=>{const target=document.querySelector(`.section[data-section=\"${chart}\"]`);if(!target)return;let bar=document.getElementById('haven-root-chart-return');if(bar)bar.remove();bar=document.createElement('div');bar.id='haven-root-chart-return';bar.className='haven-block-return';bar.innerHTML='<button type=\"button\" class=\"ghost-btn\" onclick=\"havenRootChartReturn()\">← Return to Selected Root Block</button>';target.prepend(bar);},50);
 }
+function havenRootChartReturn(){const bar=document.getElementById('haven-root-chart-return');if(bar)bar.remove();goToSection('rootblocks');renderRootBlocksModern();}
 function updateRootBlocksLocation(value) {
   rootBlocksUI.location = value;
   const entry = (rootLayerEntries || [])[rootBlocksUI.index];
@@ -11267,7 +11495,8 @@ function runSearch() {
   const out = document.getElementById('search-results');
   if (!term) {
     window.latestSearchResults = [];
-    out.textContent = 'Type a word or code to search the workbook app data.';
+    out.textContent = '';
+    out.hidden = true;
     return;
   }
   const woundSearchIndex = woundClearingPairs.map(p => ({...p, section: 'Wound Clearings'}));
@@ -11278,6 +11507,7 @@ function runSearch() {
   }).slice(0, 50);
 
   window.latestSearchResults = results;
+  out.hidden = false;
 
   if (!results.length) {
     out.textContent = 'No matches found.';
@@ -11303,7 +11533,7 @@ function clearGlobalSearch() {
   if (input) input.value = '';
   if (filter) filter.value = 'all';
   window.latestSearchResults = [];
-  if (out) out.textContent = 'Type a word or code to search the workbook app data.';
+  if (out) { out.textContent = ''; out.hidden = true; }
 }
 
 function normalizeSearchSectionKey(item) {
@@ -11429,43 +11659,87 @@ function openSearchResult(index) {
   const sectionKey = normalizeSearchSectionKey(item);
   goToSection(sectionKey);
 
+  // Modern chart entries are generated on demand. Open the EXACT selected code
+  // rather than searching only the initial (section-selection) screen.
+  const modernRoutes = {
+    power:  {pairs: powerModernPairs,  state: powerBlocksUI,  open: showPowerModernPair,  panel: 'power-modern-panel'},
+    core:   {pairs: coreModernPairs,   state: coreBlocksUI,   open: showCoreModernPair,   panel: 'core-modern-panel'},
+    charta: {pairs: chartAModernPairs, state: chartABlocksUI, open: showChartAModernPair, panel: 'charta-modern-panel'},
+    chartb: {pairs: chartBModernPairs, state: chartBBlocksUI, open: showChartBModernPair, panel: 'chartb-modern-panel'},
+    wounds: {pairs: woundModernPairs,  state: woundBlocksUI, open: showWoundModernPair,  panel: 'wound-modern-panel'}
+  };
+  const modern = modernRoutes[sectionKey];
+  if (modern && code) {
+    const match = modern.pairs().find(p => String(p.code || '').toLowerCase() === code.toLowerCase());
+    if (match) {
+      // A local chart search must not hide the selected detail on re-render.
+      const localSearchId = {
+        power:'power-search', core:'core-modern-search', charta:'charta-modern-search',
+        chartb:'chartb-modern-search', wounds:'wound-modern-search'
+      }[sectionKey];
+      const localInput = document.getElementById(localSearchId);
+      if (localInput) localInput.value = '';
+      modern.state.letter = String(match.code).charAt(0);
+      if (sectionKey === 'wounds') modern.state.category = match.category || '';
+      modern.state.parity = 'all';
+      modern.open(String(match.code));
+      setTimeout(() => {
+        const active = document.querySelector(`.section.active[data-section="${sectionKey}"]`);
+        const detail = active && active.querySelector('.power-modern-detail');
+        if (detail) {
+          detail.scrollIntoView({behavior:'smooth',block:'start'});
+          flashSearchHit(detail);
+        }
+      }, 90);
+      return;
+    }
+  }
+
+  if (sectionKey === 'rootblocks') {
+    // The root catalog contains some display entries whose code order differs
+    // from the search index; match by full name first, never by index alone.
+    const roots = rootLayerEntries || [];
+    const normalized = v => String(v || '').trim().toLowerCase().replace(/\s+/g,' ');
+    let matchIndex = roots.findIndex(r => normalized(r.name) === normalized(item.name || item.entry || item.remove));
+    if (matchIndex < 0 && /^R\d+$/i.test(code)) {
+      const index = Number(code.slice(1)) - 1;
+      if (index >= 0 && index < roots.length) matchIndex = index;
+    }
+    if (matchIndex >= 0) {
+      showRootBlockModernDetail(matchIndex);
+      setTimeout(() => {
+        const detail = document.querySelector('.section.active[data-section="rootblocks"] .power-modern-detail');
+        if (detail) { detail.scrollIntoView({behavior:'smooth',block:'start'}); flashSearchHit(detail); }
+      },90);
+      return;
+    }
+  }
+
+  // Non-chart sections use pre-rendered content. Locate the smallest matching
+  // entry rather than leaving the user at a broad section heading.
   setTimeout(() => {
+    const section = document.querySelector(`.section.active[data-section="${sectionKey}"]`);
+    if (!section) return;
     let target = null;
-
-    if (['power','core','charta','chartb','wounds'].includes(sectionKey) && code) {
-      target = Array.from(document.querySelectorAll('.section.active .paired-row')).find(row => {
-        const firstCode = row.querySelector('.paired-idx');
-        return firstCode && firstCode.textContent.trim() === code;
-      }) || null;
+    if (sectionKey === 'ageself' && code) {
+      target = section.querySelector(`[data-age-self-stage="${code.replace(/[^0-9]/g,'')}"]`);
     }
-
-    if (!target && sectionKey === 'ageself' && code) {
-      const stageNumber = code.replace(/[^0-9]/g, '');
-      target = document.querySelector(`.section.active [data-age-self-stage="${stageNumber}"]`) || null;
+    const candidates = Array.from(section.querySelectorAll(
+      '.paired-row, .power-modern-choice, .glossary-entry, .list-item, .precheck-item, .relationship-play-card, .rootblock-item, .location-item, .location-card, .version-self-card, .age-self-row, .prompt-entry, .table-row, .table-text'
+    ));
+    const normalize = v => String(v || '').trim().toLowerCase().replace(/\s+/g,' ');
+    const queryName = normalize(item.name || item.remove || item.entry);
+    // For chart-like rows, match any paired identifier (not merely the first).
+    if (!target && code) {
+      target = candidates.find(el => Array.from(el.querySelectorAll('.paired-idx,.power-modern-number,.glossary-entry-code,.table-idx'))
+        .some(label => normalize(label.textContent) === normalize(code))) || null;
     }
-
-    if (!target && sectionKey === 'rootblocks') {
-      const slug = String(item.name || '').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
-      target = document.getElementById(`root-layer-${slug}`);
+    if (!target && queryName) {
+      const matches = candidates.filter(el => normalize(el.textContent).includes(queryName));
+      target = matches.sort((a,b)=>a.textContent.length-b.textContent.length)[0] || null;
     }
-
-    if (!target && ['stable','vitals','need','mission','person','relationshipplay','boundaryclearing'].includes(sectionKey) && code) {
-      target = Array.from(document.querySelectorAll('.section.active .list-item, .section.active .precheck-item')).find(el => {
-        return el.textContent.toLowerCase().includes(name);
-      }) || null;
-    }
-
-    if (!target && name) {
-      target = Array.from(document.querySelectorAll('.section.active .paired-row, .section.active .glossary-entry, .section.active .list-item, .section.active .precheck-item, .section.active .relationship-play-card, .section.active .relationship-boundary-panel, .section.active .rootblock-item, .section.active .location-card, .section.active .version-self-card')).find(el => {
-        return el.textContent.trim().toLowerCase().includes(name);
-      }) || null;
-    }
-
-    if (target) {
-      target.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      flashSearchHit(target);
-    }
-  }, 220);
+    if (target) { target.scrollIntoView({behavior:'smooth',block:'center'}); flashSearchHit(target); }
+  }, 150);
 }
 
 function scrollToSectionTop(sectionKey) {
@@ -12707,6 +12981,84 @@ body:has(#prompt-library-home .haven-inplace-clearing-section.active) #haven-eig
   #readiness-checkpoint .haven-prep-reset { width:100%; }
 }
 
+
+/* Layout-only refinement: give the two preparation accordions room to breathe. */
+#readiness-checkpoint,
+#grounding-protocol { scroll-margin-top:20px; }
+#readiness-checkpoint .haven-prep-mode,
+#grounding-protocol .haven-prep-mode { gap:14px; margin:18px 0 22px; }
+#readiness-checkpoint .haven-prep-mode-btn,
+#grounding-protocol .haven-prep-mode-btn { min-height:49px; padding:12px 16px; }
+#readiness-checkpoint .haven-prep-focus-picker {
+  padding:20px; margin:20px 0 26px; border-radius:18px;
+}
+#readiness-checkpoint .haven-prep-focus-picker h3 { margin-bottom:9px; }
+#readiness-checkpoint .haven-prep-focus-picker .haven-prep-lead { margin-bottom:16px; }
+#readiness-checkpoint .haven-prep-focus-grid { gap:12px; }
+#readiness-checkpoint .haven-prep-focus-button { min-height:48px; padding:12px 13px; }
+#readiness-checkpoint .haven-parity-picker { gap:12px; margin:15px 0 17px; }
+#readiness-checkpoint .haven-parity-btn,
+#grounding-protocol .haven-parity-btn { min-height:44px; }
+#readiness-checkpoint .haven-prep-list { gap:20px 18px; align-items:start; }
+#readiness-checkpoint .haven-prep-question {
+  padding:17px 18px 16px; border-radius:16px;
+}
+#readiness-checkpoint .haven-prep-question legend { line-height:1.4; padding:0 7px; }
+#readiness-checkpoint .haven-prep-question p {
+  margin:10px 0 15px; line-height:1.48; font-size:.98rem;
+}
+#readiness-checkpoint .haven-prep-options { gap:11px 16px; align-items:center; }
+#readiness-checkpoint .haven-prep-options label,
+#readiness-checkpoint .haven-prep-clear-one { min-height:36px; }
+#readiness-checkpoint .haven-attention-guide { margin-top:14px; padding:16px; }
+#readiness-checkpoint .haven-prep-status { margin:22px 0 16px; padding:15px 18px; }
+#readiness-checkpoint .haven-prep-actions { margin-top:18px; }
+#grounding-protocol .haven-grounding-filter {
+  padding:19px; margin:4px 0 22px; border-radius:17px;
+}
+#grounding-protocol .haven-grounding-filter .haven-prep-lead { margin-bottom:14px; }
+#grounding-protocol .haven-grounding-filter .haven-parity-picker { gap:12px; }
+#grounding-protocol .haven-client-prep {
+  padding:21px; margin-bottom:22px; border-radius:18px;
+}
+#grounding-protocol .haven-client-prep h3 { margin-bottom:10px; }
+#grounding-protocol .haven-client-prep .haven-prep-lead { line-height:1.52; margin-bottom:17px; }
+#grounding-protocol .haven-prep-step-picker { gap:17px; margin:17px 0 6px; }
+#grounding-protocol .haven-prep-step { border-radius:15px; }
+#grounding-protocol .haven-prep-step summary {
+  min-height:74px; padding:16px 17px; gap:12px; line-height:1.35;
+}
+#grounding-protocol .haven-prep-step-body {
+  padding:17px 18px; line-height:1.56;
+}
+#grounding-protocol .haven-protocol-grid { gap:17px; }
+#grounding-protocol .haven-protocol-card { border-radius:15px; }
+#grounding-protocol .haven-protocol-card summary {
+  min-height:74px; padding:17px 18px; line-height:1.35;
+}
+#grounding-protocol .haven-protocol-body { padding:16px 18px; line-height:1.55; }
+@media (max-width:700px) {
+  #readiness-checkpoint .haven-prep-mode,
+  #grounding-protocol .haven-prep-mode { gap:9px; margin:14px 0 19px; }
+  #readiness-checkpoint .haven-prep-mode-btn,
+  #grounding-protocol .haven-prep-mode-btn { min-height:46px; padding:10px 8px; }
+  #readiness-checkpoint .haven-prep-focus-picker { padding:15px; margin:17px 0 22px; }
+  #readiness-checkpoint .haven-prep-focus-grid { gap:10px; }
+  #readiness-checkpoint .haven-prep-focus-button { min-height:49px; padding:10px; }
+  #readiness-checkpoint .haven-prep-list { gap:15px; }
+  #readiness-checkpoint .haven-prep-question { padding:14px 14px 13px; }
+  #readiness-checkpoint .haven-prep-question p { margin:9px 0 13px; }
+  #readiness-checkpoint .haven-prep-options { gap:9px 13px; }
+  #grounding-protocol .haven-grounding-filter { padding:15px; margin-bottom:19px; }
+  #grounding-protocol .haven-client-prep { padding:16px; margin-bottom:19px; }
+  #grounding-protocol .haven-prep-step-picker,
+  #grounding-protocol .haven-protocol-grid { gap:12px; }
+  #grounding-protocol .haven-prep-step summary,
+  #grounding-protocol .haven-protocol-card summary { min-height:64px; padding:14px; }
+  #grounding-protocol .haven-prep-step-body,
+  #grounding-protocol .haven-protocol-body { padding:14px; }
+}
+
 </style>
 <script id="haven-prompt-all-categories-auto-scroll">
 (function(){
@@ -12817,6 +13169,40 @@ body:has(#prompt-library-home .haven-inplace-clearing-section.active) #haven-eig
     const answers={client:Array(items.length).fill(null),self:Array(items.length).fill(null)};
     let mode=root.querySelector('[data-prep-mode][aria-pressed="true"]')?.dataset.prepMode||'client';
     const allQuestions={client:clientQuestions,self:selfQuestions};
+    const focusGrid=root.querySelector('.haven-prep-focus-grid');
+    let chosenFocus=-1;
+    let focusParity='all';
+    const focusParityPicker=root.querySelector('[data-readiness-parity]')?.parentElement;
+    function setFocusParity(next){
+      focusParity=next;
+      focusParityPicker?.querySelectorAll('[data-readiness-parity]').forEach(button=>{
+        const selected=button.dataset.readinessParity===next;
+        button.classList.toggle('is-selected',selected);
+        button.setAttribute('aria-pressed',String(selected));
+      });
+      focusGrid?.querySelectorAll('[data-readiness-focus]').forEach(button=>{
+        const n=Number(button.dataset.readinessFocus)+1;
+        button.hidden=next!=='all' && (next==='odd'? n%2!==1:n%2!==0);
+      });
+    }
+    focusParityPicker?.addEventListener('click',event=>{
+      const button=event.target.closest('[data-readiness-parity]');
+      if(!button)return;
+      setFocusParity(button.dataset.readinessParity);
+    });
+    if(focusGrid){
+      focusGrid.addEventListener('click',event=>{
+        const btn=event.target.closest('[data-readiness-focus]');
+        if(!btn)return;
+        const index=Number(btn.dataset.readinessFocus);
+        if(!Number.isInteger(index)||index<0||index>=items.length)return;
+        chosenFocus=index;
+        items.forEach((item,i)=>item.classList.toggle('is-focus',i===index));
+        focusGrid.querySelectorAll('[data-readiness-focus]').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.readinessFocus)===index)));
+        items[index].scrollIntoView({behavior:'auto',block:'center'});
+      });
+    }
+
     function saveAnswers(){
       items.forEach((item,i)=>{answers[mode][i]=item.querySelector('input[type="radio"]:checked')?.value||null;});
     }
@@ -12835,6 +13221,24 @@ body:has(#prompt-library-home .haven-inplace-clearing-section.active) #haven-eig
         item.querySelectorAll('input[type="radio"]').forEach(r=>{r.checked=answers[mode][i]===r.value;});
         item.querySelector('.haven-prep-clear-one')?.setAttribute('aria-label','Clear answer for '+entry[0]);
       });
+      if(focusGrid){
+        focusGrid.replaceChildren();
+        questions.forEach((entry,i)=>{
+          const btn=document.createElement('button');
+          btn.type='button';btn.className='haven-prep-focus-button';
+          btn.dataset.readinessFocus=String(i);
+          btn.setAttribute('aria-pressed',String(chosenFocus===i));
+          const number=document.createElement('span');
+          number.className='haven-prep-focus-num';
+          number.textContent=String(i+1).padStart(2,'0');
+          const label=document.createElement('span');
+          label.textContent=entry[0];
+          btn.append(number,label);
+          focusGrid.appendChild(btn);
+        });
+        setFocusParity(focusParity);
+      }
+      items.forEach((item,i)=>item.classList.toggle('is-focus',i===chosenFocus));
       if(lead)lead.textContent=mode==='client'?practitionerLead:recipientLead;
       buttons.forEach(button=>{
         const active=button.dataset.prepMode===mode;
@@ -12871,7 +13275,7 @@ body:has(#prompt-library-home .haven-inplace-clearing-section.active) #haven-eig
     });
     buttons.forEach(button=>button.addEventListener('click',()=>{
       if(mode===button.dataset.prepMode)return;
-      saveAnswers(); mode=button.dataset.prepMode; paint();
+      saveAnswers(); mode=button.dataset.prepMode; chosenFocus=-1; focusParity='all'; paint();
     }));
     root.querySelector('#readiness-reset')?.addEventListener('click',()=>{
       answers[mode].fill(null);
@@ -12890,5 +13294,235 @@ body:has(#prompt-library-home .haven-inplace-clearing-section.active) #haven-eig
   else start();
 })();
 </script>
+
+<script>
+/* Delegated grounding mode handler: the dashboard renders this section dynamically. */
+(function(){
+ document.addEventListener('click',function(event){
+   const btn=event.target.closest('[data-grounding-mode]');
+   if(!btn)return;
+   const root=btn.closest('#grounding-protocol');
+   if(!root)return;
+   const mode=btn.dataset.groundingMode;
+   if(mode!=='client' && mode!=='self')return;
+   const views={client:root.querySelector('#grounding-client-content'),self:root.querySelector('#grounding-self-content')};
+   if(!views.client||!views.self)return;
+   Object.keys(views).forEach(key=>{
+     views[key].hidden=key!==mode;
+     if(key!==mode)views[key].querySelectorAll('details[open]').forEach(el=>el.open=false);
+   });
+   root.querySelectorAll('[data-grounding-mode]').forEach(choice=>{
+     const active=choice.dataset.groundingMode===mode;
+     choice.classList.toggle('is-selected',active);
+     choice.setAttribute('aria-pressed',String(active));
+   });
+ }, true);
+})();
+</script>
+
+<script>
+/* Direct odd/even selection for the four grounding preparation steps, in each mode. */
+(function(){
+  document.addEventListener('click',function(event){
+    const button=event.target.closest('[data-grounding-parity]');
+    if(!button)return;
+    const content=button.closest('.haven-grounding-content');
+    if(!content)return;
+    const parity=button.dataset.groundingParity;
+    const picker=button.closest('.haven-parity-picker');
+    picker.querySelectorAll('[data-grounding-parity]').forEach(item=>{
+      const selected=item.dataset.groundingParity===parity;
+      item.classList.toggle('is-selected',selected);
+      item.setAttribute('aria-pressed',String(selected));
+    });
+    content.querySelectorAll('.haven-prep-step-picker .haven-prep-step').forEach((step,i)=>{
+      const n=i+1;
+      const visible=parity==='all'||(parity==='odd'?n%2===1:n%2===0);
+      step.hidden=!visible;
+      if(!visible)step.open=false;
+    });
+  },true);
+})();
+</script>
+
+<script>
+/* Readiness -> Grounding / Clearing, and ten-position Grounding Protocol. */
+(function(){
+  const clearingSections=[
+    ['Power Blocks','power'], ['Core Blocks','core'], ['Wound Clearings','wounds'],
+    ['Universal Chart A','charta'], ['Universal Chart B','chartb'], ['Root Blocks','rootblocks'],
+    ['System Blocks','systemlocks'], ['Suppression Blocks','suppression']
+  ];
+  function syncReadinessGuides(){
+    const root=document.getElementById('readiness-checkpoint');
+    if(!root)return;
+    root.querySelectorAll('.haven-prep-question').forEach((item)=>{
+      let guide=item.querySelector('.haven-attention-guide');
+      if(!guide){
+        guide=document.createElement('div');
+        guide.className='haven-attention-guide';
+        guide.innerHTML='<strong>What needs attention?</strong><p>Choose how you want to address this item. Return and recheck after completing your selected work.</p><div class="haven-attention-choices"><button type="button" data-readiness-action="grounding">Grounding</button><button type="button" data-readiness-action="clearing">Clearing</button></div><div class="haven-clearing-route" hidden><strong>Choose the clearing chart to open</strong><div class="haven-clearing-grid"></div></div>';
+        item.appendChild(guide);
+        const grid=guide.querySelector('.haven-clearing-grid');
+        clearingSections.forEach(([label,key])=>{
+          const button=document.createElement('button');button.type='button';button.textContent=label;
+          button.dataset.readinessChart=key;grid.appendChild(button);
+        });
+      }
+      const selected=item.querySelector('input[type="radio"]:checked')?.value;
+      guide.hidden=selected!=='needs';
+      if(guide.hidden)guide.querySelector('.haven-clearing-route').hidden=true;
+    });
+  }
+  function activeReadinessMode(){
+    return document.querySelector('#readiness-checkpoint [data-prep-mode][aria-pressed="true"]')?.dataset.prepMode||'client';
+  }
+  // Keep the exact originating question while visiting grounding or clearing charts.
+  let readinessReturnState=null;
+  function rememberReadinessOrigin(source){
+    const item=source?.closest('.haven-prep-question');
+    if(!item)return;
+    readinessReturnState={
+      mode:activeReadinessMode(),
+      index:Number(item.dataset.readinessItem),
+      title:(item.querySelector('legend')?.textContent||'Readiness question').trim().replace(/\s+/g,' ')
+    };
+  }
+  function makeReturnButton(){
+    const button=document.createElement('button');
+    button.type='button';
+    button.className='ghost-btn haven-readiness-return-btn';
+    button.dataset.returnToReadiness='true';
+    button.textContent='← Return to The Readiness Checkpoint';
+    if(readinessReturnState){
+      button.setAttribute('aria-label','Return to '+readinessReturnState.title+' in The Readiness Checkpoint');
+    }
+    return button;
+  }
+  function syncReturnButtons(){
+    document.querySelectorAll('.haven-readiness-return-wrap').forEach(el=>el.remove());
+    if(!readinessReturnState)return;
+    const grounding=document.getElementById('grounding-protocol');
+    if(grounding){
+      const wrap=document.createElement('div');
+      wrap.className='haven-readiness-return-wrap';
+      wrap.appendChild(makeReturnButton());
+      const heading=grounding.querySelector('.haven-prep-kicker')||grounding.firstElementChild;
+      grounding.insertBefore(wrap,heading||grounding.firstChild);
+    }
+    const activeChart=document.querySelector('.section.active[data-section]');
+    if(activeChart && clearingSections.some(([,key])=>activeChart.dataset.section===key)){
+      const wrap=document.createElement('div');
+      wrap.className='haven-readiness-return-wrap haven-readiness-chart-return';
+      wrap.appendChild(makeReturnButton());
+      const head=activeChart.querySelector('.section-head');
+      if(head)head.insertAdjacentElement('afterend',wrap);
+      else activeChart.prepend(wrap);
+    }
+  }
+  function returnToReadiness(){
+    if(!readinessReturnState)return;
+    const state={...readinessReturnState};
+    if(typeof goToSection==='function')goToSection('dashboard');
+    const root=document.getElementById('readiness-checkpoint');
+    if(!root)return;
+    if(typeof window.openHavenDashboardGroup==='function')window.openHavenDashboardGroup('readiness-checkpoint');
+    else {const accordion=root.closest('.haven-main-accordion');if(accordion)accordion.open=true;}
+    const modeButton=root.querySelector(`[data-prep-mode="${state.mode}"]`);
+    if(modeButton && modeButton.getAttribute('aria-pressed')!=='true')modeButton.click();
+    const move=()=>{
+      const item=root.querySelector(`[data-readiness-item="${state.index}"]`);
+      if(!item)return;
+      // A filter may hide its focus button, but the checklist item remains present.
+      item.scrollIntoView({behavior:'smooth',block:'center'});
+      item.classList.add('haven-readiness-return-highlight');
+      setTimeout(()=>item.classList.remove('haven-readiness-return-highlight'),1900);
+    };
+    requestAnimationFrame(()=>requestAnimationFrame(move));
+    setTimeout(move,170);
+  }
+  function routeToGrounding(mode,source){
+    rememberReadinessOrigin(source);
+    const root=document.getElementById('grounding-protocol');
+    if(!root)return;
+    // The dashboard uses a native <details> accordion. The destination must
+    // be opened before scrolling or the target stays hidden in its closed panel.
+    if(typeof goToSection==='function')goToSection('dashboard');
+    const destination=typeof window.openHavenDashboardGroup==='function'
+      ? window.openHavenDashboardGroup('grounding-protocol')
+      : root.closest('.haven-main-accordion') || root;
+    if(destination instanceof HTMLDetailsElement)destination.open=true;
+    const selected=root.querySelector(`[data-grounding-mode="${mode}"]`);
+    if(selected)selected.click();
+    syncReturnButtons();
+    // Allow native details layout and the mode view to settle before scrolling.
+    requestAnimationFrame(()=>requestAnimationFrame(()=>{
+      (destination||root).scrollIntoView({behavior:'smooth',block:'start'});
+    }));
+  }
+  function routeToClearing(section,source){
+    rememberReadinessOrigin(source);
+    if(typeof openToolboxSection==='function')openToolboxSection(section);
+    else if(typeof goToSection==='function')goToSection(section);
+    requestAnimationFrame(syncReturnButtons);
+    setTimeout(syncReturnButtons,150);
+  }
+  // Capture before existing readiness listeners repaint, then update after their synchronous work.
+  document.addEventListener('change',event=>{
+    if(event.target.matches('#readiness-checkpoint .haven-prep-question input[type="radio"]')){
+      queueMicrotask(syncReadinessGuides);
+    }
+  });
+  document.addEventListener('click',event=>{
+    const action=event.target.closest('[data-readiness-action]');
+    if(action){
+      const guide=action.closest('.haven-attention-guide');
+      if(action.dataset.readinessAction==='grounding')routeToGrounding(activeReadinessMode(),action);
+      else if(guide){const options=guide.querySelector('.haven-clearing-route');options.hidden=!options.hidden;}
+      return;
+    }
+    const chart=event.target.closest('[data-readiness-chart]');
+    if(chart){routeToClearing(chart.dataset.readinessChart,chart);return;}
+    if(event.target.closest('[data-return-to-readiness]')){returnToReadiness();return;}
+    // Readiness mode, per-question Clear answer, and Reset change the display.
+    if(event.target.closest('#readiness-checkpoint [data-prep-mode], #readiness-checkpoint .haven-prep-clear-one, #readiness-reset')){
+      queueMicrotask(syncReadinessGuides);
+    }
+    const parity=event.target.closest('[data-grounding-ten-parity]');
+    if(parity){
+      const content=parity.closest('.haven-grounding-content');
+      if(!content)return;
+      const choice=parity.dataset.groundingTenParity;
+      content.querySelectorAll('[data-grounding-ten-parity]').forEach(button=>{
+        const selected=button.dataset.groundingTenParity===choice;
+        button.classList.toggle('is-selected',selected);
+        button.setAttribute('aria-pressed',String(selected));
+      });
+      const entries=[...content.querySelectorAll('.haven-prep-step-picker .haven-prep-step'), ...content.querySelectorAll('.haven-protocol-grid .haven-protocol-card')];
+      entries.forEach((entry,i)=>{
+        const num=i+1;
+        const show=choice==='all'||(choice==='odd'?num%2===1:num%2===0);
+        entry.hidden=!show;
+        if(!show)entry.open=false;
+      });
+    }
+  });
+  // This dashboard reconstructs its section when re-rendered, so reattach guides safely.
+  const observer=new MutationObserver(()=>syncReadinessGuides());
+  function start(){
+    const dashboard=document.getElementById('quickStartStatic')||document.body;
+    observer.observe(dashboard,{childList:true,subtree:true});
+    // Chart drilldowns change the active section. Keep the return control visible
+    // on whichever chart screen the user is currently working in.
+    const chartObserver=new MutationObserver(()=>requestAnimationFrame(syncReturnButtons));
+    document.querySelectorAll('.section[data-section]').forEach(section=>{
+      chartObserver.observe(section,{attributes:true,attributeFilter:['class']});
+    });
+    syncReadinessGuides();
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start,{once:true});else start();
+})();
+</script>
+
 </body>
 </html>
