@@ -4854,6 +4854,48 @@ html, body { max-width: 100%; overflow-x: hidden; }
 .relationship-ami-followup{padding:15px;margin-top:22px;border:1px solid rgba(216,181,106,.3);border-radius:14px;background:rgba(216,181,106,.065)}
 .relationship-ami-followup strong{color:#f5dfaa}.relationship-ami-followup p{color:#d5d0c6;line-height:1.45}
 @media(max-width:700px){.relationship-ami-groups,.relationship-ami-obstructions{grid-template-columns:minmax(0,1fr)}.relationship-ami-panel{padding:13px}.relationship-ami-tile-body .relationship-play-prompt{overflow-wrap:anywhere}}
+
+
+/* The Healer's Corner: full-width working footer link below the two upcoming apps. */
+.site-nav-footer.haven-footer .haven-footer-healers{grid-column:1 / -1;cursor:pointer;}
+/* Connected experiences footer: compact dark-and-gold app navigation. */
+.site-nav-footer.haven-footer{
+  margin:24px 0 14px;padding:24px 0 12px;text-align:center;
+  border-top:1px solid rgba(216,181,106,.26);
+}
+.haven-footer-eyebrow{font-size:.72rem;letter-spacing:.16em;font-weight:800;color:#d8b56a;}
+.haven-footer-heading{margin:7px 0 18px;color:#f5dfaa;font-size:clamp(1.25rem,2.3vw,1.65rem);line-height:1.2;}
+.site-nav-footer.haven-footer .site-nav-tabs.haven-footer-grid{
+  display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  width:100%;max-width:none;gap:12px;margin:0 0 16px!important;
+}
+.site-nav-footer.haven-footer .site-nav-tab.haven-footer-link{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  min-width:0;width:100%;min-height:90px;padding:17px 18px;
+  text-align:left;border:1px solid rgba(216,181,106,.30);
+  border-radius:16px;background:rgba(17,18,22,.86);color:#f4f1ea;
+  box-shadow:none;transform:none;text-decoration:none;
+}
+.haven-footer-link-copy{display:flex;flex-direction:column;min-width:0;gap:7px;}
+.haven-footer-link-copy strong{font-size:1.03rem;line-height:1.22;color:#f5dfaa;font-weight:800;}
+.haven-footer-link-copy small{font-size:.82rem;line-height:1.3;color:#b7b0a0;font-weight:500;}
+.haven-footer-arrow{flex:0 0 auto;font-size:1.2rem;color:#f5dfaa;}
+.site-nav-footer.haven-footer a.haven-footer-link:hover,
+.site-nav-footer.haven-footer a.haven-footer-link:focus-visible{
+  border-color:#d8b56a;background:rgba(216,181,106,.10);filter:none;
+}
+.site-nav-footer.haven-footer .haven-footer-placeholder{
+  cursor:default;border-style:dashed;background:rgba(17,18,22,.55);
+}
+.haven-footer-soon{flex:0 0 auto;border:1px solid rgba(216,181,106,.28);border-radius:999px;
+  padding:6px 8px;color:#d8b56a;font-weight:800;font-size:.60rem;letter-spacing:.05em;white-space:nowrap;}
+@media(max-width:700px){
+  .site-nav-footer.haven-footer .site-nav-tabs.haven-footer-grid{grid-template-columns:1fr!important;gap:9px!important;}
+  .site-nav-footer.haven-footer .site-nav-tab.haven-footer-link{min-height:77px;padding:13px 14px;}
+  .haven-footer-link-copy strong{font-size:.97rem;}
+  .haven-footer-link-copy small{font-size:.79rem;}
+  .haven-footer-soon{font-size:.57rem;padding:6px;}
+}
 </style>
 <style id="ami-checkpoint-corrected">
 .relationship-ami-question-button{width:100%;min-width:0;text-align:left;display:flex;align-items:center;gap:10px;padding:13px;border:1px solid rgba(216,181,106,.3);border-radius:12px;background:#191a20;color:white;cursor:pointer}
@@ -5106,6 +5148,27 @@ body:has(#prompt-library-inline-results.haven-eight-chart-active:not([hidden])) 
   }
 }
 </style>
+<style id="haven-dashboard-accordion-style">
+/* Main dashboard accordion — navigation only; inner tools are untouched. */
+/* Keep the Sensory and Relationship accordions spaced like the others. */
+.checkpoint-split-wrap:has(> .haven-main-accordion){gap:0;}
+.haven-main-accordion{display:block;min-width:0;margin:12px 0;border:1px solid rgba(216,181,106,.34);border-radius:17px;background:rgba(17,18,22,.84);overflow:visible;scroll-margin-top:14px}
+.haven-main-accordion>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:62px;padding:15px 19px;color:#f5dfaa;font-size:1.13rem;font-weight:800;line-height:1.22;user-select:none}
+.haven-main-accordion>summary::-webkit-details-marker{display:none}
+.haven-main-accordion>summary::after{content:'⌄';font-size:1.55rem;line-height:1;flex:0 0 auto;transition:transform .16s ease}
+.haven-main-accordion[open]>summary::after{transform:rotate(180deg)}
+.haven-main-accordion[open]{border-color:rgba(216,181,106,.68);background:rgba(216,181,106,.055)}
+.haven-main-accordion>summary:focus-visible{outline:2px solid #d8b56a;outline-offset:3px;border-radius:14px}
+.haven-main-accordion-body{min-width:0;padding:0 15px 17px;border-top:1px solid rgba(216,181,106,.19)}
+.haven-main-accordion-body>.haven-prep-section,.haven-main-accordion-body>.checkpoint-split-section,.haven-main-accordion-body>.prompt-library-landing{margin-top:12px;max-width:100%}
+.haven-main-accordion-body>.checkpoint-split-section{padding:12px}
+.haven-main-accordion-body>.clearing-charts-header-row{margin-top:12px}
+.haven-main-accordion-body>.main-section-grid{margin-top:12px}
+.haven-main-accordion-body>.pill:first-child,.haven-main-accordion-body>.dashboard-section-pill:first-child{display:none}
+.haven-main-accordion-body>.checkpoint-split-section>.pill:first-child{display:none}
+.haven-main-accordion-body>.prompt-library-landing>.pill:first-child{display:none}
+@media(max-width:700px){.haven-main-accordion>summary{padding:13px 12px;min-height:56px;font-size:1rem}.haven-main-accordion-body{padding:0 8px 12px}.haven-main-accordion-body>.haven-prep-section{padding:12px}}
+</style>
 </head>
 <body>
 <div class="shell">
@@ -5169,10 +5232,19 @@ Ask: Is this person...?</option>
     </div>
   <div id="quickStartStatic"></div>
   <div id="content"></div>
-  <nav class="site-nav-footer" aria-label="More places to explore">
-    <div class="site-nav-tabs">
-      <a class="site-nav-tab site-nav-tab-return" href="https://kailanewyork.wixstudio.com/kailanewyorkllc/bodyandsoulalignment" target="_top" rel="noopener">← Back to Body &amp; Soul Alignment</a>
-      <a class="site-nav-tab site-nav-tab-explore" href="https://kailanewyork.wixstudio.com/kailanewyorkllc" target="_top" rel="noopener">Explore Kaila New York ↗</a>
+  <nav class="site-nav-footer haven-footer" aria-label="Explore the Haven and connected experiences">
+    <div class="haven-footer-eyebrow">THE HAVEN OF ALIGNMENT</div>
+    <h2 class="haven-footer-heading">Explore More</h2>
+    <div class="site-nav-tabs haven-footer-grid">
+      <div class="site-nav-tab haven-footer-link haven-footer-placeholder" aria-label="The Haven of Alignment School of the Gifted, coming soon">
+        <span class="haven-footer-link-copy"><strong>The Haven of Alignment</strong><small>School of the Gifted · App coming soon</small></span><span class="haven-footer-soon">COMING SOON</span>
+      </div>
+      <div class="site-nav-tab haven-footer-link haven-footer-placeholder" aria-label="BioClear app, coming soon">
+        <span class="haven-footer-link-copy"><strong>BioClear</strong><small>App coming soon</small></span><span class="haven-footer-soon">COMING SOON</span>
+      </div>
+      <a class="site-nav-tab haven-footer-link haven-footer-healers" href="healers-corner.html" aria-label="Open The Healer's Corner">
+        <span class="haven-footer-link-copy"><strong>The Healer's Corner</strong><small>Open the Healer's Corner</small></span><span class="haven-footer-arrow" aria-hidden="true">›</span>
+      </a>
     </div>
     <a class="site-nav-footer-top" href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">↑ Back to Top</a>
   </nav>
@@ -5670,6 +5742,68 @@ function wireJumpButtons() {
   });
 }
 
+
+function installHavenDashboardAccordions(){
+  const root=document.querySelector('#quickStartStatic .quick-start-full');
+  if(!root || root.dataset.accordionReady==='yes')return;
+  root.dataset.accordionReady='yes';
+  const groups=[
+    ['readiness-checkpoint','The Readiness Checkpoint'],
+    ['grounding-protocol','The Grounding Protocol'],
+    ['self-check-section','The Self Checkpoint'],
+    ['sensory-checks-section','The Sensory/Energetic Check'],
+    ['relationship-checkpoint-section','The Relationship Checkpoint'],
+    ['prompt-library-home','The Prompt Library'],
+    ['alignment-clearing-charts','The Clearing Charts'],
+    ['alignment-reference-vault','The Reference Vault']
+  ];
+  const all=[];
+  function build(id,title){
+    const target=document.getElementById(id);
+    if(!target)return;
+    const details=document.createElement('details');
+    details.className='haven-main-accordion';
+    details.dataset.havenGroup=id;
+    const summary=document.createElement('summary');
+    summary.textContent=title;
+    const body=document.createElement('div');
+    body.className='haven-main-accordion-body';
+    details.append(summary,body);
+    const isHeading=target.classList.contains('pill') || target.classList.contains('clearing-charts-header-row');
+    const anchor=(id==='self-check-section')?document.getElementById('alignment-checkpoint'):(id==='alignment-clearing-charts'?target.closest('.clearing-charts-header-row'):target);
+    anchor.parentElement.insertBefore(details,anchor);
+    if(id==='self-check-section'){
+      body.append(anchor,target);
+    }else if(id==='alignment-clearing-charts'){
+      body.append(anchor,anchor.nextElementSibling);
+    }else if(id==='alignment-reference-vault'){
+      body.append(target,target.nextElementSibling);
+    }else{
+      body.append(target);
+    }
+    all.push(details);
+    details.addEventListener('toggle',()=>{
+      if(!details.open || window.havenExpandAllInProgress)return;
+      all.forEach(other=>{if(other!==details&&other.open)other.open=false;});
+    });
+  }
+  groups.forEach(g=>build(...g));
+  window.openHavenDashboardGroup=function(id){
+    const target=document.getElementById(id);
+    const details=target&&target.closest('.haven-main-accordion');
+    if(details){all.forEach(other=>{if(other!==details)other.open=false});details.open=true;}
+    return details||target;
+  };
+  const controls=document.createElement('div');
+  controls.className='haven-accordion-controls';
+  controls.style.cssText='display:flex;justify-content:flex-end;gap:9px;margin:12px 0;flex-wrap:wrap';
+  controls.innerHTML='<button type="button" class="ghost-btn" id="haven-expand-all">Expand All</button><button type="button" class="ghost-btn" id="haven-collapse-all">Collapse All</button>';
+  root.insertBefore(controls,root.firstChild);
+  controls.querySelector('#haven-expand-all').addEventListener('click',()=>{window.havenExpandAllInProgress=true;all.forEach(d=>d.open=true);setTimeout(()=>{window.havenExpandAllInProgress=false},50)});
+  controls.querySelector('#haven-collapse-all').addEventListener('click',()=>all.forEach(d=>d.open=false));
+  // The outer dashboard becomes short on opening; the original internal drilldowns remain unchanged.
+}
+
 function renderQuickStart() {
   const renderCard = (item) => item.tab === 'cupintro' ? `
           <div class="quick-start-card-static cup-dashboard-card" role="group" aria-label="The Cup: What Should You Do With It?">
@@ -6034,6 +6168,7 @@ function renderQuickStart() {
         
 
     </div>`;
+  installHavenDashboardAccordions();
   // Sensory/Energetic Regulation — additive. Other regulation branches are starter suggestions pending review.
   const regulationTool = document.getElementById('sensory-regulation-tool');
   const regulationOpen = document.getElementById('sensory-regulation-open');
@@ -6787,7 +6922,7 @@ function jumpToDashboardGroup(groupId) {
   goToSection('dashboard');
   setTimeout(() => {
     const el = document.getElementById(groupId);
-    if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    if (el) { const opened=window.openHavenDashboardGroup?window.openHavenDashboardGroup(groupId):el; setTimeout(()=>opened.scrollIntoView({ behavior: 'smooth', block: 'start' }),60); }
   }, 120);
 }
 
