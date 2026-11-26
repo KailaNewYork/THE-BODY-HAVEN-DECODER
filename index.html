@@ -4409,6 +4409,22 @@ html, body { max-width: 100%; overflow-x: hidden; }
 
 
 
+/* System Blocks: the exact approved Suppression/Power clearing presentation. */
+[data-section="systemlocks"] .power-flow-panel{margin:20px 0;border:1px solid rgba(216,181,106,.35);border-radius:16px;background:#14151b;padding:20px}
+[data-section="systemlocks"] .power-flow-panel h4{color:#f5dfaa;font-size:1.1rem;margin:0 0 10px}
+[data-section="systemlocks"] .power-flow-panel p{color:#c8c2b7;line-height:1.5;margin:0 0 16px}
+[data-section="systemlocks"] .power-flow-choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+[data-section="systemlocks"] .power-flow-option{cursor:pointer;border:1px solid rgba(216,181,106,.48);border-radius:12px;background:#222126;color:#f5dfaa;padding:14px 10px;font:inherit;font-weight:750}
+[data-section="systemlocks"] .power-flow-option.is-selected{border-color:#e0bf73;background:rgba(216,181,106,.18)}
+[data-section="systemlocks"] .power-flow-location{border-top:1px solid rgba(216,181,106,.22);margin-top:20px;padding-top:20px}
+[data-section="systemlocks"] .power-flow-location>label{display:block;color:#f5dfaa;font-weight:700;margin:18px 0 8px}
+[data-section="systemlocks"] #system-standard-location{width:100%;box-sizing:border-box;border:1px solid #504735;background:#0e1016;border-radius:10px;color:#fff;padding:13px;font:inherit}
+[data-section="systemlocks"] .power-flow-script{border:1px solid rgba(216,181,106,.25);border-radius:12px;padding:18px;margin-top:20px;background:#1c1b20}
+[data-section="systemlocks"] .power-flow-script h4{font-size:.9rem;margin:0 0 7px}
+[data-section="systemlocks"] .power-flow-script p{color:#fff;font-weight:650;font-size:1.05rem;margin-bottom:18px}
+[data-section="systemlocks"] .power-flow-script p:last-child{margin-bottom:0}
+@media(max-width:600px){[data-section="systemlocks"] .power-flow-choices{grid-template-columns:1fr}}
+
 /* System Blocks — matching the approved Control Blocks layout */
 [data-section="systemlocks"] .power-modern-shell{border:1px solid rgba(216,181,106,.25);border-radius:20px;background:#101116;padding:clamp(16px,2.2vw,28px)}
 [data-section="systemlocks"] .power-modern-shell h2{font-size:clamp(1.5rem,2.6vw,2rem);color:#f5dfaa;margin:0 0 6px}
@@ -5063,6 +5079,41 @@ html, body { max-width: 100%; overflow-x: hidden; }
 .haven-block-return strong{color:#f5dfaa}.haven-block-return p{color:var(--muted);font-weight:400}
 @media(max-width:650px){.haven-block-completion{padding:13px}.haven-block-options{grid-template-columns:repeat(2,minmax(0,1fr))}}
 #search-results[hidden]{display:none!important;}
+
+/* BAD CODE — two independent, in-place libraries. */
+.badcode-parity-choices button[aria-pressed="true"]{border-color:#d8b56a!important;background:rgba(216,181,106,.22)!important;color:#ffe8ad!important;box-shadow:0 0 0 2px rgba(216,181,106,.16) inset}
+.badcode-workspace{grid-column:1/-1;min-width:0;border:1px solid rgba(216,181,106,.4);border-radius:18px;padding:clamp(13px,2vw,22px);background:#121318;scroll-margin-top:16px}
+.badcode-workspace[hidden],.badcode-stage[hidden]{display:none!important}
+.badcode-heading{color:#f5dfaa;margin:4px 0 8px;font-size:1.35rem}
+.badcode-copy{color:#d5d0c6;line-height:1.5;margin:5px 0 15px}
+.badcode-choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:13px 0}
+.badcode-choices button,.badcode-actions button{cursor:pointer;text-align:left;min-width:0;border:1px solid rgba(216,181,106,.33);background:#1b1c22;color:#fff;padding:13px;border-radius:12px;font-weight:650;line-height:1.3}
+.badcode-choices button:hover,.badcode-choices button:focus-visible,.badcode-choices button[aria-pressed=true],.badcode-actions button[aria-pressed=true]{border-color:#d8b56a;background:rgba(216,181,106,.15);color:#f5dfaa}
+.badcode-actions{display:flex;flex-wrap:wrap;gap:9px;margin:14px 0}
+.badcode-actions button{text-align:center}
+.badcode-actions button.badcode-close{margin-left:auto}
+.badcode-number{color:#f5dfaa;margin-right:6px}
+.badcode-question{border:1px solid rgba(216,181,106,.3);background:rgba(216,181,106,.06);border-radius:14px;padding:15px;margin:12px 0}
+.badcode-question strong{color:#fff}
+.badcode-filter{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.badcode-filter button{cursor:pointer;border:1px solid rgba(216,181,106,.35);border-radius:999px;background:#1b1c22;color:#f5dfaa;padding:9px 13px}
+.badcode-filter button[aria-pressed=true]{background:rgba(216,181,106,.25);border-color:#d8b56a}
+@media(max-width:700px){.badcode-choices{grid-template-columns:repeat(2,minmax(0,1fr))}.badcode-choices button{font-size:.86rem;padding:11px 9px}}
+.badcode-parity-choices,.badcode-answer-choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0 20px}
+.badcode-parity-choices button,.badcode-answer-choices button{cursor:pointer;min-height:60px;border:1px solid rgba(216,181,106,.55);background:rgba(216,181,106,.1);color:#f5dfaa;border-radius:14px;padding:12px;font-weight:800;font-size:1.05rem;line-height:1.2}
+.badcode-parity-choices button:hover,.badcode-answer-choices button:hover{background:rgba(216,181,106,.22);border-color:#d8b56a}
+@media(max-width:520px){.badcode-workspace{padding:12px}.badcode-choices{grid-template-columns:repeat(2,minmax(0,1fr))}.badcode-parity-choices button,.badcode-answer-choices button{font-size:.86rem;padding:10px 6px}.badcode-choices button{overflow-wrap:anywhere}}
+
+
+
+/* Suppression selected-block staged clearing */
+.supp-guided-progress{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0 18px}
+.supp-guided-progress span{border:1px solid rgba(216,181,106,.25);border-radius:10px;padding:10px 6px;text-align:center;color:var(--muted);font-size:.83rem}
+.supp-guided-progress span.active{color:#f5dfaa;border-color:#d8b56a;background:rgba(216,181,106,.14);font-weight:800}
+.supp-guided-actions{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
+.supp-guided-actions button{flex:1 1 190px}
+.supp-guided-error{color:#ffd19b!important;font-weight:700}
+@media(max-width:650px){.supp-guided-progress span{font-size:.72rem;padding:9px 3px}.supp-guided-actions{display:grid;grid-template-columns:1fr}.supp-guided-actions button{width:100%}}
 </style>
 <style id="ami-checkpoint-corrected">
 .relationship-ami-question-button{width:100%;min-width:0;text-align:left;display:flex;align-items:center;gap:10px;padding:13px;border:1px solid rgba(216,181,106,.3);border-radius:12px;background:#191a20;color:white;cursor:pointer}
@@ -6035,6 +6086,8 @@ function renderQuickStart() {
         <div class="checkpoint-split-section" id="self-check-section">
           <div class="quick-check-grid self-check-grid">
             ${selfCheckCards.map(renderCard).join('')}
+            <button class="quick-start-card-static" type="button" data-badcode-open="self" aria-expanded="false"><div class="quick-start-title">Bad Code — Self</div><div class="quick-start-title-sub">Ask: Am I running this code?</div><div class="quick-start-desc">Explore patterns and behaviors within yourself using the question drill-down.</div></button>
+            <div class="badcode-workspace" id="badcode-self" hidden></div>
           </div>
         </div>
 
@@ -6195,6 +6248,8 @@ function renderQuickStart() {
           <div class="pill dashboard-subsection-pill" id="relationship-checkpoint">The Relationship Checkpoint</div>
           <div class="quick-check-grid relationship-check-grid">
             ${relationshipCheckpointCards.map(renderCard).join('')}
+            <button class="quick-start-card-static" type="button" data-badcode-open="others" aria-expanded="false"><div class="quick-start-title">Bad Code — Others</div><div class="quick-start-title-sub">Ask: Are they exhibiting this code?</div><div class="quick-start-desc">Explore behaviors observed in another person without assuming their intentions.</div></button>
+            <div class="badcode-workspace" id="badcode-others" hidden></div>
           </div>
         </div>
 
@@ -10630,6 +10685,11 @@ function clearClearingLocationSearch() {clearingLocationUI.search='';const el=do
 function selectClearingLocationItem(btn) {
   document.querySelectorAll('#clearing-location-modern-panel .location-modern-card').forEach(b=>b.classList.remove('is-selected'));
   btn.classList.add('is-selected');
+  if(havenBlockReturnKey === 'systemlocks' || havenBlockReturnKey === 'suppression') {
+    const selected = btn.querySelector('strong')?.textContent.trim() || '';
+    havenBlockReturn(havenBlockReturnKey, selected);
+    return;
+  }
   if(powerBlocksUI.locationPicking) returnFromPowerLocation(btn.querySelector('strong').textContent.trim());
   if(coreBlocksUI.locationPicking) returnFromCoreLocation(btn.querySelector('strong').textContent.trim());
   if(suppressionUI.locationPicking) return suppressionReturnLocation(btn.querySelector('strong').textContent.trim());
@@ -10639,6 +10699,7 @@ function selectClearingLocationItem(btn) {
   if(rootBlocksUI.locationPicking) returnFromRootLocation(btn.querySelector('strong').textContent.trim());
 }
 
+let suppressionDetailStep = 1;
 const suppressionUI = {stage:-1,group:-1,item:-1,parity:'all',groupParity:'all',itemParity:'all',origin:'',location:'',locationPicking:false,search:''};
 let suppressionCharts = [];
 function suppressionGroups(stage) {
@@ -10662,24 +10723,146 @@ function renderSuppressionModern(){
  if(st.item>=0 && st.group>=0){
    const chosen=group[st.group]?.items?.[st.item]; if(!chosen){st.item=-1;renderSuppressionModern();return;}
    const definition = buildSuppressionDefinition(chosen, 'A named suppression block in this chart.');
-   panel.innerHTML=`<div class="power-modern-detail"><button type="button" class="ghost-btn" onclick="suppressionBack()">← Back to Suppression Blocks</button><h3>${st.item+1}. ${escapeHtml(chosen)}</h3>
+   panel.innerHTML=`<div class="power-modern-detail" id="suppression-selected-detail"><button type="button" class="ghost-btn" onclick="suppressionBack()">← Back to Blocks</button><h3>${st.item+1}. ${escapeHtml(chosen)}</h3>
      <div class="power-modern-pair"><div class="power-modern-value"><span>SUPPRESSION BLOCK</span><strong>${escapeHtml(chosen)}</strong></div><div class="power-modern-value"><span>WHAT IT IS</span><strong style="font-size:1.02rem;line-height:1.5;font-weight:500">${escapeHtml(definition)}</strong></div></div>
-     </div>${havenBlockFinalChoices('suppression',chosen)}<button class="ghost-btn" onclick="suppressionReset()">← Return to Suppression Blocks</button></div>`;return;
+     ${suppressionStandardClearing(chosen)}
+     <button type="button" class="ghost-btn" onclick="suppressionReset()">← Return to Suppression Blocks</button></div>`;return;
  }
  if(st.stage<0){ panel.innerHTML=`<div class="power-modern-section-title">Choose a Clearing Category — Follow the Order</div>${suppButtons(st.parity,'suppressionParity')}<div class="power-modern-grid">${filtered(suppressionCharts.map((c,i)=>({c,i})),st.parity).map(({c,i})=>suppCard(i+1,c.title,`suppressionSelectStage(${i})`)).join('')}</div>`;return; }
  if(st.group<0){panel.innerHTML=`<div class="power-modern-section-view"><button class="ghost-btn" onclick="suppressionBack()">← Back to Categories</button><h3>${escapeHtml(suppressionCharts[st.stage].title)}</h3><p>Follow the original order within this category.</p>${suppButtons(st.groupParity,'suppressionGroupParity')}<div class="power-modern-grid">${filtered(group.map((g,i)=>({g,i})),st.groupParity).map(({g,i})=>suppCard(i+1,g.title,`suppressionSelectGroup(${i})`)).join('')}</div></div>`;return;}
  const items=group[st.group].items; panel.innerHTML=`<div class="power-modern-section-view"><button class="ghost-btn" onclick="suppressionBack()">← Back to Groups</button><h3>${escapeHtml(group[st.group].title)}</h3>${suppButtons(st.itemParity,'suppressionItemParity')}<div class="power-modern-grid">${filtered(items.map((name,i)=>({name,i})),st.itemParity).map(({name,i})=>suppCard(i+1,name,`suppressionSelectItem(${i})`)).join('')}</div></div>`;
 }
+/* One selected block is completed through distinct, sequential steps.
+   No automatic traversal of all chart entries and no secondary chart menu. */
+/* Use the same inline clearing flow as Power and Core Blocks. */
+function suppressionRestoreOptions(){
+ const codes=new Set();
+ for(const pair of (appData.powerPairs||[])) if(pair.restore)codes.add(pair.restore);
+ for(const pair of (appData.corePairs||[])) if(pair.restore)codes.add(pair.restore);
+ for(const group of (typeof glossaryGroups!=='undefined'?glossaryGroups:[])) for(const entry of (group.entries||[])) if(entry.restore)codes.add(entry.restore);
+ return Array.from(codes).sort((a,b)=>a.localeCompare(b));
+}
+function suppressionRestoreStatement(){
+ const state=havenBlockFinal.suppression;
+ const name=(state.restore||'').trim(),loc=(state.location||'').trim();
+ if(!name || !loc)return '';
+ const place=/^my\s/i.test(loc)?loc:'my '+loc;
+ return `I activate the restore code of the ${name} in ${place}.`;
+}
+/* Same clearing panel pattern as the existing Core and Power Blocks. */
+function suppressionMappedRestore(item){
+ const key=String(item||'').trim().toLowerCase();
+ const source=[...(appData.powerPairs||[]),...(appData.corePairs||[])];
+ const pair=source.find(p=>String(p.remove||'').trim().toLowerCase()===key && p.restore);
+ return pair ? String(pair.restore) : '';
+}
+function suppressionStandardClearing(item){
+ const state=havenBlockFinal.suppression;
+ const loc=state.location.trim();
+ const locationPhrase=loc?(/^my\s/i.test(loc)?loc:'my '+loc):'my ______';
+ const restore=suppressionMappedRestore(item);
+ const clear=state.origin==='you' ? `I clear the ${item} from ${locationPhrase}.` : `I clear the ${state.origin||'______'} ${item} from ${locationPhrase}.`;
+ const restoreText=restore?`I activate the restore code of the ${restore} in ${locationPhrase}.`:'';
+ return `<div class="power-flow-panel" aria-label="Suppression Block clearing">
+   <h4>Is this yours, absorbed, or inherited?</h4>
+   <p>Select one to identify where the block is coming from.</p>
+   <div class="power-flow-choices">${[['you','You'],['absorbed','Absorbed'],['inherited','Inherited']].map(([value,label])=>`<button type="button" class="power-flow-option ${state.origin===value?'is-selected':''}" aria-pressed="${state.origin===value}" onclick="suppressionStandardOrigin('${value}')">${label}</button>`).join('')}</div>
+   ${state.origin ? `<div class="power-flow-location">
+     <h4>Find its location</h4>
+     <p>Open the existing Clearing Location chart and select where this block is located.</p>
+     <button type="button" class="ghost-btn" onclick="havenBlockOpenLocation('suppression')">Open Clearing Location Chart →</button>
+     <label for="suppression-standard-location">Location found</label>
+     <input id="suppression-standard-location" type="text" value="${escapeHtml(loc)}" placeholder="Enter the location found in the chart" oninput="suppressionStandardLocation(this.value)" />
+     <div class="power-flow-script">
+       <h4>Say this to clear it</h4>
+       <p id="suppression-standard-statement">“${escapeHtml(clearingStatementNoInnerQuotes(clear))}”</p>
+       <h4>Then add the restore code by saying</h4>
+       <p id="suppression-restore-statement">${restoreText?'“'+escapeHtml(clearingStatementNoInnerQuotes(restoreText))+'”':'No restore code is assigned to this block in the supplied Suppression chart.'}</p>
+     </div>
+   </div>` : ''}
+ </div>`;
+}
+function suppressionStandardOrigin(value){havenBlockFinal.suppression.origin=value;renderSuppressionModern();}
+function suppressionUpdateStatements(){
+ const state=havenBlockFinal.suppression;
+ const st=suppressionUI;
+ const name=suppressionGroups(st.stage)[st.group]?.items?.[st.item]||'';
+ const loc=state.location.trim();
+ const place=loc?(/^my\s/i.test(loc)?loc:'my '+loc):'my ______';
+ const clear=state.origin==='you'?`I clear the ${name} from ${place}.`:`I clear the ${state.origin||'______'} ${name} from ${place}.`;
+ const el=document.getElementById('suppression-standard-statement');
+ if(el)el.textContent='“'+clearingStatementNoInnerQuotes(clear)+'”';
+ const restore=suppressionMappedRestore(name);
+ const target=document.getElementById('suppression-restore-statement');
+ if(target)target.textContent=restore?'“'+`I activate the restore code of the ${restore} in ${place}.`+'”':'No restore code is assigned to this block in the supplied Suppression chart.';
+}
+function suppressionStandardLocation(value){havenBlockFinal.suppression.location=value;suppressionUpdateStatements();}
+/* System Blocks uses the SAME inline clearing layout as Suppression Blocks. */
+function systemStandardClearing(item){
+ const state=havenBlockFinal.systemlocks;
+ const loc=state.location.trim();
+ const place=loc?(/^my\s/i.test(loc)?loc:'my '+loc):'my ______';
+ const restore=suppressionMappedRestore(item);
+ const origin=state.origin==='you'?'':state.origin+' ';
+ const clear=`I clear the ${origin}${item} from ${place}.`;
+ const restoreText=restore?`I activate the restore code of the ${restore} in ${place}.`:'';
+ return `<div class="power-flow-panel" aria-label="System Block clearing">
+   <h4>Is this yours, absorbed, or inherited?</h4>
+   <p>Select one to identify where the block is coming from.</p>
+   <div class="power-flow-choices">${[['you','You'],['absorbed','Absorbed'],['inherited','Inherited']].map(([value,label])=>`<button type="button" class="power-flow-option ${state.origin===value?'is-selected':''}" aria-pressed="${state.origin===value}" onclick="systemStandardOrigin('${value}')">${label}</button>`).join('')}</div>
+   ${state.origin ? `<div class="power-flow-location">
+     <h4>Find its location</h4>
+     <p>Open the existing Clearing Location chart and select where this block is located.</p>
+     <button type="button" class="ghost-btn" onclick="havenBlockOpenLocation('systemlocks')">Open Clearing Location Chart →</button>
+     <label for="system-standard-location">Location found</label>
+     <input id="system-standard-location" type="text" value="${escapeHtml(loc)}" placeholder="Enter the location found in the chart" oninput="systemStandardLocation(this.value)" />
+     <div class="power-flow-script">
+       <h4>Say this to clear it</h4>
+       <p id="system-standard-statement">“${escapeHtml(clearingStatementNoInnerQuotes(clear))}”</p>
+       <h4>Then add the restore code by saying</h4>
+       <p id="system-restore-statement">${restore?'“'+escapeHtml(clearingStatementNoInnerQuotes(restoreText))+'”':'No restore code is assigned to this block in the supplied System chart.'}</p>
+     </div>
+   </div>` : ''}
+ </div>`;
+}
+function systemStandardOrigin(value){havenBlockFinal.systemlocks.origin=value;renderSystemModern();}
+function systemStandardLocation(value){
+ havenBlockFinal.systemlocks.location=value;
+ const st=systemModernUI;
+ const item=systemModernCharts[st.stage]?.items?.[st.item]||'';
+ const loc=value.trim();const place=loc?(/^my\s/i.test(loc)?loc:'my '+loc):'my ______';
+ const origin=havenBlockFinal.systemlocks.origin;
+ const clear=`I clear the ${origin==='you'?'':origin+' '}${item} from ${place}.`;
+ const statement=document.getElementById('system-standard-statement');
+ if(statement)statement.textContent='“'+clearingStatementNoInnerQuotes(clear)+'”';
+ const restore=suppressionMappedRestore(item);
+ const target=document.getElementById('system-restore-statement');
+ if(target)target.textContent=restore?'“I activate the restore code of the '+restore+' in '+place+'.”':'No restore code is assigned to this block in the supplied System chart.';
+}
+function suppressionGuidedClearing(item){
+ const state=havenBlockFinal.suppression;
+ const step=suppressionDetailStep;
+ const originOptions=[['you','Personal'],['absorbed','Absorbed'],['inherited','Inherited']];
+ const progress=`<div class="supp-guided-progress" aria-label="Clearing progress">${[1,2,3].map((n)=>`<span class="${step===n?'active':''}">${n}. ${['Origin','Location','Statement'][n-1]}</span>`).join('')}</div>`;
+ if(step===1)return `<div class="haven-block-completion" aria-label="Suppression block clearing drill-down"><h4>Clearing the Selected Block</h4>${progress}<p>Select the origin to continue to clearing location.</p><div class="haven-block-options">${originOptions.map(([v,label])=>`<button type="button" class="power-flow-option" onclick="suppressionGuidedOrigin('${v}')">${label}</button>`).join('')}</div></div>`;
+ if(step===2)return `<div class="haven-block-completion" aria-label="Suppression block clearing drill-down"><h4>Clearing the Selected Block</h4>${progress}<p>Identify where the selected block is located. Use the Clearing Location chart or enter the location identified.</p><label class="haven-block-location-label">Clearing Location<input type="text" id="suppression-final-location" value="${escapeHtml(state.location)}" placeholder="Enter clearing location" oninput="havenBlockSetLocation('suppression',this.value)"></label><div class="supp-guided-actions"><button type="button" class="ghost-btn" onclick="havenBlockOpenLocation('suppression')">Open Clearing Location Chart</button><button type="button" class="power-flow-option" onclick="suppressionGuidedFinishLocation()">Continue to Clear Statement →</button></div><p id="supp-guided-error" class="supp-guided-error" hidden>Identify the clearing location before continuing.</p><button type="button" class="ghost-btn" onclick="suppressionGuidedPrevious()">← Back to Origin</button></div>`;
+ return `<div class="haven-block-completion" aria-label="Suppression block clearing drill-down"><h4>Clear Statement</h4>${progress}<p>Selected origin: <strong>${escapeHtml(originOptions.find(x=>x[0]===state.origin)?.[1]||'')}</strong> · Clearing location: <strong>${escapeHtml(state.location)}</strong></p><div class="haven-block-statement" id="suppression-final-statement">${escapeHtml(havenBlockStatement('suppression',item))}</div><div class="supp-guided-actions"><button type="button" class="ghost-btn" onclick="suppressionGuidedPrevious()">← Change Location</button><button type="button" class="ghost-btn" onclick="suppressionGuidedStart()">Start Again</button><button type="button" class="ghost-btn" onclick="havenBlockCopyStatement('suppression-final-statement')">Copy Clear Statement</button></div></div>`;
+}
+function suppressionGuidedOrigin(origin){havenBlockFinal.suppression.origin=origin;suppressionDetailStep=2;renderSuppressionModern();}
+function suppressionGuidedFinishLocation(){const st=havenBlockFinal.suppression;if(!st.location.trim()){const el=document.getElementById('supp-guided-error');if(el)el.hidden=false;return;}suppressionDetailStep=3;renderSuppressionModern();}
+function suppressionGuidedPrevious(){suppressionDetailStep=Math.max(1,suppressionDetailStep-1);renderSuppressionModern();}
+function suppressionGuidedStart(){suppressionDetailStep=1;havenBlockFinal.suppression={origin:'',location:''};renderSuppressionModern();}
+function havenBlockCopyStatement(id){const el=document.getElementById(id);if(el&&navigator.clipboard?.writeText)navigator.clipboard.writeText(el.textContent);}
 function suppressionSelectStage(n){suppressionUI.stage=n;suppressionUI.group=-1;suppressionUI.item=-1;renderSuppressionModern()}
 function suppressionSelectGroup(n){suppressionUI.group=n;suppressionUI.item=-1;renderSuppressionModern()}
-function suppressionSelectItem(n){suppressionUI.item=n;suppressionUI.origin='';suppressionUI.location='';renderSuppressionModern()}
+function suppressionSelectItem(n){suppressionDetailStep=1;suppressionUI.item=n;suppressionUI.origin='';suppressionUI.location='';havenBlockFinal.suppression={origin:'',location:'',restore:''};renderSuppressionModern()}
 function suppressionParity(v){suppressionUI.parity=v;renderSuppressionModern()}
 function suppressionGroupParity(v){suppressionUI.groupParity=v;renderSuppressionModern()}
 function suppressionItemParity(v){suppressionUI.itemParity=v;renderSuppressionModern()}
 function suppressionOrigin(v){suppressionUI.origin=v;renderSuppressionModern()}
 function suppressionSetLocation(v){suppressionUI.location=v;const name=suppressionGroups(suppressionUI.stage)[suppressionUI.group]?.items?.[suppressionUI.item]||'';const loc=v.trim()?(/^my\s/i.test(v.trim())?v.trim():`my ${v.trim()}`):'my ______';const prefix=suppressionUI.origin==='you'?'':suppressionUI.origin+' ';const el=document.getElementById('supp-removal');if(el)el.textContent=`“I remove the ${prefix}${clearingStatementNoInnerQuotes(name)} from ${loc}.”`}
-function suppressionBack(){if(suppressionUI.item>=0)suppressionUI.item=-1;else if(suppressionUI.group>=0)suppressionUI.group=-1;else suppressionUI.stage=-1;renderSuppressionModern()}
-function suppressionReset(){suppressionUI.stage=-1;suppressionUI.group=-1;suppressionUI.item=-1;renderSuppressionModern()}
+function suppressionBack(){suppressionDetailStep=1;if(suppressionUI.item>=0)suppressionUI.item=-1;else if(suppressionUI.group>=0)suppressionUI.group=-1;else suppressionUI.stage=-1;renderSuppressionModern()}
+function suppressionReset(){suppressionDetailStep=1;suppressionUI.stage=-1;suppressionUI.group=-1;suppressionUI.item=-1;renderSuppressionModern()}
 function suppressionOpenLocation(){suppressionUI.locationPicking=true;goToSection('locations');}
 function suppressionReturnLocation(value){suppressionUI.locationPicking=false;if(value)suppressionUI.location=value;goToSection('suppression');renderSuppressionModern()}
 function renderSuppressionSection() {
@@ -10737,46 +10920,59 @@ function renderSuppressionSection() {
   ];
   suppressionCharts=charts;
   setTimeout(renderSuppressionModern,0);
-  return `<section class="section" data-section="suppression"><div class="section-head power-head"><div class="pill">Suppression Blocks</div><button class="ghost-btn" onclick="goToSection('dashboard')">Back to Home</button></div><div class="power-modern-shell"><h2>Suppression Blocks</h2><p class="power-modern-subtitle">Clear in this order: Blood Binding Curses, Blood Curses, Binding Curses, then Curses.</p><div class="power-flow-panel"><h4>How to Use Suppression Blocks</h4><p>Select a category, then a group and block. Use Odd, Even, or Show All at every step. The original clearing sequence is retained. Select a block to read what it is; no additional drill-down is required.</p></div><div id="suppression-modern-panel"></div></div></section>`;
+  return `<section class="section" data-section="suppression"><div class="section-head power-head"><div class="pill">Suppression Blocks</div><button class="ghost-btn" onclick="goToSection('dashboard')">Back to Home</button></div><div class="power-modern-shell"><h2>Suppression Blocks</h2><p class="power-modern-subtitle">Clear in this order: Blood Binding Curses, Blood Curses, Binding Curses, then Curses.</p><div class="power-flow-panel"><h4>How to Use Suppression Blocks</h4><p>Select a category, then a group and block. Use Odd, Even, or Show All at every step. The original clearing sequence is retained. Select a block, then use the same clearing process as the other block charts.</p></div><div id="suppression-modern-panel"></div></div></section>`;
 }
 
 function renderControlSection() {
   return `<section class="section" data-section="control"><div class="section-head"><div class="pill">Control Blocks</div><button class="ghost-btn" onclick="goToSection('dashboard')">Back to Home</button></div><div class="card"><div class="pill">Control Blocks</div><div class="simple-list" style="margin-top:12px;">${appData.controlRows.map(row=>`<div class="list-item"><div style="grid-column: span 3;"><strong>${row.map(escapeHtml).join(' • ')}</strong></div></div>`).join('')}</div></div></section>`;
 }
-/* Complete selection-to-location drilldown for chart entries; uses chart names already present in the Decoder. */
-const havenBlockFinal = { suppression:{origin:'',location:'',chart:''}, systemlocks:{origin:'',location:'',chart:''} };
-function havenBlockFinalChoices(key, item) {
+/* Final clearing process for the selected System or Suppression Block. */
+const havenBlockFinal = { suppression:{origin:'',location:''}, systemlocks:{origin:'',location:''} };
+function havenBlockStatement(key,item){
   const state=havenBlockFinal[key];
-  if(!state) return '';
-  const location=state.location.trim();
-  const locationPhrase=location ? (/^my\s/i.test(location) ? location : 'my '+location) : 'my ______';
+  const loc=state.location.trim();
+  const locationPhrase=loc ? (/^my\s/i.test(loc) ? loc : 'my '+loc) : 'my [clearing location]';
+  const origin=state.origin==='absorbed'?'absorbed ':state.origin==='inherited'?'inherited ':'';
+  return `I clear the ${origin}${item} from ${locationPhrase}.`;
+}
+function havenBlockFinalChoices(key,item){
+  const state=havenBlockFinal[key];
+  if(!state)return '';
   const source=key==='suppression'?'Suppression Blocks':'System Blocks';
-  const origin=state.origin;
-  const subject=origin==='absorbed'?'absorbed ':origin==='inherited'?'inherited ':'';
-  const wording=`I remove the ${subject}${item} from ${locationPhrase}.`;
-  const esc=escapeHtml;
   const origins=[['you','Personal'],['absorbed','Absorbed'],['inherited','Inherited']];
   return `<div class="haven-block-completion" aria-label="${source} clearing steps">
-    <h4>Complete the Clearing Drilldown</h4>
-    <p>Use your usual testing process to identify the origin and location before using the clearing statement.</p>
+    <h4>Clearing the Selected Block</h4>
+    <p>Identify the origin and clearing location for this block. The clearing statement below updates with your selections.</p>
     <div class="haven-block-step-title">1. Select the origin</div>
-    <div class="haven-block-options">${origins.map(([id,label])=>`<button type="button" class="power-flow-option ${origin===id?'is-selected':''}" aria-pressed="${origin===id}" onclick="havenBlockSetOrigin('${key}','${id}')">${label}</button>`).join('')}</div>
+    <div class="haven-block-options">${origins.map(([id,label])=>`<button type="button" class="power-flow-option ${state.origin===id?'is-selected':''}" aria-pressed="${state.origin===id}" onclick="havenBlockSetOrigin('${key}','${id}')">${label}</button>`).join('')}</div>
     <div class="haven-block-step-title">2. Identify the clearing location</div>
-    <label class="haven-block-location-label">Location <input type="text" id="${key}-final-location" value="${esc(state.location)}" placeholder="Enter the location identified" oninput="havenBlockSetLocation('${key}',this.value)"></label>
+    <label class="haven-block-location-label">Location <input type="text" id="${key}-final-location" value="${escapeHtml(state.location)}" placeholder="Enter the location identified" oninput="havenBlockSetLocation('${key}',this.value)"></label>
     <button type="button" class="ghost-btn" onclick="havenBlockOpenLocation('${key}')">Open Clearing Location Chart</button>
-    <div class="haven-block-step-title">3. Clearing statement</div>
-    <div class="haven-block-statement" id="${key}-final-statement">${esc(wording)}</div>
-    <p class="haven-block-note">Use the selected chart's established clearing method. No restore code is assigned here unless the selected chart provides one.</p>
-    <div class="haven-block-step-title">4. Continue to a clearing chart</div>
-    <div class="haven-block-options">${rootChartOptions().filter(([id])=>id!==key).map(([id,label])=>`<button type="button" class="power-flow-option" onclick="havenBlockGoChart('${key}','${id}')">${label}</button>`).join('')}</div>
+    <div class="haven-block-step-title">3. Clear statement</div>
+    <div class="haven-block-statement" id="${key}-final-statement">${state.origin && state.location.trim()?escapeHtml(havenBlockStatement(key,item)):'Select the origin and identify the clearing location to complete the statement.'}</div>
+    <button type="button" class="ghost-btn" id="${key}-copy-statement" ${state.origin && state.location.trim()?'':'disabled'} onclick="navigator.clipboard?.writeText(document.getElementById('${key}-final-statement').textContent)">Copy Clear Statement</button>
   </div>`;
 }
-function havenBlockSetOrigin(key,origin){ const st=havenBlockFinal[key]; if(!st)return;st.origin=origin;key==='suppression'?renderSuppressionModern():renderSystemModern(); }
-function havenBlockSetLocation(key,location){const st=havenBlockFinal[key];if(!st)return;st.location=location;const item=key==='suppression'?suppressionGroups(suppressionUI.stage)[suppressionUI.group]?.items?.[suppressionUI.item]:systemModernCharts[systemModernUI.stage]?.items?.[systemModernUI.item];const el=document.getElementById(`${key}-final-statement`);if(el&&item){const loc=location.trim()?(/^my\s/i.test(location.trim())?location.trim():'my '+location.trim()):'my ______';el.textContent=`I remove the ${st.origin==='absorbed'?'absorbed ':st.origin==='inherited'?'inherited ':''}${item} from ${loc}.`;}}
+function havenBlockSetOrigin(key,origin){const st=havenBlockFinal[key];if(!st)return;st.origin=origin;key==='suppression'?renderSuppressionModern():renderSystemModern();}
+function havenBlockSetLocation(key,location){
+  const st=havenBlockFinal[key];if(!st)return;st.location=location;
+  const item=key==='suppression'?suppressionGroups(suppressionUI.stage)[suppressionUI.group]?.items?.[suppressionUI.item]:systemModernCharts[systemModernUI.stage]?.items?.[systemModernUI.item];
+  const el=document.getElementById(`${key}-final-statement`);
+  if(el&&item)el.textContent=st.origin&&st.location.trim()?havenBlockStatement(key,item):'Select the origin and identify the clearing location to complete the statement.';
+  const copy=document.getElementById(`${key}-copy-statement`);if(copy)copy.disabled=!(st.origin&&st.location.trim());
+}
 let havenBlockReturnKey='';
 function havenBlockOpenLocation(key){havenBlockReturnKey=key;goToSection('locations');havenBlockShowReturn(key);}
 function havenBlockShowReturn(key){const target=document.querySelector('.section[data-section="locations"]');if(!target)return;let wrap=document.getElementById('haven-block-location-return');if(!wrap){wrap=document.createElement('div');wrap.id='haven-block-location-return';wrap.className='haven-block-return';target.prepend(wrap);}wrap.innerHTML=`<strong>Clearing Location · ${key==='suppression'?'Suppression Blocks':'System Blocks'}</strong><p>Identify the location, then return to the selected block to enter it.</p><button type="button" class="ghost-btn" onclick="havenBlockReturn('${key}')">← Return to Selected Block</button>`;}
-function havenBlockReturn(key){const wrap=document.getElementById('haven-block-location-return');if(wrap)wrap.remove();havenBlockReturnKey='';goToSection(key);key==='suppression'?renderSuppressionModern():renderSystemModern();}
+function havenBlockReturn(key, selectedLocation=''){
+  const wrap=document.getElementById('haven-block-location-return');
+  if(wrap)wrap.remove();
+  if(selectedLocation && havenBlockFinal[key]) havenBlockFinal[key].location=selectedLocation;
+  
+  havenBlockReturnKey='';
+  goToSection(key);
+  key==='suppression'?renderSuppressionModern():renderSystemModern();
+}
 function havenBlockGoChart(key,chart){const st=havenBlockFinal[key];if(st)st.chart=chart;goToSection(chart);setTimeout(()=>{const target=document.querySelector(`.section[data-section="${chart}"]`);if(!target)return;let bar=document.getElementById('haven-block-chart-return');if(bar)bar.remove();bar=document.createElement('div');bar.id='haven-block-chart-return';bar.className='haven-block-return';bar.innerHTML=`<button type="button" class="ghost-btn" onclick="havenBlockChartReturn('${key}')">← Return to Selected ${key==='suppression'?'Suppression':'System'} Block</button>`;target.prepend(bar);},50);}
 function havenBlockChartReturn(key){const bar=document.getElementById('haven-block-chart-return');if(bar)bar.remove();goToSection(key);key==='suppression'?renderSuppressionModern():renderSystemModern();}
 const systemModernUI={stage:-1,item:-1,parity:'all',itemParity:'all'};
@@ -10809,14 +11005,14 @@ function renderSystemModern(){
   const chart=systemModernCharts[st.stage];const chosen=chart?.items?.[st.item];
   if(!chosen){st.item=-1;renderSystemModern();return;}
   const explanation=`This entry appears under ${chart.title}. It is number ${st.item+1} in that category's existing clearing sequence. The chart does not supply a separate definition for this entry.`;
-  panel.innerHTML=`<div class="power-modern-detail"><button type="button" class="ghost-btn" onclick="systemModernBack()">← Back to System Blocks</button><h3>${st.item+1}. ${escapeHtml(chosen)}</h3><div class="power-modern-pair"><div class="power-modern-value"><span>SYSTEM BLOCK</span><strong>${escapeHtml(chosen)}</strong></div><div class="power-modern-value"><span>WHAT IT IS</span><strong style="font-size:1.02rem;line-height:1.5;font-weight:500">${escapeHtml(explanation)}</strong></div></div>${havenBlockFinalChoices('systemlocks',chosen)}<button type="button" class="ghost-btn" onclick="systemModernReset()">← Return to System Blocks</button></div>`;return;
+  panel.innerHTML=`<div class="power-modern-detail"><button type="button" class="ghost-btn" onclick="systemModernBack()">← Back to System Blocks</button><h3>${st.item+1}. ${escapeHtml(chosen)}</h3><div class="power-modern-pair"><div class="power-modern-value"><span>SYSTEM BLOCK</span><strong>${escapeHtml(chosen)}</strong></div><div class="power-modern-value"><span>WHAT IT IS</span><strong style="font-size:1.02rem;line-height:1.5;font-weight:500">${escapeHtml(explanation)}</strong></div></div>${systemStandardClearing(chosen)}<button type="button" class="ghost-btn" onclick="systemModernReset()">← Return to System Blocks</button></div>`;return;
  }
  if(st.stage<0){panel.innerHTML=`<div class="power-modern-section-title">Choose a System Block Category — Follow the Order</div>${buttons(st.parity,'systemModernParity')}<div class="power-modern-grid">${filter(systemModernCharts.map((c,i)=>({c,i})),st.parity).map(({c,i})=>card(i+1,c.title,`systemModernStage(${i})`)).join('')}</div>`;return;}
  const chart=systemModernCharts[st.stage];
  panel.innerHTML=`<div class="power-modern-section-view"><button type="button" class="ghost-btn" onclick="systemModernBack()">← Back to System Blocks</button><h3>${escapeHtml(chart.title)}</h3><p class="power-modern-subtitle">${escapeHtml(chart.subtitle)}</p>${buttons(st.itemParity,'systemModernItemParity')}<div class="power-modern-grid">${filter(chart.items.map((name,i)=>({name,i})),st.itemParity).map(({name,i})=>card(i+1,name,`systemModernItem(${i})`)).join('')}</div></div>`;
 }
 function systemModernStage(n){systemModernUI.stage=n;systemModernUI.item=-1;systemModernUI.itemParity='all';renderSystemModern()}
-function systemModernItem(n){systemModernUI.item=n;renderSystemModern()}
+function systemModernItem(n){systemModernUI.item=n;havenBlockFinal.systemlocks={origin:'',location:''};renderSystemModern()}
 function systemModernParity(v){systemModernUI.parity=v;renderSystemModern()}
 function systemModernItemParity(v){systemModernUI.itemParity=v;renderSystemModern()}
 function systemModernBack(){if(systemModernUI.item>=0)systemModernUI.item=-1;else systemModernUI.stage=-1;renderSystemModern()}
@@ -13521,6 +13717,125 @@ body:has(#prompt-library-home .haven-inplace-clearing-section.active) #haven-eig
     syncReadinessGuides();
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start,{once:true});else start();
+})();
+</script>
+
+
+<script>
+/* BAD CODE — Self and Others: parity-first drill-downs with explicit navigation. */
+(function(){
+  const codes=['Sleepy','Forgetful','Lethargic','Unmotivated','Prideful','Lustful','Temperamental','Uncooperative','Rude','Half-Truth Teller','Defensive','Sloppy','Disorganized','Wishy-Washy','Unorganized','Pettiness','Lack of Loyalty','Unreliable','Untrustworthy','Miserable','Annoying','Unapologetic','Controlling','Manipulative','Attention-Seeking','Back Talker','Covetousness'];
+  const charts=[['power','Power Blocks'],['core','Core Blocks'],['wounds','Wound Clearings'],['charta','Universal Chart A'],['chartb','Universal Chart B'],['rootblocks','Root Blocks'],['suppression','Suppression Blocks'],['spells','Control Blocks'],['systemlocks','System Blocks']];
+  const fresh=()=>({codeIndex:null,step:'code-parity',codeParity:null,questionParity:null,question:null,chartParity:null});
+  const state={self:fresh(),others:fresh()};
+  const safe=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  // Each numbered entry is an open-ended testing focus, never a YES/NO gate.
+  // Choose the numbered focus through the established ODD/EVEN process,
+  // then locate its clearing chart through ODD/EVEN.
+  function questions(which,code){
+    const label=code.toLowerCase();
+    // All numbered choices lead directly to the existing clearing-chart selector.
+    // No extra relationship, emotion, belief, or diagnosis subcharts are required.
+    return which==='self' ? [
+      `What is activating the ${label} code within me?`,
+      `What is causing the ${label} code to remain active?`,
+      `What is triggering my ${label} responses?`,
+      `What is reinforcing the ${label} code within me?`,
+      `What is preventing the ${label} code from being cleared?`,
+      `What is keeping me connected to the ${label} code?`,
+      `What is feeding the ${label} code within me?`,
+      `What is causing the ${label} code to repeat?`,
+      `What is interfering with my ability to release the ${label} code?`,
+      `What is maintaining the ${label} code within my system?`,
+      `What is preventing the ${label} code from being deactivated?`,
+      `What needs to be cleared to deactivate the ${label} code completely?`
+    ] : [
+      `What is activating the ${label} pattern in this person?`,
+      `What is causing the ${label} pattern to remain active?`,
+      `What is triggering this person's ${label} responses?`,
+      `What is reinforcing the ${label} pattern in this person?`,
+      `What is activating the ${label} pattern in our interaction?`,
+      `What is keeping this person connected to the ${label} pattern?`,
+      `What is feeding the ${label} pattern in this person?`,
+      `What is causing the ${label} pattern to repeat?`,
+      `What is maintaining the ${label} pattern in our interaction?`,
+      `What is preventing the ${label} pattern from being cleared?`,
+      `What is sustaining the ${label} pattern between us?`,
+      `What needs to be cleared to deactivate the ${label} pattern?`
+    ];
+  }
+  const button=(which,attribute,value,label)=>`<button type="button" ${attribute}="${value}" data-badcode-which="${which}">${label}</button>`;
+  const parityButtons=(which,type)=>`<div class="badcode-parity-choices">${['odd','even'].map(v=>`<button type="button" data-badcode-${type}="${v}" data-badcode-which="${which}" aria-pressed="${state[which][type==='chart-parity'?'chartParity':type==='code-parity'?'codeParity':'questionParity']===v}">${v.toUpperCase()}</button>`).join('')}</div>`;
+  function render(which){
+    const root=document.getElementById('badcode-'+which);if(!root||root.hidden)return;
+    const st=state[which],isSelf=which==='self',code=st.codeIndex===null?'':codes[st.codeIndex];
+    const first=st.step==='code-parity';
+    let out=`<div class="badcode-actions"><button type="button" data-badcode-action="${first?'close':'back'}" data-badcode-which="${which}">← ${first?'Close Bad Code':'Back'}</button><button type="button" class="badcode-close" data-badcode-action="close" data-badcode-which="${which}">Close ×</button></div><h3 class="badcode-heading">BAD CODE — ${isSelf?'SELF':'OTHERS'}</h3>`;
+    if(st.step==='code-parity'){
+      out+=`<p class="badcode-copy">${isSelf?'Explore codes operating within yourself.':'Identify the person first, then explore only behavior you have observed.'} First choose ODD or EVEN to narrow the 27 codes.</p><div class="badcode-question"><strong>Is the Bad Code ODD or EVEN?</strong></div>`+parityButtons(which,'code-parity');
+    }else if(st.step==='codes'){
+      out+=`<p class="badcode-copy">${st.codeParity.toUpperCase()} codes — ${st.codeParity==='odd'?14:13} choices. Select one code to continue.</p><div class="badcode-choices">`;
+      codes.forEach((c,i)=>{if((i+1)%2===(st.codeParity==='odd'?1:0))out+=button(which,'data-badcode-code',i,`<span class="badcode-number">${i+1}.</span>${safe(c)}`);});
+      out+='</div>';
+    }else if(st.step==='question-parity'){
+      out+=`<h4 class="badcode-heading">${safe(code)}</h4><p class="badcode-copy">Find the numbered clearing question using ODD or EVEN. Each numbered question leads directly to the existing clearing charts.</p><div class="badcode-question"><strong>Is the question ODD or EVEN?</strong></div>`+parityButtons(which,'question-parity');
+    }else if(st.step==='questions'){
+      out+=`<h4 class="badcode-heading">${safe(code)} — ${st.questionParity.toUpperCase()} Questions</h4><p class="badcode-copy">Select the exact numbered clearing question to locate its chart.</p><div class="badcode-choices">`;
+      questions(which,code).forEach((q,i)=>{if((i+1)%2===(st.questionParity==='odd'?1:0))out+=button(which,'data-badcode-question',i,`<span class="badcode-number">${i+1}.</span>${safe(q)}`);});out+='</div>';
+    }else if(st.step==='chart-parity'){
+      out+=`<h4 class="badcode-heading">${safe(code)} — Question ${st.question+1}: Clearing Chart</h4><p class="badcode-copy">${safe(questions(which,code)[st.question])}</p><p class="badcode-copy">Choose ODD or EVEN to locate the exact clearing chart.</p><div class="badcode-question"><strong>Is the clearing chart ODD or EVEN?</strong></div>`+parityButtons(which,'chart-parity');
+    }else if(st.step==='charts'){
+      out+=`<h4 class="badcode-heading">${safe(code)} — ${st.chartParity.toUpperCase()} Clearing Charts</h4><p class="badcode-copy">Select the exact numbered clearing chart.</p><div class="badcode-choices">`;
+      charts.forEach(([key,label],i)=>{if((i+1)%2===(st.chartParity==='odd'?1:0))out+=button(which,'data-badcode-chart',key,`<span class="badcode-number">${i+1}.</span>${safe(label)}`);});out+='</div>';
+    }
+    out+=isSelf?'<p class="prompt-disclaimer">Sleepiness, fatigue, and forgetfulness can have physical or medical causes; do not assume they require clearing.</p>':'<p class="prompt-disclaimer">This is a reflection tool, not proof of another person’s inner state. Use direct observation, communication, and boundaries.</p>';
+    root.innerHTML=out;
+  }
+  function goBack(st){
+    if(st.step==='codes'){st.step='code-parity';st.codeParity=null;}
+    else if(st.step==='question-parity'){st.step='codes';st.codeIndex=null;st.questionParity=null;}
+    else if(st.step==='questions'){st.step='question-parity';st.questionParity=null;}
+    else if(st.step==='chart-parity'){st.step='questions';st.chartParity=null;}
+    else if(st.step==='charts'){st.step='chart-parity';st.chartParity=null;}
+  }
+  document.addEventListener('click',e=>{
+    const trigger=e.target.closest('[data-badcode-open]');
+    if(trigger){const w=trigger.dataset.badcodeOpen,root=document.getElementById('badcode-'+w);if(!root)return;const opening=root.hidden;root.hidden=!opening;trigger.setAttribute('aria-expanded',String(opening));if(opening){state[w]=fresh();render(w);root.scrollIntoView({block:'nearest',behavior:'smooth'});}return;}
+    const action=e.target.closest('[data-badcode-action],[data-badcode-code],[data-badcode-code-parity],[data-badcode-question-parity],[data-badcode-chart-parity],[data-badcode-question],[data-badcode-chart]');
+    if(!action)return;
+    const w=action.dataset.badcodeWhich;if(!w||!state[w])return;const st=state[w],root=document.getElementById('badcode-'+w);if(!root)return;
+    if(action.hasAttribute('data-badcode-code-parity')){st.codeParity=action.dataset.badcodeCodeParity;st.step='codes';}
+    else if(action.hasAttribute('data-badcode-code')){st.codeIndex=Number(action.dataset.badcodeCode);st.step='question-parity';st.questionParity=null;}
+    else if(action.hasAttribute('data-badcode-question-parity')){st.questionParity=action.dataset.badcodeQuestionParity;st.step='questions';}
+    else if(action.hasAttribute('data-badcode-chart-parity')){st.chartParity=action.dataset.badcodeChartParity;st.step='charts';}
+    else if(action.hasAttribute('data-badcode-question')){st.question=Number(action.dataset.badcodeQuestion);st.chartParity=null;st.step='chart-parity';}
+    else if(action.hasAttribute('data-badcode-chart')){
+      const key=action.dataset.badcodeChart;
+      if(typeof goToSection==='function')goToSection(key);
+      if(key==='systemlocks' && typeof systemModernReset==='function'){
+        systemModernReset();
+      }
+      if(key==='suppression' && typeof suppressionReset==='function'){
+        suppressionReset();
+      }
+      // A clear return path to the original BAD CODE drill-down.
+      const section=document.querySelector(`.section[data-section="${key}"]`);
+      if(section && (key==='systemlocks'||key==='suppression')){
+        let back=section.querySelector('.badcode-chart-return');
+        if(!back){back=document.createElement('button');back.className='ghost-btn badcode-chart-return';back.type='button';section.querySelector('.section-head')?.appendChild(back);}
+        back.textContent='← Return to BAD CODE — '+(w==='self'?'SELF':'OTHERS');
+        back.onclick=()=>{goToSection('dashboard');const r=document.getElementById('badcode-'+w);if(r){r.hidden=false;for(let parent=r.parentElement;parent;parent=parent.parentElement){if(parent.tagName==='DETAILS')parent.open=true;}const trigger=document.querySelector(`[data-badcode-open="${w}"]`);if(trigger)trigger.setAttribute('aria-expanded','true');render(w);r.scrollIntoView({block:'nearest'});}};
+      }
+      return;
+    }
+    else {const a=action.dataset.badcodeAction;
+      if(a==='close'){root.hidden=true;const t=document.querySelector(`[data-badcode-open="${w}"]`);if(t)t.setAttribute('aria-expanded','false');return;}
+      if(a==='back')goBack(st);
+    }
+    render(w);
+    // Keep the active question in view without scrolling the whole app to its bottom.
+    if(st.step!=='codes'&&st.step!=='questions')root.scrollIntoView({block:'nearest'});
+  });
 })();
 </script>
 
