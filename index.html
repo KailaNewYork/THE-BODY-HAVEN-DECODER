@@ -5537,6 +5537,61 @@ body:has(#prompt-library-inline-results.haven-eight-chart-active:not([hidden])) 
 @media(max-width:700px){.haven-main-accordion>summary{padding:13px 12px;min-height:56px;font-size:1rem}.haven-main-accordion-body{padding:0 8px 12px}.haven-main-accordion-body>.haven-prep-section{padding:12px}}
 </style>
 <style>#check-list-chi[hidden],#chi-check-reference[hidden]{display:none!important}</style>
+<style id="belief-checkpoint-style">
+#belief-checkpoint .belief-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:12px;}
+#belief-checkpoint .belief-grid .quick-start-card-static{width:100%;min-width:0;min-height:0;text-align:left;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:0;}
+#belief-checkpoint .belief-grid .quick-start-title{overflow-wrap:anywhere;line-height:1.3;}
+#belief-checkpoint .belief-grid .quick-start-title-sub{margin-top:4px;margin-bottom:3px;}
+#belief-checkpoint .belief-grid .quick-start-desc{line-height:1.42;}
+#belief-checkpoint .power-modern-filters{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0;}
+#belief-checkpoint .power-modern-active{border-color:#d8b56a!important;background:rgba(216,181,106,.18)!important;color:#f5dfaa!important;}
+#belief-checkpoint .power-modern-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;}
+#belief-checkpoint .power-modern-choice{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:10px;min-width:0;width:100%;min-height:58px;text-align:left;padding:14px 12px;background:rgba(255,255,255,.04);border:1px solid rgba(216,181,106,.18);border-radius:14px;cursor:pointer;}
+#belief-checkpoint .power-modern-choice>strong{font-weight:500;line-height:1.38;letter-spacing:normal;overflow-wrap:anywhere;}
+#belief-checkpoint .power-modern-number,#belief-checkpoint .power-modern-arrow{color:#f5dfaa;font-weight:700;}
+#belief-checkpoint .power-modern-choice:hover,#belief-checkpoint .power-modern-choice:focus-visible{border-color:#d8b56a;background:rgba(216,181,106,.10);}
+#belief-checkpoint h3{color:#f5dfaa;margin:14px 0 10px;line-height:1.3;}
+#belief-checkpoint .belief-actions{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0;}
+#belief-checkpoint .power-modern-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0;}
+#belief-checkpoint .power-modern-value,#belief-checkpoint .power-flow-panel{min-width:0;border:1px solid rgba(216,181,106,.25);background:rgba(255,255,255,.035);border-radius:14px;padding:14px;margin:10px 0;}
+#belief-checkpoint .power-modern-value span{display:block;color:#f5dfaa;font-weight:700;margin-bottom:10px;font-size:.85rem;}
+#belief-checkpoint .power-modern-value strong{font-weight:500;white-space:normal;overflow-wrap:anywhere;line-height:1.45;}
+#belief-checkpoint .power-flow-panel p{margin:0 0 8px;line-height:1.45;}
+#belief-checkpoint .power-flow-panel p:last-child{margin-bottom:0;}
+@media(max-width:650px){#belief-checkpoint .belief-grid,#belief-checkpoint .power-modern-grid,#belief-checkpoint .power-modern-pair{grid-template-columns:1fr;}#belief-checkpoint .belief-actions>button{flex:1 1 130px;}#belief-checkpoint .belief-grid{gap:16px;}}
+#age-detector-section .belief-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:12px;}
+#age-detector-section .belief-grid .quick-start-card-static{width:100%;min-width:0;min-height:0;text-align:left;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:0;}
+#age-detector-section .belief-grid .quick-start-title{overflow-wrap:anywhere;line-height:1.3;}
+#age-detector-section .belief-grid .quick-start-title-sub{margin-top:4px;margin-bottom:3px;}
+#age-detector-section .belief-grid .quick-start-desc{line-height:1.42;}
+#age-detector-section .power-modern-filters{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0;}
+#age-detector-section .power-modern-active{border-color:#d8b56a!important;background:rgba(216,181,106,.18)!important;color:#f5dfaa!important;}
+#age-detector-section .power-modern-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;}
+#age-detector-section .power-modern-choice{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:10px;min-width:0;width:100%;min-height:58px;text-align:left;padding:14px 12px;background:rgba(255,255,255,.04);border:1px solid rgba(216,181,106,.18);border-radius:14px;cursor:pointer;}
+#age-detector-section .power-modern-choice>strong{font-weight:500;line-height:1.38;letter-spacing:normal;overflow-wrap:anywhere;}
+#age-detector-section .power-modern-number,#age-detector-section .power-modern-arrow{color:#f5dfaa;font-weight:700;}
+#age-detector-section .power-modern-choice:hover,#age-detector-section .power-modern-choice:focus-visible{border-color:#d8b56a;background:rgba(216,181,106,.10);}
+#age-detector-section h3{color:#f5dfaa;margin:14px 0 10px;line-height:1.3;}
+#age-detector-section .belief-actions{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0;}
+#age-detector-section .power-modern-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0;}
+#age-detector-section .power-modern-value,#age-detector-section .power-flow-panel{min-width:0;border:1px solid rgba(216,181,106,.25);background:rgba(255,255,255,.035);border-radius:14px;padding:14px;margin:10px 0;}
+#age-detector-section .power-modern-value span{display:block;color:#f5dfaa;font-weight:700;margin-bottom:10px;font-size:.85rem;}
+#age-detector-section .power-modern-value strong{font-weight:500;white-space:normal;overflow-wrap:anywhere;line-height:1.45;}
+#age-detector-section .power-flow-panel p{margin:0 0 8px;line-height:1.45;}
+#age-detector-section .power-flow-panel p:last-child{margin-bottom:0;}
+@media(max-width:650px){#age-detector-section .belief-grid,#age-detector-section .power-modern-grid,#age-detector-section .power-modern-pair{grid-template-columns:1fr;}#age-detector-section .belief-actions>button{flex:1 1 130px;}#age-detector-section .belief-grid{gap:16px;}}
+
+#age-detector-section input,#belief-checkpoint input{width:100%;min-width:0;max-width:100%;margin:8px 0;}
+</style>
+<style>
+.age-definitions-toolbar{display:flex;justify-content:flex-end;margin:0 0 12px;}
+.age-definitions-link{font-size:1rem!important;font-weight:700;padding:12px 20px!important;min-height:44px;color:#f5dfaa;border:1px solid rgba(216,181,106,.65);border-radius:12px;background:rgba(216,181,106,.16);cursor:pointer;white-space:normal;} @media(max-width:650px){.age-definitions-link{width:100%;}}
+.age-definitions-vault-link{min-height:0!important;align-self:start;color:#f5dfaa;font-weight:700;}
+#age-definitions-return[hidden]{display:none!important;}
+.section[data-section="ageself"].active{display:block!important;width:100%;min-width:0;}
+.global-age-control{margin:12px 0!important;}
+.global-age-control summary{padding:3px 0;}
+</style>
 </head>
 <body>
 <div class="shell">
@@ -5559,10 +5614,12 @@ body:has(#prompt-library-inline-results.haven-eight-chart-active:not([hidden])) 
         <button class="dashboard-jump-tab" type="button" onclick="jumpToDashboardGroup('readiness-checkpoint')">The Readiness Checkpoint</button>
         <button class="dashboard-jump-tab" type="button" onclick="jumpToDashboardGroup('grounding-protocol')">The Grounding Protocol</button>
         <button class="dashboard-jump-tab" type="button" onclick="jumpToDashboardGroup('alignment-checkpoint')">The Self Checkpoint</button>
+        <button class="dashboard-jump-tab" type="button" onclick="jumpToDashboardGroup('belief-checkpoint')">The Belief Checkpoint</button>
         <button class="dashboard-jump-tab" type="button" onclick="jumpToDashboardGroup('sensory-checks-section')">The Sensory/Energetic Check</button>
         <button class="dashboard-jump-tab" type="button" onclick="jumpToDashboardGroup('relationship-checkpoint')">The Relationship Checkpoint</button>
         <button class="dashboard-jump-tab" type="button" onclick="jumpToDashboardGroup('prompt-library-home')">The Prompt Library</button>
         <button class="dashboard-jump-tab" type="button" onclick="jumpToDashboardGroup('alignment-clearing-charts')">The Clearing Charts</button>
+        <button class="dashboard-jump-tab" type="button" onclick="jumpToDashboardGroup('age-detector-section')">The Age Detector</button>
         <button class="dashboard-jump-tab" type="button" onclick="jumpToDashboardGroup('alignment-reference-vault')">The Reference Vault</button>
         <button class="dashboard-jump-tab" type="button" onclick="window.location.href='healers-corner.html'">The Healer's Corner</button>
       </div>
@@ -5640,6 +5697,65 @@ Ask: Is this person...?</option>
 
 <!-- AM-I-NESTED-FIX-2026-07-19 -->
 <script>
+const beliefData = [["Trust, Stability and Self-Trust", [["I cannot trust what I believe to be true", "trust in my discernment"], ["choosing myself comes at the expense of my relationships", "freedom to choose myself while maintaining healthy relationships"], ["standing in my truth means losing people", "confidence to stand in my truth"], ["exercising my power creates separation", "confidence to exercise my power while maintaining healthy connections"], ["I cannot trust stability", "trust in stability"], ["every advancement comes with a loss", "openness to advancement without anticipating loss"], ["it is safer to minimize my power", "confidence to express my power safely"], ["I cannot trust what happens when I exercise my authority", "trust in my ability to exercise authority responsibly"], ["I must prepare for disappointment", "openness to positive outcomes"], ["I cannot fully trust my own decisions", "trust in my own decisions"]]], ["Authority, Freedom and Independence", [["I can only experience freedom when the controlling person leaves", "freedom independent of another person’s presence"], ["having authority means being subjected to scrutiny", "confidence to hold authority with healthy boundaries"], ["being powerful means carrying more responsibility without receiving more benefits", "balance between responsibility and reward"], ["exercising my independence jeopardizes my security", "security in my independence"], ["my freedom depends on someone else’s absence", "ownership of my freedom"], ["I must remain unnoticed to maintain my freedom", "freedom while being visible"], ["being visible invites control", "visibility with autonomy and boundaries"], ["I cannot exercise my power without consequences", "confidence to exercise my power responsibly"]]], ["Visibility, Power and Autonomy", [["I have autonomy and power because nobody is watching me", "autonomy and power regardless of who is watching me"], ["when people are watching me, I lose my autonomy and power", "autonomy and power while being seen"], ["my freedom depends on being unnoticed", "freedom while being noticed"], ["visibility compromises my autonomy", "visibility and autonomy together"], ["recognition invites control", "recognition with independence"], ["attention comes with demands", "freedom to receive attention with healthy boundaries"], ["people only notice me when they need something from me", "openness to being valued beyond what I provide"], ["being acknowledged creates obligations", "freedom to receive acknowledgment without obligation"], ["I must remain in the background to maintain my independence", "independence while being visible"], ["my power is safest when it goes unrecognized", "confidence to have my power recognized"], ["I cannot be fully visible and fully autonomous simultaneously", "full visibility and full autonomy"], ["I cannot wield my power openly without losing my freedom", "freedom to wield my power openly"], ["being left alone is the only way I can truly be myself", "freedom to be myself alone or with others"], ["I must minimize my presence to protect my independence", "confidence to express my full presence while retaining independence"]]], ["Responsibility, Competence and Overfunctioning", [["if everything is functioning, everything is fine", "awareness of my needs beyond how well things function"], ["my ability to manage a situation means I should remain in it", "freedom to leave situations that no longer serve me"], ["being needed is the same as being valued", "recognition of my value beyond being needed"], ["my competence obligates me to carry the responsibility", "freedom to choose my responsibilities"], ["because I can handle something, I should tolerate it", "permission to set boundaries regardless of my capacity"], ["I must maintain the stability of an environment, even at my own expense", "balance between stability and my own wellbeing"]]], ["Relationship Preservation", [["every relationship can be transformed into something that works", "acceptance of the limits of my influence in relationships"], ["changing the environment will change the person", "acceptance of people as they are"], ["creating comfort for someone will improve our relationship", "reciprocity in my relationships"], ["there is always something else I can do to make things work", "recognition of shared responsibility in relationships"], ["understanding someone means I should accommodate them", "understanding with healthy boundaries"], ["accepting who someone really is means abandoning who I hoped they could become", "acceptance of reality without obligation to preserve expectations"], ["ending a relationship means I failed to preserve it", "permission to end relationships that no longer serve me"]]], ["Money", [["I have to work hard to deserve money", "permission to receive fair compensation without unnecessary struggle"], ["money is difficult to earn", "openness to sustainable ways of earning money"], ["I cannot make money doing what I love", "confidence in earning through meaningful work"], ["charging for my knowledge diminishes the value of my service", "permission to be compensated for my knowledge and service"], ["I must justify every dollar I charge", "confidence in fair and transparent pricing"], ["I need to lower my prices to be accepted", "confidence in pricing according to value"], ["receiving money makes me selfish", "comfort with receiving money while honoring my values"], ["I must give more than I receive", "balance in giving and receiving"], ["financial ease means I am not working hard enough", "permission to experience financial ease"], ["I will lose money as quickly as I receive it", "confidence in managing and retaining money"], ["wealth will separate me from people I love", "freedom to build wealth while maintaining healthy connections"], ["I cannot trust myself with money", "confidence in responsible financial decisions"]]], ["Age", [["I am too old to start again", "permission to begin again at any age"], ["I have missed my opportunity", "openness to new opportunities"], ["I should have accomplished more by this age", "respect for my own life timeline"], ["my age limits what I can create", "confidence in my creativity at every age"], ["my best years are behind me", "openness to meaningful years ahead"], ["I must catch up with everyone else", "trust in my individual pace"], ["aging makes me less valuable", "recognition of my value at every age"], ["I cannot reinvent myself at this stage of life", "freedom to reinvent myself"], ["I must remain who I was at a younger age", "permission to evolve"], ["I have to prove that age has not diminished me", "acceptance of my present self without proving my worth"]]], ["Body Type and Weight", [["my weight determines my worth", "recognition of my worth independent of weight"], ["my body must look a certain way to be accepted", "acceptance of my body as it is"], ["I cannot feel confident until my weight changes", "permission to feel confident in my present body"], ["I must compare my body to other bodies", "respect for my individual body"], ["my body has failed me when it changes", "compassion for my changing body"], ["I must punish my body to change it", "care and respect for my body"], ["I cannot enjoy clothing unless my body changes", "freedom to enjoy clothing in my present body"], ["I must hide my body to avoid judgment", "comfort with choosing how I present my body"], ["other people get to determine what my body should look like", "autonomy over my body"], ["I cannot trust myself to care for my body", "confidence in caring for my body"]]], ["Beauty", [["I must meet someone else’s beauty standard", "freedom to define beauty for myself"], ["I am only beautiful when others validate me", "appreciation of my own beauty"], ["aging takes away my beauty", "appreciation of beauty throughout life"], ["I must look perfect to be seen", "comfort with being seen without perfection"], ["other people’s beauty diminishes mine", "appreciation of beauty without comparison"], ["I must hide my imperfections", "acceptance of my individual features"], ["being beautiful creates unwanted obligations", "freedom to express beauty without obligation"], ["my appearance determines how much respect I deserve", "recognition of my inherent dignity"], ["I must earn the right to feel beautiful", "permission to feel beautiful now"], ["I cannot be beautiful and powerful at the same time", "confidence in expressing beauty and power together"]]], ["Safety", [["I must always be on guard", "permission to rest when my surroundings are safe"], ["I cannot relax without losing control", "confidence in balancing relaxation and awareness"], ["I am only safe when nobody notices me", "confidence in maintaining boundaries while visible"], ["I must anticipate everyone’s reactions to stay safe", "freedom from managing everyone’s reactions"], ["I cannot trust anyone", "discernment in choosing whom to trust"], ["I must handle everything alone to stay safe", "permission to accept trustworthy support"], ["saying no puts my security at risk", "confidence in setting appropriate boundaries"], ["I must make others comfortable to protect myself", "permission to prioritize my own boundaries"], ["peace is temporary and something bad must follow", "permission to experience peace without anticipating harm"], ["I cannot be safe and independent at the same time", "confidence in pursuing independence with appropriate safeguards"]]], ["Love", [["I must earn love through what I do", "openness to love that is not conditional on service"], ["I must change myself to be loved", "permission to be loved as myself"], ["love requires me to sacrifice my autonomy", "freedom to experience love and autonomy together"], ["I must keep trying even when love is not reciprocated", "recognition of the importance of mutual effort"], ["I cannot be loved if I set boundaries", "confidence in boundaries within loving relationships"], ["I am responsible for another person’s happiness", "respect for each person’s emotional responsibility"], ["if I love someone I must tolerate everything they do", "permission to love while maintaining limits"], ["vulnerability always leads to hurt", "discernment in choosing when and with whom to be vulnerable"], ["people I love will always leave", "openness to stable loving connections"], ["I must settle for the love available to me", "permission to seek reciprocal and fulfilling love"]]], ["Friendship", [["I must be useful to have friends", "openness to friendship based on mutual appreciation"], ["friends only contact me when they need something", "openness to reciprocal friendships"], ["I must tolerate disrespect to maintain friendships", "permission to require respect in friendships"], ["I cannot outgrow a friendship without betraying someone", "permission to evolve and change connections"], ["I must hide my success to keep my friends", "freedom to share success with supportive friends"], ["I must be available whenever a friend needs me", "balance between friendship and personal boundaries"], ["I cannot belong without fitting in", "freedom to belong as myself"], ["I must socialize to prove I care", "freedom to choose meaningful ways of connecting"], ["I cannot trust friends with my accomplishments", "discernment in sharing accomplishments"], ["ending a friendship means I have failed", "acceptance that friendships can change or end"]]], ["Business", [["I must do everything myself for my business to succeed", "permission to build reliable support and systems"], ["my work is only valuable if it takes a long time", "recognition of the value of skill and expertise"], ["I must prove my worth before I charge for my work", "confidence in charging fairly for my work"], ["I must keep prices low so people will buy from me", "confidence in sustainable value-based pricing"], ["making a profit conflicts with my mission", "alignment between purpose and sustainable profit"], ["I must hide my accomplishments to avoid scrutiny", "confidence in sharing accomplishments with appropriate boundaries"], ["success will cost me my freedom", "freedom to build success on sustainable terms"], ["I must launch everything at once to be successful", "permission to grow in manageable stages"], ["I must have everything perfect before I launch", "confidence in launching when adequately prepared"], ["I am responsible for every aspect of my business forever", "permission to delegate responsibly"], ["I cannot be a leader without becoming overwhelmed", "confidence in sustainable leadership"], ["I must discount my knowledge because it comes easily to me", "recognition of the value of my knowledge"]]], ["Family", [["I must maintain family relationships regardless of how I am treated", "permission to choose healthy family boundaries"], ["choosing myself means betraying my family", "freedom to honor myself while respecting others"], ["I am responsible for keeping my family together", "recognition of shared family responsibility"], ["I must earn my place in my family through service", "recognition of my worth independent of service"], ["I must carry the responsibilities other family members avoid", "permission to share or decline responsibilities"], ["I cannot be more successful than my family", "freedom to pursue my own success"], ["I must repeat the relationship patterns I witnessed growing up", "permission to create my own relationship patterns"], ["I must keep family secrets to preserve peace", "discernment and freedom to speak about my own experiences"], ["setting boundaries makes me a bad family member", "confidence in respectful family boundaries"], ["I must forgive in order to maintain contact", "freedom to decide what contact is appropriate"], ["I must make my family comfortable before I can be comfortable", "permission to honor my own needs"], ["I cannot be myself when my family is watching", "confidence in being myself while maintaining boundaries"]]]];
+
+const beliefSources=['Childhood environment','Mother','Father','Siblings','Family environment','School','Friendships','Romantic relationships','Marriage','Workplace','Authority figures','Religious influences','Cultural influences','Personal experiences','Other / not identified'];
+function beliefFresh(){return {step:'category',category:-1,belief:-1,origin:null,source:'',reinforced:[],target:null,location:'',group:-1,stage:-1,parity:'all',ageMode:'origin',ownership:''};}
+let beliefUI=beliefFresh(),beliefHistory=[];
+function beliefGo(step){beliefHistory.push(JSON.parse(JSON.stringify(beliefUI)));beliefUI.step=step;beliefUI.parity='all';renderBeliefCheckpoint();}
+function beliefBack(){if(beliefHistory.length){beliefUI=beliefHistory.pop();renderBeliefCheckpoint();}}
+function beliefReset(){beliefUI=beliefFresh();beliefHistory=[];renderBeliefCheckpoint();}
+function beliefSet(key,value,step){beliefHistory.push(JSON.parse(JSON.stringify(beliefUI)));beliefUI[key]=value;beliefUI.step=step;beliefUI.parity='all';renderBeliefCheckpoint();}
+function beliefFilter(mode){beliefUI.parity=mode;renderBeliefCheckpoint();}
+function beliefList(items){const u=beliefUI;return `<div class="power-modern-filters">${[['odd','Odd'],['even','Even'],['all','Show All']].map(([v,t])=>`<button type="button" class="locations-jumpchip ${u.parity===v?'power-modern-active':''}" aria-pressed="${u.parity===v}" onclick="beliefFilter('${v}')">${t}</button>`).join('')}</div><div class="power-modern-grid">${items.map(([label,call,number],i)=>{const n=number??i+1;return u.parity==='all'||n%2===(u.parity==='odd'?1:0)?`<button type="button" class="power-modern-choice" onclick="${escapeHtml(call)}"><span class="power-modern-number">${n}</span><strong>${escapeHtml(label)}</strong><span class="power-modern-arrow" aria-hidden="true">›</span></button>`:''}).join('')}</div>`;}
+function beliefBtn(label,call){return `<button type="button" class="ghost-btn" onclick="${escapeHtml(call)}">${escapeHtml(label)}</button>`;}
+function beliefAgeLabel(v){return typeof v==='number'?`${v}-year-old self`:v==='present'?'Present self':'Not identified';}
+function beliefCodes(){const u=beliefUI,p=beliefData[u.category][1][u.belief];let loc=u.location.replace(/^my\s+/i,'').toLowerCase();const place=typeof u.target==='number'?`my ${u.target}-year-old self’s ${loc}`:`my ${loc}`;const qualifier=u.ownership==='You'?'':u.ownership.toLowerCase()+' ';return [`I remove the ${qualifier}belief that ${p[0]} from ${place}.`,`I activate the restore code of ${p[1]} in ${place}.`];}
+function renderBeliefCheckpoint(){const panel=document.getElementById('belief-modern-panel');if(!panel)return;const u=beliefUI;let h='';const title=t=>`<h3>${escapeHtml(t)}</h3>`;const detail=(t,v)=>`<p><strong>${escapeHtml(t)}:</strong> ${escapeHtml(v)}</p>`;const action=(k,v,n)=>`beliefSet(${JSON.stringify(k)},${JSON.stringify(v)},${JSON.stringify(n)})`;
+if(u.ageDirect)h+=`<div class="power-flow-panel"><h3>Age Clearing · ${u.target}-year-old self</h3>${beliefBtn('← Return to The Age Detector','ageClearingReturn()')}</div>`;
+if(u.step!=='category')h+=`<div class="belief-actions">${beliefBtn('← Back','beliefBack()')}${beliefBtn('Return to Belief Categories','beliefReset()')}</div>`;
+if(u.category>=0&&u.belief>=0&&u.step!=='belief')h+=`<div class="power-flow-panel">${detail('Selected belief','I believe '+beliefData[u.category][1][u.belief][0]+'.')}</div>`;
+if(u.step==='category'){
+const descriptions=[['What do I believe about trust?','Explore beliefs about self-trust, stability, decisions, loss and disappointment.'],['What do I believe about freedom?','Explore beliefs about authority, independence, responsibility and personal freedom.'],['What do I believe about being seen?','Explore beliefs about recognition, attention, visibility, power and autonomy.'],['What do I believe I must carry?','Explore beliefs about competence, obligations, being needed and maintaining stability.'],['What do I believe about preserving relationships?','Explore beliefs about accommodation, expectations, changing others and letting go.'],["What do I believe about money and receiving?", "Explore earning, receiving, pricing, abundance and financial security."], ["What do I believe about age and timing?", "Explore aging, opportunity, reinvention and expectations about life stages."], ["What do I believe about my body type and weight?", "Explore body acceptance, comparison, comfort and respect for the body."], ["What do I believe about beauty and appearance?", "Explore beauty standards, self-image, attention and validation."], ["What do I believe about safety and protection?", "Explore vigilance, boundaries, trust and safety while being visible."], ["What do I believe about love and intimacy?", "Explore reciprocity, vulnerability, acceptance and relationship expectations."], ["What do I believe about friendship and belonging?", "Explore mutual support, loyalty, connection and independence."], ["What do I believe about business and success?", "Explore ownership, visibility, compensation, leadership and sustainable growth."], ["What do I believe about family and family roles?", "Explore loyalty, inherited expectations, boundaries and responsibility."]];
+h+=`<div class="power-modern-filters" aria-label="Filter belief categories">${[['odd','Odd'],['even','Even'],['all','Show All']].map(([v,t])=>`<button type="button" class="locations-jumpchip ${u.parity===v?'power-modern-active':''}" aria-pressed="${u.parity===v}" onclick="beliefFilter('${v}')">${t}</button>`).join('')}</div><div class="quick-check-grid self-check-grid belief-grid">${beliefData.map((g,i)=>`<button type="button" class="quick-start-card-static ${u.parity!=='all'&&(i+1)%2!==(u.parity==='odd'?1:0)?'added-parity-hidden':''}" onclick="${escapeHtml(action('category',i,'belief'))}"><div class="quick-start-title"><span class="added-parity-number">${i+1}</span>${escapeHtml(g[0])}</div><div class="quick-start-title-sub">Identify: ${escapeHtml(descriptions[i][0])}</div><div class="quick-start-desc">${escapeHtml(descriptions[i][1])}</div></button>`).join('')}</div>`;
+}
+else if(u.step==='belief')h+=title(beliefData[u.category][0])+beliefList(beliefData[u.category][1].map((p,i)=>['I believe '+p[0]+'.',action('belief',i,u.ageDirect?'ownership':'target')]));
+else if(u.step==='target')h+=title('Which version of myself am I clearing?')+beliefList([...(ageClearingContext!==null?[[ageClearingContext+'-year-old self (selected age)',action('target',ageClearingContext,'ownership')]]:[]),['Present self',action('target','present','ownership')],['Past self','beliefGo("past-age")']]);
+else if(u.step==='past-age')h+=title('Enter the age you are clearing')+`<div class="power-flow-panel"><label for="belief-target-age">Age</label><input id="belief-target-age" type="number" min="0" max="150" step="1" inputmode="numeric" placeholder="Enter age" value="${typeof u.target==='number'?u.target:''}"><p id="belief-age-error" role="alert"></p><div class="belief-actions">${beliefBtn('Continue','beliefConfirmAge()')}${beliefBtn('Open The Age Detector','ageDetectorOpenForBelief()')}</div></div>`;
+else if(u.step==='ownership')h+=title('Is this belief yours, absorbed, or inherited?')+detail('Clearing',beliefAgeLabel(u.target))+beliefList(['You','Absorbed','Inherited'].map(v=>[v,action('ownership',v,'location-group')]));
+else if(u.step==='location-group'){h+=title('Find its clearing location')+detail('Clearing',beliefAgeLabel(u.target))+beliefList(getClearingLocationGroups().map((g,i)=>[g.title,g.direct?action('location',g.items[0],'codes'):action('group',i,'location-item'),g.number]));}
+else if(u.step==='location-item'){const g=getClearingLocationGroups()[u.group];h+=title(g.title)+beliefList(g.items.map(v=>[v,action('location',v,'codes')]));}
+else if(u.step==='codes'){const c=beliefCodes();h+=title('Removal and Restoration')+detail('Clearing',beliefAgeLabel(u.target))+detail('Location',u.location)+`<div class="power-modern-pair"><div class="power-modern-value"><span>REMOVAL CODE</span><strong>${escapeHtml(c[0])}</strong></div><div class="power-modern-value"><span>RESTORE CODE</span><strong>${escapeHtml(c[1])}</strong></div></div><div class="power-flow-panel"><h4>Recheck the belief</h4><p>Does this belief still feel relevant to the selected version of myself?</p><div class="belief-actions">${beliefBtn('Recheck / clear again','beliefGo("location-group")')}${beliefBtn('Clear another age','beliefGo("target")')}${beliefBtn('Return to Belief Categories','beliefReset()')}</div></div>`;}
+panel.innerHTML=h;}
+
+
+function beliefConfirmAge(){const el=document.getElementById('belief-target-age');const n=Number(el.value);if(el.value.trim()===''||!Number.isInteger(n)||n<0||n>150){document.getElementById('belief-age-error').textContent='Enter a whole age from 0 to 150.';return;}beliefSet('target',n,'ownership');}
+let ageClearingContext=null;
+function ageClearingLocation(value){const loc=String(value||'').trim().replace(/^my\s+/i,'');if(Number.isInteger(ageClearingContext)&&ageClearingContext>=0)return `my ${ageClearingContext}-year-old self’s ${loc||'______'}`;return loc?(/^my\s/i.test(String(value).trim())?String(value).trim():'my '+loc):'my ______';}
+const ageChartOptions=[['belief','The Belief Checkpoint'],['power','Power Blocks'],['core','Core Blocks'],['wounds','Wound Clearings'],['traumas','Trauma Clearings'],['elemental','The Elemental Alignment Chart'],['charta','Universal Chart A'],['chartb','Universal Chart B'],['rootblocks','Root Blocks'],['suppression','Suppression Blocks'],['spells','Control Blocks'],['systemlocks','System Blocks']];
+function ageClearingReturn(){beliefReset();jumpToDashboardGroup('age-detector-section');renderAgeDetector();}
+function ageClearingOpen(key){if(ageDetector.age===null)return;const age=ageDetector.age;ageClearingContext=age;syncGlobalAgeControls();if(key==='belief'){beliefReset();beliefUI.target=age;beliefUI.ageDirect=true;renderBeliefCheckpoint();jumpToDashboardGroup('belief-checkpoint');return;}ageClearingContext=age;havenNestedClear();const resets={power:returnToPowerModernRoot,core:returnToCoreModernRoot,wounds:returnToWoundModernRoot,traumas:returnToTraumaModernRoot,elemental:elementalReset,charta:returnToChartAModernRoot,chartb:returnToChartBModernRoot,rootblocks:returnToRootBlocksRoot,suppression:suppressionReset,spells:controlModernReset,systemlocks:systemModernReset};resets[key]?.();goToSection(key);}
+
+let ageDetector={stage:null,age:null,parity:'all',fromBelief:false};
+function ageDetectorOpenForBelief(){ageDetector={stage:null,age:null,parity:'all',fromBelief:true};renderAgeDetector();jumpToDashboardGroup('age-detector-section');}
+function ageDetectorChooseStage(i){ageDetector.stage=i;ageDetector.age=null;ageDetector.parity='all';renderAgeDetector();}
+function ageDetectorChooseAge(n){ageDetector.age=n;ageDetector.parity='all';renderAgeDetector();}
+function ageDetectorBack(){if(ageDetector.age!==null)ageDetector.age=null;else ageDetector.stage=null;ageDetector.parity='all';renderAgeDetector();}
+function ageDetectorReturn(useAge){if(useAge&&ageDetector.age!==null)beliefSet('target',ageDetector.age,'ownership');ageDetector.fromBelief=false;renderAgeDetector();jumpToDashboardGroup('belief-checkpoint');}
+function ageDetectorList(items){return `<div class="power-modern-filters">${[['odd','Odd'],['even','Even'],['all','Show All']].map(([v,t])=>`<button type="button" class="locations-jumpchip ${ageDetector.parity===v?'power-modern-active':''}" aria-pressed="${ageDetector.parity===v}" onclick="ageDetector.parity='${v}';renderAgeDetector()">${t}</button>`).join('')}</div><div class="power-modern-grid">${items.map(([label,call],i)=>{const n=i+1;return ageDetector.parity==='all'||n%2===(ageDetector.parity==='odd'?1:0)?`<button type="button" class="power-modern-choice" onclick="${escapeHtml(call)}"><span class="power-modern-number">${n}</span><strong>${escapeHtml(label)}</strong><span class="power-modern-arrow" aria-hidden="true">›</span></button>`:''}).join('')}</div>`;}
+function openAgeDefinitions(){
+  goToSection('ageself');
+  const button=document.getElementById('age-definitions-return');
+  if(button)button.hidden=false;
+}
+function returnToAgeDetectorDefinitions(){
+  jumpToDashboardGroup('age-detector-section');
+}
+function renderAgeDetector(){const panel=document.getElementById('age-detector-panel');if(!panel)return;const a=ageDetector;let h=`<div class="age-definitions-toolbar"><button type="button" class="ghost-btn age-definitions-link" onclick="openAgeDefinitions()">Age Definitions →</button></div>`;if(a.stage!==null)h+=`<div class="belief-actions">${beliefBtn('← Back','ageDetectorBack()')}${beliefBtn('Start over','ageDetectorChooseStage(null)')}</div>`;if(a.fromBelief)h+=`<div class="belief-actions">${beliefBtn('Return to Belief Checkpoint','ageDetectorReturn(false)')}</div>`;
+if(a.stage===null)h+=`<h3>Identify the age or stage</h3><p>Which stage of my life am I exploring?</p><p>Use this chart for reflection. It does not establish when a belief or experience actually began.</p>`+ageDetectorList(versionOfSelfAgeLocationRows.map((r,i)=>[r.name+' · '+r.ageRange,`ageDetectorChooseStage(${i})`]));
+else if(a.age===null){const r=versionOfSelfAgeLocationRows[a.stage],start=a.stage*11,end=a.stage===9?150:start+10;h+=`<h3>${escapeHtml(r.name+' · '+r.ageRange)}</h3><p>Identify the age.</p>`+ageDetectorList(Array.from({length:end-start+1},(_,i)=>[`Age ${start+i}`,`ageDetectorChooseAge(${start+i})`]));}
+else h+=`<div class="power-flow-panel"><h3>Selected age: ${a.age}</h3><p>${escapeHtml(versionOfSelfAgeLocationRows[a.stage].name)}</p></div><h3>Which clearing chart do I need?</h3>${a.fromBelief?beliefBtn('Use this age in Belief Checkpoint','ageDetectorReturn(true)'):''}${ageDetectorList(ageChartOptions.map(([key,label])=>[label,`ageClearingOpen('${key}')`]))}<div class="belief-actions">${beliefBtn('Identify another age','ageDetectorBack()')}</div>`;panel.innerHTML=h;}
+
 const elementalData = [
  ['Wood','Growth, direction and movement','Anger','Liver and gallbladder',['Frustration','Resentment','Irritability','Indecision','Feeling stuck','Rigidity'],['Patience','Release of resentment','Calm expression','Clarity','Forward movement','Flexibility']],
  ['Fire','Passion, connection and expression','Joy','Heart and small intestine',['Agitation','Overstimulation','Emotional exhaustion','Impulsivity','Loss of enthusiasm','Disconnection'],['Calm','Steady stimulation','Rest','Intentional action','Renewed interest','Connection']],
@@ -5661,7 +5777,7 @@ function elementalOrigin(x){elementalUI.origin=x;elementalUI.location='';renderE
 function elementalUpdateLocation(v){elementalUI.location=v;const a=elementalStatements();document.getElementById('elemental-remove-phrase').textContent=a[0];document.getElementById('elemental-restore-phrase').textContent=a[1];}
 function openElementalLocation(){elementalUI.locationPicking=true;goToSection('locations');const section=document.querySelector('.section[data-section="locations"]');if(!section)return;let p=document.getElementById('elemental-location-return-guide');if(!p){p=document.createElement('div');p.id='elemental-location-return-guide';p.className='power-location-guide';(section.querySelector('#power-location-return-guide-slot')||section.querySelector('.location-modern-shell')||section).appendChild(p);}p.innerHTML='<strong>Elemental Alignment · Select a Location</strong><p>Select a location to return to your chosen elemental code.</p><button class="ghost-btn" onclick="returnFromElementalLocation()">← Return to Elemental Alignment</button>';}
 function returnFromElementalLocation(v){if(v)elementalUI.location=v;elementalUI.locationPicking=false;document.getElementById('elemental-location-return-guide')?.remove();goToSection('elemental');renderElemental();}
-function renderElemental(){const p=document.getElementById('elemental-panel');if(!p)return;const u=elementalUI,d=elementalData[u.element];let h='';if(u.step===0){h=`<h3>Section A — Select an Element</h3>${elementalChoices(elementalData.map(x=>x[0]+' — '+x[1]),'element',1)}`;}else if(u.step===1){h=`<h3>${d[0]} — ${d[1]}</h3><p>Traditional emotion: ${d[2]} · Traditional organ associations: ${d[3]}</p><h3>Section B — The Elemental State</h3><p>Which description fits your experience?</p>${elementalChoices(elementalStates,'state',2)}`;}else if(u.step===2){h=`<h3>Section C — The Elemental Source</h3><p>${d[0]} · ${u.state}</p><p>Which experience or influence would you like to reflect on?</p>${elementalChoices(elementalSources,'source',3)}`;}else if(u.step===3){h=`<h3>Section D — The Elemental Clearing</h3><p>${d[0]} · ${u.state} · ${escapeHtml(u.source)}</p><h4>Which pattern needs attention?</h4>${elementalChoices(d[4],'pattern',4)}`;}else if(u.step===4){const a=d[4][u.pattern],b=d[5][u.pattern];h=`<h3>${d[0].charAt(0)}${u.pattern+1}. ${a}</h3><div class="power-modern-pair"><div class="power-modern-value"><span>REMOVAL CODE</span><strong>${a}</strong></div><div class="power-modern-value"><span>RESET / RESTORE CODE</span><strong>${b}</strong></div></div><div class="power-flow-panel"><h4>Is this yours, absorbed, or inherited?</h4><div class="power-flow-choices">${['You','Absorbed','Inherited'].map(x=>`<button class="power-flow-option ${u.origin===x?'is-selected':''}" onclick="elementalOrigin('${x}')">${x}</button>`).join('')}</div>${u.origin?`<div class="power-flow-location"><h4>Find its location</h4><button class="ghost-btn" onclick="openElementalLocation()">Open Clearing Location Chart →</button><label for="elemental-location-input">Location found</label><input id="elemental-location-input" value="${escapeHtml(u.location)}" oninput="elementalUpdateLocation(this.value)" placeholder="Enter the location found in the chart"><div class="power-flow-script"><h4>Say this to remove it</h4><p id="elemental-remove-phrase">${escapeHtml(elementalStatements()[0])}</p><h4>Then add the restore code by saying</h4><p id="elemental-restore-phrase">${escapeHtml(elementalStatements()[1])}</p></div></div>`:''}</div>`;}p.innerHTML=`<div class="power-modern-detail">${u.step?`<button class="ghost-btn" onclick="elementalGo(${u.step-1})">${u.step===4?'← Back to Elemental Codes':'← Back'}</button>`:''}${h}<div style="margin-top:18px"><button class="ghost-btn" onclick="elementalReset()">← Return to Elemental Alignment</button></div></div>`;}
+function renderElemental(){const p=document.getElementById('elemental-panel');if(!p)return;const u=elementalUI,d=elementalData[u.element];let h='';if(u.step===0){h=`<h3>Section A — Select an Element</h3>${elementalChoices(elementalData.map(x=>x[0]+' — '+x[1]),'element',1)}`;}else if(u.step===1){h=`<h3>${d[0]} — ${d[1]}</h3><p>Traditional emotion: ${d[2]} · Traditional organ associations: ${d[3]}</p><h3>Section B — The Elemental State</h3><p>Which description fits your experience?</p>${elementalChoices(elementalStates,'state',2)}`;}else if(u.step===2){h=`<h3>Section C — The Elemental Source</h3><p>${d[0]} · ${u.state}</p><p>Which experience or influence would you like to reflect on?</p>${elementalChoices(elementalSources,'source',3)}`;}else if(u.step===3){h=`<h3>Section D — The Elemental Clearing</h3><p>${d[0]} · ${u.state} · ${escapeHtml(u.source)}</p><h4>Which pattern needs attention?</h4>${elementalChoices(d[4],'pattern',4)}`;}else if(u.step===4){const a=d[4][u.pattern],b=d[5][u.pattern];h=`<h3>${d[0].charAt(0)}${u.pattern+1}. ${a}</h3><div class="power-modern-pair"><div class="power-modern-value"><span>REMOVAL CODE</span><strong>${a}</strong></div><div class="power-modern-value"><span>RESET / RESTORE CODE</span><strong>${b}</strong></div></div><div class="power-flow-panel">${inlineClearingSelf()}<h4>Is this yours, absorbed, or inherited?</h4><div class="power-flow-choices">${['You','Absorbed','Inherited'].map(x=>`<button class="power-flow-option ${u.origin===x?'is-selected':''}" onclick="elementalOrigin('${x}')">${x}</button>`).join('')}</div>${u.origin?`<div class="power-flow-location"><h4>Find its location</h4><button class="ghost-btn" onclick="openElementalLocation()">Open Clearing Location Chart →</button><label for="elemental-location-input">Location found</label><input id="elemental-location-input" value="${escapeHtml(u.location)}" oninput="elementalUpdateLocation(this.value)" placeholder="Enter the location found in the chart"><div class="power-flow-script"><h4>Say this to remove it</h4><p id="elemental-remove-phrase">${escapeHtml(elementalStatements()[0])}</p><h4>Then add the restore code by saying</h4><p id="elemental-restore-phrase">${escapeHtml(elementalStatements()[1])}</p></div></div>`:''}</div>`;}p.innerHTML=`<div class="power-modern-detail">${u.step?`<button class="ghost-btn" onclick="elementalGo(${u.step-1})">${u.step===4?'← Back to Elemental Codes':'← Back'}</button>`:''}${h}<div style="margin-top:18px"><button class="ghost-btn" onclick="elementalReset()">← Return to Elemental Alignment</button></div></div>`;}
 </script>
 <script>
 // Glossary rebuild: restore definitions injected for restore-code display.
@@ -5877,7 +5993,7 @@ function woundCategoryMeta() {
 // The chart code remains an identifier, never a substitute for the restoration text.
 function woundSpokenLocation(location) {
   const place = String(location || '').trim();
-  return place ? (/^my\s/i.test(place) ? place : 'my ' + place) : 'my ______';
+  return ageClearingLocation(place);
 }
 function woundSpokenRemove(pair, location, origin) {
   const nested = rootNestedRemoval('wounds', pair.remove, location, origin);
@@ -5913,7 +6029,7 @@ function renderWoundModern() {
       ${pair.title ? `<p>${escapeHtml(categoryLabel)}</p><div class="power-flow-panel"><h4>The Experience — What happened to me?</h4><p>${escapeHtml(pair.experience)}</p><h4>The Wound — What was injured within me?</h4><p>${escapeHtml(pair.wound)}</p><h4>The Protective Response — What did I develop to protect myself?</h4><p>${escapeHtml(pair.protectiveResponse)}</p></div>` : ''}
       <div class="power-modern-pair"><div class="power-modern-value"><span>REMOVAL CODE</span><strong>${escapeHtml(pair.remove || '')}</strong></div><div class="power-modern-value"><span>RESTORE CODE</span><strong>${escapeHtml(pair.restore || '')}</strong></div></div>
       <div class="power-flow-panel">
-        <h4>Is this yours, absorbed, or inherited?</h4>
+        ${inlineClearingSelf()}<h4>Is this yours, absorbed, or inherited?</h4>
         <p>Select one to identify where the wound is coming from.</p>
         <div class="power-flow-choices">${[['you','You'],['absorbed','Absorbed'],['inherited','Inherited']].map(([value,label])=>`<button type="button" class="power-flow-option ${woundBlocksUI.origin===value?'is-selected':''}" aria-pressed="${woundBlocksUI.origin===value}" onclick="setWoundOrigin('${value}')">${label}</button>`).join('')}</div>
         ${woundBlocksUI.origin ? `<div class="power-flow-location">
@@ -6120,7 +6236,7 @@ function traumaCategoryMeta() {
 // The chart code remains an identifier, never a substitute for the restoration text.
 function traumaSpokenLocation(location) {
   const place = String(location || '').trim();
-  return place ? (/^my\s/i.test(place) ? place : 'my ' + place) : 'my ______';
+  return ageClearingLocation(place);
 }
 function traumaSpokenRemove(pair, location, origin) {
   const nested = rootNestedRemoval('traumas', pair.remove, location, origin);
@@ -6155,7 +6271,7 @@ function renderTraumaModern() {
       ${pair.title ? `<p>${escapeHtml(categoryLabel)}</p><div class="power-flow-panel"><h4>The Protective Response — What did I develop to protect myself?</h4><p>${escapeHtml(pair.protectiveResponse)}</p><h4>The Programming — What might I still be carrying?</h4><p>This response may have helped me survive or feel protected. I can examine whether it is still needed in my present circumstances without giving up necessary protection. These statements are for reflection, not treatment. I do not need to revisit the experience.</p>${pair.experience ? `<details><summary>Experience reference</summary><p>${escapeHtml(pair.eventTitle)}</p><p>${escapeHtml(pair.experience)}</p></details>` : ''}</div>` : ''}
       <div class="power-modern-pair"><div class="power-modern-value"><span>REMOVAL CODE</span><strong>${escapeHtml(pair.remove || '')}</strong></div><div class="power-modern-value"><span>RESET / RESTORE CODE</span><strong>${escapeHtml(pair.restore || '')}</strong></div></div>
       <div class="power-flow-panel">
-        <h4>Is this yours, absorbed, or inherited?</h4>
+        ${inlineClearingSelf()}<h4>Is this yours, absorbed, or inherited?</h4>
         <p>Choose the origin that fits your own reflection; this is not a determination of trauma origin.</p>
         <div class="power-flow-choices">${[['you','You'],['absorbed','Absorbed'],['inherited','Inherited']].map(([value,label])=>`<button type="button" class="power-flow-option ${traumaBlocksUI.origin===value?'is-selected':''}" aria-pressed="${traumaBlocksUI.origin===value}" onclick="setTraumaOrigin('${value}')">${label}</button>`).join('')}</div>
         ${traumaBlocksUI.origin ? `<div class="power-flow-location">
@@ -6395,10 +6511,12 @@ function installHavenDashboardAccordions(){
     ['readiness-checkpoint','The Readiness Checkpoint'],
     ['grounding-protocol','The Grounding Protocol'],
     ['self-check-section','The Self Checkpoint'],
+    ['belief-checkpoint','The Belief Checkpoint'],
     ['sensory-checks-section','The Sensory/Energetic Check'],
     ['relationship-checkpoint-section','The Relationship Checkpoint'],
     ['prompt-library-home','The Prompt Library'],
     ['alignment-clearing-charts','The Clearing Charts'],
+    ['age-detector-section','The Age Detector'],
     ['alignment-reference-vault','The Reference Vault']
   ];
   const all=[];
@@ -6426,30 +6544,46 @@ function installHavenDashboardAccordions(){
       body.append(target);
     }
     all.push(details);
-    details.addEventListener('toggle',()=>{
-      if(!details.open || window.havenExpandAllInProgress)return;
-      all.forEach(other=>{if(other!==details&&other.open)other.open=false;});
-    });
+    // Each group is independent; opening a panel never closes another group.
   }
   groups.forEach(g=>build(...g));
   window.openHavenDashboardGroup=function(id){
     const target=document.getElementById(id);
     const details=target&&target.closest('.haven-main-accordion');
-    if(details){all.forEach(other=>{if(other!==details)other.open=false});details.open=true;}
+    if(details)details.open=true;
     return details||target;
   };
-  const controls=document.createElement('div');
-  controls.className='haven-accordion-controls';
-  controls.style.cssText='display:flex;justify-content:flex-end;gap:9px;margin:12px 0;flex-wrap:wrap';
-  controls.innerHTML='<button type="button" class="ghost-btn" id="haven-expand-all">Expand All</button><button type="button" class="ghost-btn" id="haven-collapse-all">Collapse All</button>';
-  root.insertBefore(controls,root.firstChild);
-  controls.querySelector('#haven-expand-all').addEventListener('click',()=>{window.havenExpandAllInProgress=true;all.forEach(d=>d.open=true);setTimeout(()=>{window.havenExpandAllInProgress=false},50)});
-  controls.querySelector('#haven-collapse-all').addEventListener('click',()=>all.forEach(d=>d.open=false));
+  const boxDefs=[
+    ['foundation',['readiness-checkpoint','grounding-protocol','self-check-section']],
+    ['insight',['belief-checkpoint','sensory-checks-section','relationship-checkpoint-section']],
+    ['tools',['prompt-library-home','alignment-clearing-charts','age-detector-section','alignment-reference-vault']]
+  ];
+  root.classList.add('independent-dashboard-groups');
+  boxDefs.forEach(([name,ids])=>{
+    const box=document.createElement('div');
+    box.className='dashboard-section-box dashboard-section-box--'+name;
+    const controls=document.createElement('div');
+    controls.className='haven-accordion-controls';
+    controls.innerHTML='<button type="button" class="ghost-btn" data-group-expand>Expand All</button><button type="button" class="ghost-btn" data-group-collapse>Collapse All</button>';
+    const heading=document.createElement('h2');
+    heading.className='dashboard-group-title';
+    heading.id='dashboard-group-title-'+name;
+    heading.textContent={foundation:'The Starting Point',insight:'Discovery and Awareness',tools:'Tools and Resources'}[name];
+    box.setAttribute('role','group');
+    box.setAttribute('aria-labelledby',heading.id);
+    controls.prepend(heading);
+    box.append(controls);
+    const panels=all.filter(panel=>ids.includes(panel.dataset.havenGroup));
+    panels.forEach(panel=>box.append(panel));
+    controls.querySelector('[data-group-expand]').addEventListener('click',()=>panels.forEach(panel=>panel.open=true));
+    controls.querySelector('[data-group-collapse]').addEventListener('click',()=>panels.forEach(panel=>panel.open=false));
+    root.append(box);
+  });
   // The outer dashboard becomes short on opening; the original internal drilldowns remain unchanged.
 }
 
 function renderQuickStart() {
-  const renderCard = (item) => item.tab === 'cupintro' ? `
+  const renderCard = (item) => item.tab === 'ageself' ? `<button type="button" class="quick-start-card-static age-definitions-vault-link" data-tab="ageself">Age/Stage Location Chart →</button>` : item.tab === 'cupintro' ? `
           <div class="quick-start-card-static cup-dashboard-card" role="group" aria-label="The Cup: What Should You Do With It?">
             <div class="quick-start-title">${formatQuickTitle(item.label)}</div>
             <div class="quick-start-desc">${item.desc}</div>
@@ -6516,6 +6650,10 @@ function renderQuickStart() {
             <button class="quick-start-card-static" type="button" data-badcode-open="self" aria-expanded="false"><div class="quick-start-title">Bad Code — Self</div><div class="quick-start-title-sub">Ask: Am I running this code?</div><div class="quick-start-desc">Explore patterns and behaviors within yourself using the question drill-down.</div></button>
             <div class="badcode-workspace" id="badcode-self" hidden></div>
           </div>
+        </div>
+
+        <div class="checkpoint-split-section" id="belief-checkpoint">
+          <div id="belief-modern-panel"></div>
         </div>
 
         <div class="checkpoint-split-section" id="sensory-checks-section">
@@ -6687,9 +6825,9 @@ function renderQuickStart() {
       <div class="prompt-library-landing" id="prompt-library-home">
           <div class="pill dashboard-subsection-pill">The Prompt Library</div>
           <p class="prompt-library-tagline">Not sure what to ask? Find an everyday question, then use the same numbered Odd or Even chart system to locate your Quick Link and chart.</p>
-          <div class="prompt-library-group-list" id="prompt-library-group-list">
+          <div class="power-modern-filters prompt-scope-filters" role="group" aria-label="Filter libraries by number"><button type="button" class="locations-jumpchip" aria-pressed="false" onclick="promptScopeFilter(this,'libraries','odd')">Odd</button><button type="button" class="locations-jumpchip" aria-pressed="false" onclick="promptScopeFilter(this,'libraries','even')">Even</button><button type="button" class="locations-jumpchip power-modern-active" aria-pressed="true" onclick="promptScopeFilter(this,'libraries','all')">Show All</button></div><div class="prompt-library-group-list" id="prompt-library-group-list">
             <div class="prompt-library-group haven-eight-collection" id="haven-eight-collection">
-              <h2 class="prompt-library-group-title">The Eight Parts of Me Check In</h2>
+              <h2 class="prompt-library-group-title"><span class="added-parity-number">1</span>The Eight Parts of Me Check In</h2>
               <p class="prompt-library-group-description">The Complete Interactive Check-In Library</p>
               <button type="button" class="prompt-library-intro-link" onclick="havenEightShowIntro()"><span class="haven-intro-two-line"><span>Read the Introduction</span><span>The Eight Parts of Me Check In</span></span> <span aria-hidden="true">→</span></button>
               <div id="haven-eight-inline-intro" class="cup-panel prompt-intro-page" hidden>
@@ -6711,11 +6849,11 @@ function renderQuickStart() {
                 <p><strong>The purpose is to develop a relationship with each of your eight parts.</strong></p>
                 <button class="cup-btn" type="button" onclick="havenEightCloseIntro()">← Return to Categories</button>
               </div>
-              <div class="haven-eight-cover" id="haven-eight-cover"><h3 class="haven-eight-group-label">Software</h3><div class="prompt-library-home-grid" aria-label="Software Eight Parts Check-In"><button type="button" class="prompt-library-home-category" onclick="havenEightOpenPart(0)"><span class="prompt-library-home-category-copy"><strong>Higher Self</strong><small>Expanded awareness and inner guidance</small></span><span class="prompt-library-arrow" aria-hidden="true">›</span></button><button type="button" class="prompt-library-home-category" onclick="havenEightOpenPart(1)"><span class="prompt-library-home-category-copy"><strong>Soul Traveler</strong><small>Soul journey, experiences and lessons</small></span><span class="prompt-library-arrow" aria-hidden="true">›</span></button><button type="button" class="prompt-library-home-category" onclick="havenEightOpenPart(2)"><span class="prompt-library-home-category-copy"><strong>Shadow</strong><small>Hidden and unacknowledged aspects of self</small></span><span class="prompt-library-arrow" aria-hidden="true">›</span></button><button type="button" class="prompt-library-home-category" onclick="havenEightOpenPart(3)"><span class="prompt-library-home-category-copy"><strong>Source Self</strong><small>Spiritual connection and essence</small></span><span class="prompt-library-arrow" aria-hidden="true">›</span></button></div><h3 class="haven-eight-group-label">Hardware</h3><div class="prompt-library-home-grid" aria-label="Hardware Eight Parts Check-In"><button type="button" class="prompt-library-home-category" onclick="havenEightOpenPart(4)"><span class="prompt-library-home-category-copy"><strong>Brain</strong><small>Thoughts, attention and information processing</small></span><span class="prompt-library-arrow" aria-hidden="true">›</span></button><button type="button" class="prompt-library-home-category" onclick="havenEightOpenPart(5)"><span class="prompt-library-home-category-copy"><strong>Body</strong><small>Physical needs, sensations and comfort</small></span><span class="prompt-library-arrow" aria-hidden="true">›</span></button><button type="button" class="prompt-library-home-category" onclick="havenEightOpenPart(6)"><span class="prompt-library-home-category-copy"><strong>Heart</strong><small>Emotions, love and connection</small></span><span class="prompt-library-arrow" aria-hidden="true">›</span></button><button type="button" class="prompt-library-home-category" onclick="havenEightOpenPart(7)"><span class="prompt-library-home-category-copy"><strong>Chooser (You)</strong><small>Choices, boundaries and responsibility</small></span><span class="prompt-library-arrow" aria-hidden="true">›</span></button></div></div>
+              <div class="haven-eight-cover" id="haven-eight-cover"><h3 class="haven-eight-group-label">Software</h3><div class="prompt-library-home-grid" aria-label="Software Eight Parts Check-In"><button type="button" class="prompt-library-home-category" onclick="havenEightOpenPart(0)"><span class="prompt-library-home-category-copy"><strong><span class="added-parity-number">1</span>Higher Self</strong><small>Expanded awareness and inner guidance</small></span><span class="prompt-library-arrow" aria-hidden="true">›</span></button><button type="button" class="prompt-library-home-category" onclick="havenEightOpenPart(1)"><span class="prompt-library-home-category-copy"><strong><span class="added-parity-number">2</span>Soul Traveler</strong><small>Soul journey, experiences and lessons</small></span><span class="prompt-library-arrow" aria-hidden="true">›</span></button><button type="button" class="prompt-library-home-category" onclick="havenEightOpenPart(2)"><span class="prompt-library-home-category-copy"><strong><span class="added-parity-number">3</span>Shadow</strong><small>Hidden and unacknowledged aspects of self</small></span><span class="prompt-library-arrow" aria-hidden="true">›</span></button><button type="button" class="prompt-library-home-category" onclick="havenEightOpenPart(3)"><span class="prompt-library-home-category-copy"><strong><span class="added-parity-number">4</span>Source Self</strong><small>Spiritual connection and essence</small></span><span class="prompt-library-arrow" aria-hidden="true">›</span></button></div><h3 class="haven-eight-group-label">Hardware</h3><div class="prompt-library-home-grid" aria-label="Hardware Eight Parts Check-In"><button type="button" class="prompt-library-home-category" onclick="havenEightOpenPart(4)"><span class="prompt-library-home-category-copy"><strong><span class="added-parity-number">5</span>Brain</strong><small>Thoughts, attention and information processing</small></span><span class="prompt-library-arrow" aria-hidden="true">›</span></button><button type="button" class="prompt-library-home-category" onclick="havenEightOpenPart(5)"><span class="prompt-library-home-category-copy"><strong><span class="added-parity-number">6</span>Body</strong><small>Physical needs, sensations and comfort</small></span><span class="prompt-library-arrow" aria-hidden="true">›</span></button><button type="button" class="prompt-library-home-category" onclick="havenEightOpenPart(6)"><span class="prompt-library-home-category-copy"><strong><span class="added-parity-number">7</span>Heart</strong><small>Emotions, love and connection</small></span><span class="prompt-library-arrow" aria-hidden="true">›</span></button><button type="button" class="prompt-library-home-category" onclick="havenEightOpenPart(7)"><span class="prompt-library-home-category-copy"><strong><span class="added-parity-number">8</span>Chooser (You)</strong><small>Choices, boundaries and responsibility</small></span><span class="prompt-library-arrow" aria-hidden="true">›</span></button></div></div>
               <div id="haven-eight-workspace" hidden></div>
             </div>
             <div class="prompt-library-group">
-              <h2 class="prompt-library-group-title">Everyday Awareness &amp; Exploration</h2>
+              <h2 class="prompt-library-group-title"><span class="added-parity-number">2</span>Everyday Awareness &amp; Exploration</h2>
               <p class="prompt-library-group-description">Explore everyday body awareness, sensations, energy, emotions, surroundings, and repeating patterns.</p>
               <button type="button" class="prompt-library-intro-link" onclick="openPromptLibraryIntroduction('everyday')"><span class="haven-intro-two-line"><span>Read the Introduction</span><span>Everyday Awareness &amp; Exploration</span></span> <span aria-hidden="true">→</span></button>
               <div class="prompt-library-home-grid" aria-label="Everyday Awareness and Exploration categories">
@@ -6723,7 +6861,7 @@ function renderQuickStart() {
               </div>
             </div>
             ${[9].map(index=>`<div class="prompt-library-group haven-collection-section" aria-label="${escapeHtml(promptCategories[index][0])}">
-              <h2 class="prompt-library-group-title">${escapeHtml(promptCategories[index][0])}</h2>
+              <h2 class="prompt-library-group-title"><span class="added-parity-number">3</span>${escapeHtml(promptCategories[index][0])}</h2>
               <p class="prompt-library-group-description">${escapeHtml(promptCategories[index][1])}</p>
               <div class="haven-collection-actions">
                 <button type="button" class="prompt-library-intro-link" onclick="openPromptLibraryIntroduction('${index===9?'emotional':'physical'}')"><span class="haven-intro-two-line"><span>Read the Introduction</span><span>${escapeHtml(promptCategories[index][0])}</span></span> <span aria-hidden="true">→</span></button>
@@ -6733,7 +6871,7 @@ function renderQuickStart() {
               </div>
             </div>`).join('')}
             ${[10].map(index=>`<div class="prompt-library-group haven-collection-section" aria-label="${escapeHtml(promptCategories[index][0])}">
-              <h2 class="prompt-library-group-title">${escapeHtml(promptCategories[index][0])}</h2>
+              <h2 class="prompt-library-group-title"><span class="added-parity-number">4</span>${escapeHtml(promptCategories[index][0])}</h2>
               <p class="prompt-library-group-description">${escapeHtml(promptCategories[index][1])}</p>
               <div class="haven-collection-actions">
                 <button type="button" class="prompt-library-intro-link" onclick="openPromptLibraryIntroduction('${index===9?'emotional':'physical'}')"><span class="haven-intro-two-line"><span>Read the Introduction</span><span>${escapeHtml(promptCategories[index][0])}</span></span> <span aria-hidden="true">→</span></button>
@@ -6743,7 +6881,7 @@ function renderQuickStart() {
               </div>
             </div>`).join('')}
             <div class="prompt-library-group haven-collection-section" id="haven-hidden-collection">
-              <h2 class="prompt-library-group-title">The Hidden Patterns Library</h2>
+              <h2 class="prompt-library-group-title"><span class="added-parity-number">5</span>The Hidden Patterns Library</h2>
               <p class="prompt-library-group-description">Discover What Lies Beneath the Surface.</p>
               <button type="button" class="prompt-library-intro-link" onclick="havenHiddenIntro(true)"><span class="haven-intro-two-line"><span>Read the Introduction</span><span>The Hidden Patterns Library</span></span><span aria-hidden="true">→</span></button>
               <div id="haven-hidden-intro" class="cup-panel prompt-intro-page" hidden>
@@ -6760,7 +6898,7 @@ function renderQuickStart() {
               <div id="haven-hidden-workspace" hidden></div>
             </div>
             <div class="prompt-library-group haven-collection-section" id="haven-location-collection">
-              <h2 class="prompt-library-group-title">Location &amp; Space Clearing</h2>
+              <h2 class="prompt-library-group-title"><span class="added-parity-number">6</span>Location &amp; Space Clearing</h2>
               <p class="prompt-library-group-description">Explore homes, rooms, workplaces, vehicles, venues, and other places through location-specific questions.</p>
               <button type="button" class="prompt-library-intro-link" onclick="havenLocationIntro(true)"><span class="haven-intro-two-line"><span>Read the Introduction</span><span>Location &amp; Space Clearing</span></span><span aria-hidden="true">→</span></button>
               <div id="haven-location-intro" class="cup-panel prompt-intro-page" hidden>
@@ -6832,6 +6970,7 @@ function renderQuickStart() {
         ${clearingChartCards.map(renderCard).join('')}
       </div>
 
+      <div class="checkpoint-split-section" id="age-detector-section"><div id="age-detector-panel"></div></div>
       <div class="pill dashboard-section-pill" id="alignment-reference-vault">The Reference Vault</div>
       <div class="main-section-grid more-section-grid">
         ${referenceVaultCards.map(renderCard).join('')}
@@ -6841,6 +6980,8 @@ function renderQuickStart() {
 
     </div>`;
   installHavenDashboardAccordions();
+  renderBeliefCheckpoint();
+  renderAgeDetector();
   // Sensory/Energetic Regulation — additive. Other regulation branches are starter suggestions pending review.
   const regulationTool = document.getElementById('sensory-regulation-tool');
   const regulationOpen = document.getElementById('sensory-regulation-open');
@@ -8094,7 +8235,7 @@ function openPromptLibraryIntroduction(section='everyday'){
   closePromptLibraryIntroduction();
   const suffixes={everyday:'dashboard-intro',emotional:'emotional-intro',physical:'physical-intro'};
   const intro=document.getElementById('prompt-library-'+(suffixes[section]||'dashboard-intro'));
-  const groupIndex={everyday:1,emotional:3,physical:4}[section] ?? 1;
+  const groupIndex={everyday:1,emotional:2,physical:3}[section] ?? 1;
   const groups=landing.querySelectorAll('#prompt-library-group-list > .prompt-library-group');
   const group=groups[groupIndex];
   if(!intro||!group)return;
@@ -8375,6 +8516,8 @@ function closePromptLibraryCategory(){
 function openPromptLibraryCategory(index){havenFindItQuestion='';if(index===9||index===10)havenFindItLanding(index);else promptFinderOpenCategory(index);}
 
 function goToSection(key) {
+  const ageDefinitionsReturn=document.getElementById('age-definitions-return');
+  if(ageDefinitionsReturn)ageDefinitionsReturn.hidden=true;
   const enteringGlossary = key === 'glossary' || key.startsWith('glossary-');
   const priorGlossarySection = getActiveSectionKey();
   if (enteringGlossary && priorGlossarySection && priorGlossarySection !== 'glossary' && !priorGlossarySection.startsWith('glossary-')) {
@@ -8498,13 +8641,13 @@ let havenNestedBlock = null;
 function rootNestedRemoval(chart, block, location, origin) {
   if (!havenNestedBlock || havenNestedBlock.chart !== chart) return null;
   const place = String(location || '').trim();
-  const loc = place ? (/^my\s/i.test(place) ? place : 'my ' + place) : 'my ______';
+  const loc = ageClearingLocation(place);
   const qualifier = origin === 'absorbed' || origin === 'inherited' ? origin + ' ' : '';
   return `I remove the ${havenNestedBlock.item.toLowerCase()} of ${qualifier}${String(block).toLowerCase()} from ${loc}.`;
 }
 function rootNestedHeading(chart) { return ''; }
 function havenNestedChartMenu(key) {
-  return `<div class="power-flow-panel haven-nested-picker"><h4>Which clearing chart identifies the specific code?</h4><p>Choose the chart first, then follow its normal drill-down to the clearing location.</p><div class="power-flow-choices">${rootChartOptions().map(([value,label])=>`<button type="button" class="power-flow-option" onclick="havenOpenNestedChart('${key}','${value}')">${label}</button>`).join('')}</div></div>`;
+  return `<div class="power-flow-panel haven-nested-picker">${inlineClearingSelf()}<h4>Which clearing chart identifies the specific code?</h4><p>Choose the chart first, then follow its normal drill-down to the clearing location.</p><div class="power-flow-choices">${rootChartOptions().map(([value,label])=>`<button type="button" class="power-flow-option" onclick="havenOpenNestedChart('${key}','${value}')">${label}</button>`).join('')}</div></div>`;
 }
 function havenNestedRender(chart) { ({power:renderPowerModern,core:renderCoreModern,wounds:renderWoundModern,traumas:renderTraumaModern,charta:renderChartAModern,chartb:renderChartBModern}[chart])(); }
 function havenNestedReset(chart) { ({power:returnToPowerModernRoot,core:returnToCoreModernRoot,wounds:returnToWoundModernRoot,traumas:returnToTraumaModernRoot,charta:returnToChartAModernRoot,chartb:returnToChartBModernRoot}[chart])(); }
@@ -8552,7 +8695,7 @@ function renderPowerModern() {
     const block = pair.remove || '';
     const restore = pair.restore || '';
     const place = powerBlocksUI.location.trim();
-    const possessiveLocation = place ? (/^my\s/i.test(place) ? place : 'my ' + place) : 'my ______';
+    const possessiveLocation = ageClearingLocation(place);
     const removePhrase = powerBlocksUI.origin === 'you'
       ? `I remove the ${block} from ${possessiveLocation}.`
       : `I remove the ${powerBlocksUI.origin || '______'} ${block} from ${possessiveLocation}.`;
@@ -8563,7 +8706,7 @@ function renderPowerModern() {
       <h3>${escapeHtml(pair.code)}. ${escapeHtml(block)}</h3>
       <div class="power-modern-pair"><div class="power-modern-value"><span>WHAT TO REMOVE</span><strong>${escapeHtml(block)}</strong></div><div class="power-modern-value"><span>WHAT TO RESTORE</span><strong>${escapeHtml(restore)}</strong></div></div>
       <div class="power-flow-panel">
-        <h4>Is this yours, absorbed, or inherited?</h4>
+        ${inlineClearingSelf()}<h4>Is this yours, absorbed, or inherited?</h4>
         <p>Select one to identify where the block is coming from.</p>
         <div class="power-flow-choices">${[['you','You'],['absorbed','Absorbed'],['inherited','Inherited']].map(([value,label])=>`<button type="button" class="power-flow-option ${powerBlocksUI.origin===value?'is-selected':''}" aria-pressed="${powerBlocksUI.origin===value}" onclick="setPowerOrigin('${value}')">${label}</button>`).join('')}</div>
         ${powerBlocksUI.origin ? `<div class="power-flow-location">
@@ -8630,7 +8773,7 @@ function updatePowerLocation(value) {
   const pair = powerModernPairs().find(p => String(p.code) === powerBlocksUI.code);
   if (!pair) return;
   const place = String(value || '').trim();
-  const loc = place ? (/^my\s/i.test(place) ? place : 'my ' + place) : 'my ______';
+  const loc = ageClearingLocation(place);
   const remove = powerBlocksUI.origin === 'you'
     ? `I remove the ${pair.remove} from ${loc}.`
     : `I remove the ${powerBlocksUI.origin} ${pair.remove} from ${loc}.`;
@@ -8726,7 +8869,7 @@ function renderCoreModern() {
     const block = pair.remove || '';
     const restore = pair.restore || '';
     const place = coreBlocksUI.location.trim();
-    const possessiveLocation = place ? (/^my\s/i.test(place) ? place : 'my ' + place) : 'my ______';
+    const possessiveLocation = ageClearingLocation(place);
     const removePhrase = coreBlocksUI.origin === 'you'
       ? `I remove the ${block} from ${possessiveLocation}.`
       : `I remove the ${coreBlocksUI.origin || '______'} ${block} from ${possessiveLocation}.`;
@@ -8737,7 +8880,7 @@ function renderCoreModern() {
       <h3>${escapeHtml(pair.code)}. ${escapeHtml(block)}</h3>
       <div class="power-modern-pair"><div class="power-modern-value"><span>WHAT TO REMOVE</span><strong>${escapeHtml(block)}</strong></div><div class="power-modern-value"><span>WHAT TO RESTORE</span><strong>${escapeHtml(restore)}</strong></div></div>
       <div class="power-flow-panel">
-        <h4>Is this yours, absorbed, or inherited?</h4>
+        ${inlineClearingSelf()}<h4>Is this yours, absorbed, or inherited?</h4>
         <p>Select one to identify where the block is coming from.</p>
         <div class="power-flow-choices">${[['you','You'],['absorbed','Absorbed'],['inherited','Inherited']].map(([value,label])=>`<button type="button" class="power-flow-option ${coreBlocksUI.origin===value?'is-selected':''}" aria-pressed="${coreBlocksUI.origin===value}" onclick="setCoreOrigin('${value}')">${label}</button>`).join('')}</div>
         ${coreBlocksUI.origin ? `<div class="power-flow-location">
@@ -8804,7 +8947,7 @@ function updateCoreLocation(value) {
   const pair = coreModernPairs().find(p => String(p.code) === coreBlocksUI.code);
   if (!pair) return;
   const place = String(value || '').trim();
-  const loc = place ? (/^my\s/i.test(place) ? place : 'my ' + place) : 'my ______';
+  const loc = ageClearingLocation(place);
   const remove = coreBlocksUI.origin === 'you'
     ? `I remove the ${pair.remove} from ${loc}.`
     : `I remove the ${coreBlocksUI.origin} ${pair.remove} from ${loc}.`;
@@ -8911,7 +9054,7 @@ function renderChartAModern() {
     const block = pair.remove || '';
     const restore = pair.restore || '';
     const place = chartABlocksUI.location.trim();
-    const possessiveLocation = place ? (/^my\s/i.test(place) ? place : 'my ' + place) : 'my ______';
+    const possessiveLocation = ageClearingLocation(place);
     const removePhrase = chartABlocksUI.origin === 'you'
       ? `I remove the ${block} from ${possessiveLocation}.`
       : `I remove the ${chartABlocksUI.origin || '______'} ${block} from ${possessiveLocation}.`;
@@ -8922,7 +9065,7 @@ function renderChartAModern() {
       <h3>${escapeHtml(pair.code)}. ${escapeHtml(block)}</h3>
       <div class="power-modern-pair"><div class="power-modern-value"><span>WHAT TO REMOVE</span><strong>${escapeHtml(block)}</strong></div><div class="power-modern-value"><span>WHAT TO RESTORE</span><strong>${escapeHtml(restore)}</strong></div></div>
       <div class="power-flow-panel">
-        <h4>Is this yours, absorbed, or inherited?</h4>
+        ${inlineClearingSelf()}<h4>Is this yours, absorbed, or inherited?</h4>
         <p>Select one to identify where the block is coming from.</p>
         <div class="power-flow-choices">${[['you','You'],['absorbed','Absorbed'],['inherited','Inherited']].map(([value,label])=>`<button type="button" class="power-flow-option ${chartABlocksUI.origin===value?'is-selected':''}" aria-pressed="${chartABlocksUI.origin===value}" onclick="setChartAOrigin('${value}')">${label}</button>`).join('')}</div>
         ${chartABlocksUI.origin ? `<div class="power-flow-location">
@@ -8989,7 +9132,7 @@ function updateChartALocation(value) {
   const pair = chartAModernPairs().find(p => String(p.code) === chartABlocksUI.code);
   if (!pair) return;
   const place = String(value || '').trim();
-  const loc = place ? (/^my\s/i.test(place) ? place : 'my ' + place) : 'my ______';
+  const loc = ageClearingLocation(place);
   const remove = chartABlocksUI.origin === 'you'
     ? `I remove the ${pair.remove} from ${loc}.`
     : `I remove the ${chartABlocksUI.origin} ${pair.remove} from ${loc}.`;
@@ -9186,7 +9329,7 @@ function renderChartBModern() {
     const block = pair.remove || '';
     const restore = pair.restore || '';
     const place = chartBBlocksUI.location.trim();
-    const possessiveLocation = place ? (/^my\s/i.test(place) ? place : 'my ' + place) : 'my ______';
+    const possessiveLocation = ageClearingLocation(place);
     const removePhrase = chartBBlocksUI.origin === 'you'
       ? `I remove the ${block} from ${possessiveLocation}.`
       : `I remove the ${chartBBlocksUI.origin || '______'} ${block} from ${possessiveLocation}.`;
@@ -9197,7 +9340,7 @@ function renderChartBModern() {
       <h3>${escapeHtml(pair.code)}. ${escapeHtml(block)}</h3>
       <div class="power-modern-pair"><div class="power-modern-value"><span>WHAT TO REMOVE</span><strong>${escapeHtml(block)}</strong></div><div class="power-modern-value"><span>WHAT TO RESTORE</span><strong>${escapeHtml(restore)}</strong></div></div>
       <div class="power-flow-panel">
-        <h4>Is this yours, absorbed, or inherited?</h4>
+        ${inlineClearingSelf()}<h4>Is this yours, absorbed, or inherited?</h4>
         <p>Select one to identify where the block is coming from.</p>
         <div class="power-flow-choices">${[['you','You'],['absorbed','Absorbed'],['inherited','Inherited']].map(([value,label])=>`<button type="button" class="power-flow-option ${chartBBlocksUI.origin===value?'is-selected':''}" aria-pressed="${chartBBlocksUI.origin===value}" onclick="setChartBOrigin('${value}')">${label}</button>`).join('')}</div>
         ${chartBBlocksUI.origin ? `<div class="power-flow-location">
@@ -9264,7 +9407,7 @@ function updateChartBLocation(value) {
   const pair = chartBModernPairs().find(p => String(p.code) === chartBBlocksUI.code);
   if (!pair) return;
   const place = String(value || '').trim();
-  const loc = place ? (/^my\s/i.test(place) ? place : 'my ' + place) : 'my ______';
+  const loc = ageClearingLocation(place);
   const remove = chartBBlocksUI.origin === 'you'
     ? `I remove the ${pair.remove} from ${loc}.`
     : `I remove the ${chartBBlocksUI.origin} ${pair.remove} from ${loc}.`;
@@ -11022,6 +11165,7 @@ function renderVersionOfSelfAgeLocationSection() {
     <div class="section-head power-head">
       <div class="pill">Age/Stage Location Chart</div>
       <div class="power-head-tools">
+        <button type="button" id="age-definitions-return" class="ghost-btn" hidden onclick="returnToAgeDetectorDefinitions()">← Back to The Age Detector</button>
         <button class="ghost-btn" onclick="goToSection('dashboard')">Back to Home</button>
       </div>
     </div>
@@ -11210,7 +11354,7 @@ function suppressionRestoreStatement(){
  const state=havenBlockFinal.suppression;
  const name=(state.restore||'').trim(),loc=(state.location||'').trim();
  if(!name || !loc)return '';
- const place=/^my\s/i.test(loc)?loc:'my '+loc;
+ const place=ageClearingLocation(loc);
  return `I activate the restore code of the ${name} in ${place}.`;
 }
 /* Same clearing panel pattern as the existing Core and Power Blocks. */
@@ -11223,12 +11367,12 @@ function suppressionMappedRestore(item){
 function suppressionStandardClearing(item){
  const state=havenBlockFinal.suppression;
  const loc=state.location.trim();
- const locationPhrase=loc?(/^my\s/i.test(loc)?loc:'my '+loc):'my ______';
+ const locationPhrase=ageClearingLocation(loc);
  const restore=suppressionMappedRestore(item);
  const clear=state.origin==='you' ? `I clear the ${item} from ${locationPhrase}.` : `I clear the ${state.origin||'______'} ${item} from ${locationPhrase}.`;
  const restoreText=restore?`I activate the restore code of the ${restore} in ${locationPhrase}.`:'';
  return `<div class="power-flow-panel" aria-label="Suppression Block clearing">
-   <h4>Is this yours, absorbed, or inherited?</h4>
+   ${inlineClearingSelf()}<h4>Is this yours, absorbed, or inherited?</h4>
    <p>Select one to identify where the block is coming from.</p>
    <div class="power-flow-choices">${[['you','You'],['absorbed','Absorbed'],['inherited','Inherited']].map(([value,label])=>`<button type="button" class="power-flow-option ${state.origin===value?'is-selected':''}" aria-pressed="${state.origin===value}" onclick="suppressionStandardOrigin('${value}')">${label}</button>`).join('')}</div>
    ${state.origin ? `<div class="power-flow-location">
@@ -11252,7 +11396,7 @@ function suppressionUpdateStatements(){
  const st=suppressionUI;
  const name=suppressionGroups(st.stage)[st.group]?.items?.[st.item]||'';
  const loc=state.location.trim();
- const place=loc?(/^my\s/i.test(loc)?loc:'my '+loc):'my ______';
+ const place=ageClearingLocation(loc);
  const clear=state.origin==='you'?`I clear the ${name} from ${place}.`:`I clear the ${state.origin||'______'} ${name} from ${place}.`;
  const el=document.getElementById('suppression-standard-statement');
  if(el)el.textContent='“'+clearingStatementNoInnerQuotes(clear)+'”';
@@ -11265,13 +11409,13 @@ function suppressionStandardLocation(value){havenBlockFinal.suppression.location
 function systemStandardClearing(item){
  const state=havenBlockFinal.systemlocks;
  const loc=state.location.trim();
- const place=loc?(/^my\s/i.test(loc)?loc:'my '+loc):'my ______';
+ const place=ageClearingLocation(loc);
  const restore=suppressionMappedRestore(item);
  const origin=state.origin==='you'?'':state.origin+' ';
  const clear=`I clear the ${origin}${item} from ${place}.`;
  const restoreText=restore?`I activate the restore code of the ${restore} in ${place}.`:'';
  return `<div class="power-flow-panel" aria-label="System Block clearing">
-   <h4>Is this yours, absorbed, or inherited?</h4>
+   ${inlineClearingSelf()}<h4>Is this yours, absorbed, or inherited?</h4>
    <p>Select one to identify where the block is coming from.</p>
    <div class="power-flow-choices">${[['you','You'],['absorbed','Absorbed'],['inherited','Inherited']].map(([value,label])=>`<button type="button" class="power-flow-option ${state.origin===value?'is-selected':''}" aria-pressed="${state.origin===value}" onclick="systemStandardOrigin('${value}')">${label}</button>`).join('')}</div>
    ${state.origin ? `<div class="power-flow-location">
@@ -11294,7 +11438,7 @@ function systemStandardLocation(value){
  havenBlockFinal.systemlocks.location=value;
  const st=systemModernUI;
  const item=systemModernCharts[st.stage]?.items?.[st.item]||'';
- const loc=value.trim();const place=loc?(/^my\s/i.test(loc)?loc:'my '+loc):'my ______';
+ const loc=value.trim();const place=ageClearingLocation(loc);
  const origin=havenBlockFinal.systemlocks.origin;
  const clear=`I clear the ${origin==='you'?'':origin+' '}${item} from ${place}.`;
  const statement=document.getElementById('system-standard-statement');
@@ -11324,7 +11468,7 @@ function suppressionParity(v){suppressionUI.parity=v;renderSuppressionModern()}
 function suppressionGroupParity(v){suppressionUI.groupParity=v;renderSuppressionModern()}
 function suppressionItemParity(v){suppressionUI.itemParity=v;renderSuppressionModern()}
 function suppressionOrigin(v){suppressionUI.origin=v;renderSuppressionModern()}
-function suppressionSetLocation(v){suppressionUI.location=v;const name=suppressionGroups(suppressionUI.stage)[suppressionUI.group]?.items?.[suppressionUI.item]||'';const loc=v.trim()?(/^my\s/i.test(v.trim())?v.trim():`my ${v.trim()}`):'my ______';const prefix=suppressionUI.origin==='you'?'':suppressionUI.origin+' ';const el=document.getElementById('supp-removal');if(el)el.textContent=`“I remove the ${prefix}${clearingStatementNoInnerQuotes(name)} from ${loc}.”`}
+function suppressionSetLocation(v){suppressionUI.location=v;const name=suppressionGroups(suppressionUI.stage)[suppressionUI.group]?.items?.[suppressionUI.item]||'';const loc=ageClearingLocation(v);const prefix=suppressionUI.origin==='you'?'':suppressionUI.origin+' ';const el=document.getElementById('supp-removal');if(el)el.textContent=`“I remove the ${prefix}${clearingStatementNoInnerQuotes(name)} from ${loc}.”`}
 function suppressionBack(){suppressionDetailStep=1;if(suppressionUI.item>=0)suppressionUI.item=-1;else if(suppressionUI.group>=0)suppressionUI.group=-1;else suppressionUI.stage=-1;renderSuppressionModern()}
 function suppressionReset(){suppressionDetailStep=1;suppressionUI.stage=-1;suppressionUI.group=-1;suppressionUI.item=-1;renderSuppressionModern()}
 function suppressionOpenLocation(){suppressionUI.locationPicking=true;goToSection('locations');}
@@ -11395,7 +11539,7 @@ const havenBlockFinal = { suppression:{origin:'',location:''}, systemlocks:{orig
 function havenBlockStatement(key,item){
   const state=havenBlockFinal[key];
   const loc=state.location.trim();
-  const locationPhrase=loc ? (/^my\s/i.test(loc) ? loc : 'my '+loc) : 'my [clearing location]';
+  const locationPhrase=ageClearingLocation(loc);
   const origin=state.origin==='absorbed'?'absorbed ':state.origin==='inherited'?'inherited ':'';
   return `I clear the ${origin}${item} from ${locationPhrase}.`;
 }
@@ -11454,7 +11598,7 @@ function havenStandardRestore(item){
  return '';
 }
 function havenStandardText(key,item){
- const st=havenBlockFinal[key],loc=st.location.trim(),place=loc?(/^my\s/i.test(loc)?loc:'my '+loc):'my ______';
+ const st=havenBlockFinal[key],loc=st.location.trim(),place=ageClearingLocation(loc);
  const prefix=st.origin==='you'?'':st.origin+' ';
  const code=havenStandardRestore(item);
  return {clear:`I clear the ${prefix}${item} from ${place}.`,restore:code?`I activate the restore code of the ${code} in ${place}.`:'No paired restore code is listed for this block. Continue to Clearing Charts if needed.'};
@@ -11690,7 +11834,7 @@ function updateRootBlocksLocation(value) {
   const entry = (rootLayerEntries || [])[rootBlocksUI.index];
   if (!entry) return;
   const place = String(value || '').trim();
-  const loc = place ? (/^my\s/i.test(place) ? place : 'my ' + place) : 'my ______';
+  const loc = ageClearingLocation(place);
   const remove = `I remove the ${entry.name} from ${loc}.`;
   const removal = document.getElementById('root-remove-phrase');
   if (removal) removal.textContent = `“${clearingStatementNoInnerQuotes(remove)}”`;
@@ -12847,7 +12991,7 @@ function havenEightRender(){
  }else if(s.screen==='groups'){
   html+='<p>Choose Software or Hardware, then select the part you want to check in with.</p><div class="locations-jumpbar">'+['Software','Hardware'].map(g=>'<button type="button" class="locations-jumpchip" aria-pressed="'+(s.group===g)+'" onclick="havenEightSetGroup(\''+g+'\')">'+g+'</button>').join('')+'</div>';
   html+='<h3 style="color:#f5dfaa">'+s.group+'</h3><div class="haven-subgrid">';
-  havenEightParts.forEach((part,i)=>{if(part.group===s.group)html+=card(havenEightEsc(part.name),havenEightEsc(part.description),'havenEightChoosePart('+i+')');});html+='</div>';
+  havenEightParts.forEach((part,i)=>{if(part.group===s.group)html+=card('<span class="added-parity-number">'+(i+1)+'</span>'+havenEightEsc(part.name),havenEightEsc(part.description),'havenEightChoosePart('+i+')');});html+='</div>';
  }else if(s.screen==='part'){
   html+='<h3 style="color:#f5dfaa">'+partName+'</h3><p>'+havenEightEsc(p.description)+'</p><p><strong>Purpose:</strong> '+havenEightEsc(p.purpose)+'</p>';
   html+=btn('Open Check-In Questions','havenEightGoto(\'questions\')');
@@ -13071,6 +13215,10 @@ function havenEightSetChartParity(v){havenEightState.chartParity=v;havenEightRen
   if(typeof oldGo==='function')window.goToSection=function(key){
     const target=document.querySelector('.section[data-section="'+key+'"]');
     let anchor=selectedCard;
+    if(key==='ageself' && anchor && anchor.matches('.age-definitions-link,.age-definitions-vault-link')){
+      restoreInactive(null);selectedCard=null;lastDock=null;userClick=false;
+      return oldGo.apply(this,arguments);
+    }
     if(!anchor && lastDock && dash.contains(lastDock) && key!=='dashboard')anchor=lastDock;
     // The root dashboard is represented by #quickStartStatic and is never docked.
     // A location lookup from an in-place Prompt Library chart is a temporary excursion.
@@ -14326,5 +14474,195 @@ body:has(#prompt-library-home .haven-inplace-clearing-section.active) #haven-eig
 <script id="trauma-search-filter-integration">
 (function(){function add(){const f=document.getElementById('section-filter');if(f&&!Array.from(f.options).some(o=>o.value==='traumas')){const o=new Option('Trauma Clearings','traumas');const w=Array.from(f.options).find(o=>o.value==='wounds');if(w)w.after(o);else f.add(o);}}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',add);else add();})();
 </script>
+
+<style id="global-age-mobile-layout">
+.global-age-control{border:1px solid rgba(216,181,106,.25);border-radius:14px;background:rgba(255,255,255,.035);padding:12px;margin:12px 0;min-width:0;grid-column:1/-1;}
+.global-age-control summary{cursor:pointer;color:#f5dfaa;font-weight:700;line-height:1.4;overflow-wrap:normal;}
+.global-age-form{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:12px;}
+.global-age-form input{flex:1 1 85px;width:90px;min-width:0;max-width:150px;margin:0!important;}
+.global-age-form button{flex:1 1 auto;min-width:0;white-space:normal;}
+.global-age-error{color:#f5dfaa;margin:6px 0 0;}
+@media(max-width:700px){
+.section[data-section]:not([data-section="dashboard"]) .power-modern-grid,
+.section[data-section]:not([data-section="dashboard"]) .power-modern-sections,
+#age-detector-section .power-modern-grid,#age-detector-section .power-modern-sections,
+#belief-checkpoint .power-modern-grid {grid-template-columns:minmax(0,1fr)!important;gap:12px!important;}
+.section[data-section] .power-modern-choice,#age-detector-section .power-modern-choice,#belief-checkpoint .power-modern-choice{display:grid!important;grid-template-columns:max-content minmax(0,1fr) max-content!important;align-items:center!important;gap:10px!important;min-width:0!important;width:100%!important;text-align:left!important;padding:14px 12px!important;}
+.section[data-section] .power-modern-choice>strong,#age-detector-section .power-modern-choice>strong,#belief-checkpoint .power-modern-choice>strong{min-width:0!important;text-align:left!important;word-break:normal!important;overflow-wrap:break-word!important;white-space:normal!important;line-height:1.38!important;letter-spacing:normal!important;}
+.section[data-section] .power-modern-number,.section[data-section] .power-modern-category-number,.section[data-section] .power-modern-arrow{white-space:nowrap!important;word-break:normal!important;}
+#age-detector-section .power-modern-shell,#age-detector-section .power-modern-detail,#age-detector-section .power-modern-section-view{min-width:0!important;width:100%!important;padding:10px!important;box-sizing:border-box!important;}
+}
+</style>
+<script id="global-age-session-v2">
+function syncGlobalAgeControls(){
+  document.querySelectorAll('.global-age-control').forEach(bar=>{
+    bar.querySelector('.age-current').textContent=ageClearingContext===null?'Present Self':ageClearingContext+'-year-old self';
+    const input=bar.querySelector('input');if(document.activeElement!==input)input.value=ageClearingContext===null?'':String(ageClearingContext);
+    bar.querySelector('.global-age-error').textContent='';
+  });
+}
+function setGlobalAgeContext(age){
+  if(age!==null&&(!Number.isInteger(age)||age<0||age>150))return;
+  ageClearingContext=age;
+  // Keep the selected belief and clearing step; refresh its generated statements too.
+  beliefUI.target=age===null?'present':age;
+  if(beliefUI.ageDirect&&age===null)beliefUI.ageDirect=false;
+  const renders=[renderPowerModern,renderCoreModern,renderWoundModern,renderTraumaModern,renderChartAModern,renderChartBModern,renderRootBlocksModern,renderSuppressionModern,renderControlModern,renderSystemModern,renderElemental,renderBeliefCheckpoint];
+  renders.forEach(fn=>{try{fn();}catch(e){console.error('Age context refresh:',fn.name,e);}});
+  syncGlobalAgeControls();
+}
+(function(){
+  function install(){
+    const targets=[];
+    const shell=document.querySelector('.shell');if(shell)targets.push(shell);
+    
+    for(const target of targets){
+      if(target.querySelector(':scope > .global-age-control'))continue;
+      const bar=document.createElement('details');bar.className='global-age-control';bar.open=false;
+      bar.innerHTML='<summary><span class="age-selector-copy"><span class="age-selector-title">Clearing Self — Age Selector</span><span class="age-selector-description">Choose your present self or a specific age for your clearing session.</span></span><span class="age-selector-status"><span class="age-current"></span><span class="age-selector-chevron" aria-hidden="true">⌄</span></span></summary><div class="global-age-form"><button type="button" data-global-present>Present Self</button><input type="number" min="0" max="150" step="1" inputmode="numeric" placeholder="Age" aria-label="Age of self to clear"><button type="button" data-global-apply>Set Age</button><button type="button" data-global-detector>Age Detector</button></div><p class="global-age-error" role="alert"></p><p class="sub">The selected age applies to clearing charts until you choose Present Self.</p>';
+      bar.addEventListener('click',e=>{
+        if(e.target.closest('[data-global-present]')){setGlobalAgeContext(null);bar.open=false;}
+        if(e.target.closest('[data-global-apply]')){const input=bar.querySelector('input'),n=Number(input.value);if(!input.value.trim()||!Number.isInteger(n)||n<0||n>150){bar.querySelector('.global-age-error').textContent='Enter a whole age from 0 to 150.';return;}setGlobalAgeContext(n);bar.open=false;}
+        if(e.target.closest('[data-global-detector]')){jumpToDashboardGroup('age-detector-section');bar.open=false;}
+      });
+      const searchPanel=target.querySelector(':scope > .search-panel');if(searchPanel)searchPanel.after(bar);else {const header=target.querySelector(':scope > .hero');if(header)header.after(bar);else target.prepend(bar);}
+      bar.querySelector('.age-current').textContent=ageClearingContext===null?'Present Self':ageClearingContext+'-year-old self';
+      bar.querySelector('input').value=ageClearingContext===null?'':String(ageClearingContext);
+    }
+  }
+  function boot(){install();let pending=false;new MutationObserver(()=>{if(pending)return;pending=true;requestAnimationFrame(()=>{pending=false;install();});}).observe(document.body,{childList:true,subtree:true});}
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot,{once:true});else boot();
+})();
+</script>
+
+<style id="inline-clearing-self-style">
+.inline-clearing-self{margin:0 0 18px;padding:0 0 16px;border-bottom:1px solid rgba(216,181,106,.2)}
+.inline-clearing-self .power-modern-choice{display:grid!important;grid-template-columns:max-content minmax(0,1fr) max-content!important;gap:10px;text-align:left!important;width:100%;min-width:0}
+.inline-clearing-self .power-modern-choice strong{overflow-wrap:normal!important;word-break:normal!important;text-align:left!important}
+.inline-clearing-self .age-inline-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px;margin:10px 0}
+.inline-clearing-self .power-flow-choices{margin:8px 0;gap:8px}
+.inline-clearing-self .age-inline-input{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.inline-clearing-self .age-inline-input input{flex:1 1 100px;min-width:0;width:100px}
+@media(max-width:700px){.inline-clearing-self .age-inline-grid{grid-template-columns:1fr}}
+</style>
+<script id="inline-clearing-self-v3">
+function inlineClearingSelf(){
+ const past=Number.isInteger(ageClearingContext)&&ageClearingContext>=0;
+ return `<div class="inline-clearing-self"><h4>Which version of myself am I clearing?</h4><p>Clearing: <strong>${past?ageClearingContext+'-year-old self':'Present Self'}</strong></p><div class="power-flow-choices"><button type="button" class="power-flow-option ${!past?'is-selected':''}" aria-pressed="${!past}" onclick="setGlobalAgeContext(null)">Present Self</button><button type="button" class="power-flow-option ${past?'is-selected':''}" aria-pressed="${past}" onclick="inlineAgeOpen(this)">Past Self — Identify Age</button></div><div class="inline-age-picker" hidden></div></div>`;
+}
+function inlineAgeOpen(button){const box=button.closest('.inline-clearing-self').querySelector('.inline-age-picker');box.hidden=false;inlineAgeStages(box,'all');}
+function inlineAgeButtons(box,items,parity,handler){
+ return `<div class="power-modern-filters">${[['odd','Odd'],['even','Even'],['all','Show All']].map(([m,t])=>`<button type="button" class="locations-jumpchip ${m===parity?'power-modern-active':''}" data-inline-filter="${m}">${t}</button>`).join('')}</div><div class="age-inline-grid">${items.map(([label,value],i)=>parity==='all'||(i+1)%2===(parity==='odd'?1:0)?`<button type="button" class="power-modern-choice" data-inline-value="${value}"><span class="power-modern-number">${i+1}</span><strong>${escapeHtml(label)}</strong><span class="power-modern-arrow">›</span></button>`:'').join('')}</div>`;
+}
+function inlineAgeStages(box,parity){
+ box.innerHTML=`<h4>Identify the age or stage</h4><div class="age-inline-input"><input type="number" min="0" max="150" step="1" placeholder="Enter known age" aria-label="Age of self"><button type="button" class="ghost-btn" data-inline-apply>Set Age</button></div><p role="alert" class="inline-age-error"></p>${inlineAgeButtons(box,versionOfSelfAgeLocationRows.map((r,i)=>[r.name+' · '+r.ageRange,i]),parity)}`;
+ box.onclick=e=>{const filter=e.target.closest('[data-inline-filter]'),value=e.target.closest('[data-inline-value]');if(filter)inlineAgeStages(box,filter.dataset.inlineFilter);else if(value)inlineAgeYears(box,Number(value.dataset.inlineValue),'all');else if(e.target.closest('[data-inline-apply]')){const raw=box.querySelector('input').value.trim();const age=Number(raw);if(!raw||!Number.isInteger(age)||age<0||age>150){box.querySelector('.inline-age-error').textContent='Enter a whole age from 0 to 150.';return;}setGlobalAgeContext(age);}};
+}
+function inlineAgeYears(box,stage,parity){const start=stage*11,end=stage===9?150:start+10;box.innerHTML=`<button type="button" class="ghost-btn" data-inline-back>← Back to stages</button><h4>${escapeHtml(versionOfSelfAgeLocationRows[stage].name+' · '+versionOfSelfAgeLocationRows[stage].ageRange)}</h4>${inlineAgeButtons(box,Array.from({length:end-start+1},(_,i)=>['Age '+(start+i),start+i]),parity)}`;
+ box.onclick=e=>{const filter=e.target.closest('[data-inline-filter]'),value=e.target.closest('[data-inline-value]');if(filter)inlineAgeYears(box,stage,filter.dataset.inlineFilter);else if(value)setGlobalAgeContext(Number(value.dataset.inlineValue));else if(e.target.closest('[data-inline-back]'))inlineAgeStages(box,'all');};}
+</script>
+<style>.added-parity-hidden{display:none!important}.added-parity-number{color:#f5dfaa;font-weight:700;margin-right:.65em;display:inline-block;vertical-align:baseline;white-space:nowrap}.added-parity-controls{margin:12px 0;grid-column:1/-1}.added-parity-controls[hidden]{display:none!important}</style><script id="additional-parity-filters">(function(){
+const selectors='.quick-check-grid,.main-section-grid,.power-modern-grid,.power-modern-sections,.power-flow-choices,.haven-subgrid,.haven-question-grid,.prompt-library-home-grid,.systems-grid,.sensory-chart-grid,.sensory-emotion-grid,.relationship-chess-route-grid,.relationship-chess-piece-detail-grid,.relationship-chess-nested-grid,.relationship-chess-objective-detail-grid,.location-modern-grid,.haven-protocol-grid,.precheck-grid,.age-inline-grid,.haven-prep-focus-grid';
+const states=new WeakMap();
+function existingFilter(grid){
+ for(let p=grid.previousElementSibling;p;p=p.previousElementSibling){
+ if(p.matches(selectors)||p.matches('h1,h2,h3,h4'))break;
+ const labels=Array.from(p.querySelectorAll('button')).map(b=>b.textContent.trim().toLowerCase());
+ if(labels.includes('odd')&&labels.includes('even'))return true;
+ }
+ return false;
+}
+function scan(){document.querySelectorAll(selectors).forEach(grid=>{
+ const items=Array.from(grid.children).filter(e=>e.matches('button,details,[role="button"],.precheck-item,.rootblock-item'));
+ let st=states.get(grid);
+ if(!st){if(items.length<=5||existingFilter(grid))return;
+ const bar=document.createElement('div');bar.className='power-modern-filters added-parity-controls';bar.setAttribute('aria-label','Filter choices by number');
+ st={bar,mode:'all',items:[]};states.set(grid,st);grid.before(bar);
+ for(const [mode,label] of [['odd','Odd'],['even','Even'],['all','Show All']]){const b=document.createElement('button');b.type='button';b.className='locations-jumpchip';b.textContent=label;b.dataset.mode=mode;b.onclick=()=>{st.mode=mode;apply(st);};bar.append(b);}
+ }
+ if(st.items.length!==items.length||st.items.some((e,i)=>e!==items[i])){st.items=items;st.mode='all';items.forEach((e,i)=>{if(!e.querySelector('.power-modern-number,.power-modern-category-number,.added-parity-number,.haven-prep-focus-num,[class*="-num"],[class*="-code"]')){const n=document.createElement('span');n.className='added-parity-number';n.textContent=String(i+1);const title=e.querySelector('.quick-start-title-main')||e.querySelector('.quick-start-title')||e.querySelector('summary strong,summary h3,summary h4,h3,h4,summary,strong');if(title)title.prepend(n);else e.prepend(n);}});apply(st);}
+ });}
+function apply(st){st.bar.hidden=st.items.length<=5;st.bar.querySelectorAll('button').forEach(b=>{const yes=b.dataset.mode===st.mode;b.classList.toggle('power-modern-active',yes);b.setAttribute('aria-pressed',String(yes));});st.items.forEach((e,i)=>e.classList.toggle('added-parity-hidden',st.items.length>5&&st.mode!=='all'&&(i+1)%2!==(st.mode==='odd'?1:0)));}
+function boot(){scan();let pending=false;new MutationObserver(()=>{if(pending)return;pending=true;requestAnimationFrame(()=>{pending=false;scan();});}).observe(document.body,{childList:true,subtree:true});}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot,{once:true});else boot();
+})();
+</script>
+<style id="prompt-scope-parity-style">.prompt-scope-hidden{display:none!important}.prompt-scope-filters{margin:12px 0;gap:8px}.prompt-library-group-title .added-parity-number,.prompt-library-home-category-copy strong .added-parity-number{display:inline-block!important;vertical-align:baseline;white-space:nowrap;margin-right:.55em}</style>
+<script id="prompt-scope-parity">
+function promptScopeFilter(button,scope,mode){
+ const bar=button.closest('.prompt-scope-filters');
+ if(!bar)return;
+ const items=scope==='parts'?Array.from(bar.parentElement.querySelectorAll('button[onclick^="havenEightOpenPart("]')):Array.from(bar.nextElementSibling.children).filter(e=>e.classList.contains('prompt-library-group'));
+ items.forEach((item,i)=>item.classList.toggle('prompt-scope-hidden',mode!=='all'&&(i+1)%2!==(mode==='odd'?1:0)));
+ bar.querySelectorAll('button').forEach(b=>{const active=b===button;b.classList.toggle('power-modern-active',active);b.setAttribute('aria-pressed',String(active));});
+}
+</script>
+
+<style id="prompt-collection-accordion-style">
+#prompt-library-group-list > .prompt-library-group.prompt-accordion-ready{padding:0!important;overflow:hidden}
+#prompt-library-group-list > .prompt-library-group.prompt-accordion-ready > .prompt-library-group-title{margin:0!important;padding:0!important}
+.prompt-collection-toggle,.prompt-part-toggle{display:flex!important;align-items:center;justify-content:space-between;gap:12px;width:100%;text-align:left;border:0;background:transparent;color:#f5dfaa;font:inherit;font-weight:700;cursor:pointer;padding:18px;line-height:1.35;white-space:normal}
+.prompt-collection-toggle .prompt-toggle-label{min-width:0;overflow-wrap:break-word}
+.prompt-toggle-chevron{flex:0 0 auto;color:#f5dfaa}
+#prompt-library-group-list > .prompt-library-group.prompt-accordion-ready:not(.prompt-accordion-open) > :not(.prompt-library-group-title){display:none!important}
+#prompt-library-group-list > .prompt-accordion-open > :not(.prompt-library-group-title){margin-left:16px;margin-right:16px}
+#prompt-library-group-list > .prompt-accordion-open > :last-child{margin-bottom:16px}
+#prompt-library-group-list > .prompt-accordion-open > .prompt-library-group-title{border-bottom:1px solid rgba(216,181,106,.18)}
+#prompt-library-group-list > .prompt-accordion-open > .prompt-library-group-description{margin-top:14px}
+#haven-eight-cover .haven-eight-group-label.prompt-part-ready{border:1px solid rgba(216,181,106,.25);border-radius:12px;margin:12px 0!important;padding:0!important;background:rgba(255,255,255,.025)}
+#haven-eight-cover .prompt-part-ready:not(.prompt-part-open) + .prompt-library-home-grid{display:none!important}
+.prompt-part-toggle{padding:13px 14px}
+#prompt-library-home:has(#prompt-library-group-list[hidden]) > .prompt-scope-filters{display:none!important}
+body.haven-hidden-focused #haven-hidden-collection > .prompt-library-group-title{display:none!important}
+</style>
+<script id="prompt-collection-accordion">
+(function(){
+function toggleHeading(heading,owner,openClass,buttonClass){
+ const button=document.createElement('button');button.type='button';button.className=buttonClass;button.setAttribute('aria-expanded','false');
+ const label=document.createElement('span');label.className='prompt-toggle-label';while(heading.firstChild)label.appendChild(heading.firstChild);
+ const arrow=document.createElement('span');arrow.className='prompt-toggle-chevron';arrow.setAttribute('aria-hidden','true');arrow.textContent='⌄';button.append(label,arrow);heading.append(button);
+ button.addEventListener('click',()=>{const open=owner.classList.toggle(openClass);button.setAttribute('aria-expanded',String(open));arrow.textContent=open?'⌃':'⌄';});
+}
+function scan(){const list=document.getElementById('prompt-library-group-list');if(!list)return;
+ for(const group of list.children){if(!group.classList.contains('prompt-library-group')||group.classList.contains('prompt-accordion-ready'))continue;const heading=group.querySelector(':scope > .prompt-library-group-title');if(!heading)continue;group.classList.add('prompt-accordion-ready');toggleHeading(heading,group,'prompt-accordion-open','prompt-collection-toggle');}
+ document.querySelectorAll('#haven-eight-cover .haven-eight-group-label:not(.prompt-part-ready)').forEach(h=>{h.classList.add('prompt-part-ready');toggleHeading(h,h,'prompt-part-open','prompt-part-toggle');});
+}
+function boot(){scan();new MutationObserver(scan).observe(document.body,{childList:true,subtree:true});}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot,{once:true});else boot();
+})();
+</script>
+
+<style id="dashboard-section-box-style">
+.dashboard-section-box .haven-accordion-controls button.ghost-btn{color:#f5dfaa;background:rgba(216,181,106,.09);border:1px solid rgba(216,181,106,.24);box-shadow:none;}
+.dashboard-section-box .haven-accordion-controls button.ghost-btn:hover{background:rgba(216,181,106,.16);border-color:rgba(216,181,106,.42);}
+
+.dashboard-section-box .haven-accordion-controls{align-items:center;}
+.dashboard-section-box .dashboard-group-title{margin:0 auto 0 0;color:#f5dfaa;font-family:inherit;font-size:clamp(1.1rem,1.8vw,1.4rem);font-weight:700;line-height:1.25;letter-spacing:normal;}
+@media(max-width:520px){.dashboard-section-box .dashboard-group-title{flex:0 0 100%;margin:0 0 4px;}.dashboard-section-box .haven-accordion-controls{gap:7px;}}
+
+#quickStartStatic .quick-start-full.independent-dashboard-groups{padding:0!important;border:0!important;background:transparent!important;box-shadow:none!important;border-radius:0!important;overflow:visible!important;display:flex;flex-direction:column;gap:18px;}
+#quickStartStatic .independent-dashboard-groups .dashboard-section-box{width:100%;margin:0;padding:18px;border:1px solid rgba(216,181,106,.34);border-radius:20px;background:rgba(17,18,22,.84);box-shadow:var(--shadow);}
+.dashboard-section-box .haven-accordion-controls{display:flex;justify-content:flex-end;gap:9px;margin:0 0 14px;flex-wrap:wrap;}
+.dashboard-section-box .haven-main-accordion{margin:12px 0;}
+.dashboard-section-box .haven-main-accordion:last-child{margin-bottom:0;}
+@media(max-width:700px){#quickStartStatic .independent-dashboard-groups .dashboard-section-box{padding:12px;border-radius:18px;}#quickStartStatic .quick-start-full.independent-dashboard-groups{gap:14px;}}
+</style>
+<style id="age-selector-highlight-style">
+.global-age-control{background:#171512;border:1px solid #a98a50;padding:0;overflow:hidden;margin:14px 0 18px;box-shadow:0 3px 15px rgba(0,0,0,.16)}
+.global-age-control>summary{display:flex!important;align-items:center;justify-content:space-between;gap:14px;padding:16px 18px;background:linear-gradient(110deg,#49391f,#30271b);color:#f5dfaa;list-style:none;min-width:0}
+.global-age-control>summary::-webkit-details-marker{display:none}
+.global-age-control>summary::marker{content:''}
+.global-age-control>summary:focus-visible{outline:2px solid #f5dfaa;outline-offset:-3px}
+.age-selector-copy{display:flex;flex-direction:column;gap:4px;min-width:0}
+.age-selector-title{font-weight:800;font-size:1.06rem;color:#f5dfaa;line-height:1.3}
+.age-selector-description{font-size:.88rem;font-weight:400;line-height:1.4;color:#f4f1ea}
+.age-selector-status{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.age-current{border:1px solid #c4a365;background:#191610;color:#f5dfaa;border-radius:999px;padding:7px 12px;font-size:.84rem;white-space:nowrap}
+.age-selector-chevron{font-size:1.3rem;line-height:1;transition:transform .15s}
+.global-age-control[open] .age-selector-chevron{transform:rotate(180deg)}
+.global-age-control>.global-age-form{margin:14px 16px 0}
+.global-age-control>.global-age-error,.global-age-control>.sub{margin:8px 16px 14px}
+@media(max-width:600px){.global-age-control>summary{align-items:flex-start;flex-wrap:wrap;padding:14px;gap:10px}.age-selector-copy{flex:1 1 100%}.age-selector-status{width:100%;justify-content:space-between}.age-selector-description{font-size:.84rem}}
+</style>
 </body>
 </html>
