@@ -5725,7 +5725,7 @@ else if(u.step==='past-age')h+=title('Enter the age you are clearing')+`<div cla
 else if(u.step==='ownership')h+=title('Is this belief yours, absorbed, or inherited?')+detail('Clearing',beliefAgeLabel(u.target))+beliefList(['You','Absorbed','Inherited'].map(v=>[v,action('ownership',v,'location-group')]));
 else if(u.step==='location-group'){h+=title('Find its clearing location')+detail('Clearing',beliefAgeLabel(u.target))+beliefList(getClearingLocationGroups().map((g,i)=>[g.title,g.direct?action('location',g.items[0],'codes'):action('group',i,'location-item'),g.number]));}
 else if(u.step==='location-item'){const g=getClearingLocationGroups()[u.group];h+=title(g.title)+beliefList(g.items.map(v=>[v,action('location',v,'codes')]));}
-else if(u.step==='codes'){const c=beliefCodes();h+=title('Removal and Restoration')+detail('Clearing',beliefAgeLabel(u.target))+detail('Location',u.location)+`<div class="power-modern-pair"><div class="power-modern-value"><span>REMOVAL CODE</span><strong>${escapeHtml(c[0])}</strong></div><div class="power-modern-value"><span>RESTORE CODE</span><strong>${escapeHtml(c[1])}</strong></div></div><div class="power-flow-panel"><h4>Recheck the belief</h4><p>Does this belief still feel relevant to the selected version of myself?</p><div class="belief-actions">${beliefBtn('Recheck / clear again','beliefGo("location-group")')}${beliefBtn('Clear another age','beliefGo("target")')}${beliefBtn('Return to Belief Categories','beliefReset()')}</div></div>`;}
+else if(u.step==='codes'){const c=beliefCodes();h+=title('Removal and Restoration')+detail('Clearing',beliefAgeLabel(u.target))+detail('Location',u.location)+`<div class="power-modern-pair"><div class="power-modern-value"><span>REMOVAL CODE</span><strong>${escapeHtml(c[0])}</strong></div><div class="power-modern-value"><span>RESTORE CODE</span><haven-source-restore data-origin="${u.ownership}"><strong>${escapeHtml(c[1])}</strong></haven-source-restore></div></div><div class="power-flow-panel"><h4>Recheck the belief</h4><p>Does this belief still feel relevant to the selected version of myself?</p><div class="belief-actions">${beliefBtn('Recheck / clear again','beliefGo("location-group")')}${beliefBtn('Clear another age','beliefGo("target")')}${beliefBtn('Return to Belief Categories','beliefReset()')}</div></div>`;}
 panel.innerHTML=h;}
 
 
@@ -5777,7 +5777,7 @@ function elementalOrigin(x){elementalUI.origin=x;elementalUI.location='';renderE
 function elementalUpdateLocation(v){elementalUI.location=v;const a=elementalStatements();document.getElementById('elemental-remove-phrase').textContent=a[0];document.getElementById('elemental-restore-phrase').textContent=a[1];}
 function openElementalLocation(){elementalUI.locationPicking=true;goToSection('locations');const section=document.querySelector('.section[data-section="locations"]');if(!section)return;let p=document.getElementById('elemental-location-return-guide');if(!p){p=document.createElement('div');p.id='elemental-location-return-guide';p.className='power-location-guide';(section.querySelector('#power-location-return-guide-slot')||section.querySelector('.location-modern-shell')||section).appendChild(p);}p.innerHTML='<strong>Elemental Alignment · Select a Location</strong><p>Select a location to return to your chosen elemental code.</p><button class="ghost-btn" onclick="returnFromElementalLocation()">← Return to Elemental Alignment</button>';}
 function returnFromElementalLocation(v){if(v)elementalUI.location=v;elementalUI.locationPicking=false;document.getElementById('elemental-location-return-guide')?.remove();goToSection('elemental');renderElemental();}
-function renderElemental(){const p=document.getElementById('elemental-panel');if(!p)return;const u=elementalUI,d=elementalData[u.element];let h='';if(u.step===0){h=`<h3>Section A — Select an Element</h3>${elementalChoices(elementalData.map(x=>x[0]+' — '+x[1]),'element',1)}`;}else if(u.step===1){h=`<h3>${d[0]} — ${d[1]}</h3><p>Traditional emotion: ${d[2]} · Traditional organ associations: ${d[3]}</p><h3>Section B — The Elemental State</h3><p>Which description fits your experience?</p>${elementalChoices(elementalStates,'state',2)}`;}else if(u.step===2){h=`<h3>Section C — The Elemental Source</h3><p>${d[0]} · ${u.state}</p><p>Which experience or influence would you like to reflect on?</p>${elementalChoices(elementalSources,'source',3)}`;}else if(u.step===3){h=`<h3>Section D — The Elemental Clearing</h3><p>${d[0]} · ${u.state} · ${escapeHtml(u.source)}</p><h4>Which pattern needs attention?</h4>${elementalChoices(d[4],'pattern',4)}`;}else if(u.step===4){const a=d[4][u.pattern],b=d[5][u.pattern];h=`<h3>${d[0].charAt(0)}${u.pattern+1}. ${a}</h3><div class="power-modern-pair"><div class="power-modern-value"><span>REMOVAL CODE</span><strong>${a}</strong></div><div class="power-modern-value"><span>RESET / RESTORE CODE</span><strong>${b}</strong></div></div><div class="power-flow-panel">${inlineClearingSelf()}<h4>Is this yours, absorbed, or inherited?</h4><div class="power-flow-choices">${['You','Absorbed','Inherited'].map(x=>`<button class="power-flow-option ${u.origin===x?'is-selected':''}" onclick="elementalOrigin('${x}')">${x}</button>`).join('')}</div>${u.origin?`<div class="power-flow-location"><h4>Find its location</h4><button class="ghost-btn" onclick="openElementalLocation()">Open Clearing Location Chart →</button><label for="elemental-location-input">Location found</label><input id="elemental-location-input" value="${escapeHtml(u.location)}" oninput="elementalUpdateLocation(this.value)" placeholder="Enter the location found in the chart"><div class="power-flow-script"><h4>Say this to remove it</h4><p id="elemental-remove-phrase">${escapeHtml(elementalStatements()[0])}</p><h4>Then add the restore code by saying</h4><p id="elemental-restore-phrase">${escapeHtml(elementalStatements()[1])}</p></div></div>`:''}</div>`;}p.innerHTML=`<div class="power-modern-detail">${u.step?`<button class="ghost-btn" onclick="elementalGo(${u.step-1})">${u.step===4?'← Back to Elemental Codes':'← Back'}</button>`:''}${h}<div style="margin-top:18px"><button class="ghost-btn" onclick="elementalReset()">← Return to Elemental Alignment</button></div></div>`;}
+function renderElemental(){const p=document.getElementById('elemental-panel');if(!p)return;const u=elementalUI,d=elementalData[u.element];let h='';if(u.step===0){h=`<h3>Section A — Select an Element</h3>${elementalChoices(elementalData.map(x=>x[0]+' — '+x[1]),'element',1)}`;}else if(u.step===1){h=`<h3>${d[0]} — ${d[1]}</h3><p>Traditional emotion: ${d[2]} · Traditional organ associations: ${d[3]}</p><h3>Section B — The Elemental State</h3><p>Which description fits your experience?</p>${elementalChoices(elementalStates,'state',2)}`;}else if(u.step===2){h=`<h3>Section C — The Elemental Source</h3><p>${d[0]} · ${u.state}</p><p>Which experience or influence would you like to reflect on?</p>${elementalChoices(elementalSources,'source',3)}`;}else if(u.step===3){h=`<h3>Section D — The Elemental Clearing</h3><p>${d[0]} · ${u.state} · ${escapeHtml(u.source)}</p><h4>Which pattern needs attention?</h4>${elementalChoices(d[4],'pattern',4)}`;}else if(u.step===4){const a=d[4][u.pattern],b=d[5][u.pattern];h=`<h3>${d[0].charAt(0)}${u.pattern+1}. ${a}</h3><div class="power-modern-pair"><div class="power-modern-value"><span>REMOVAL CODE</span><strong>${a}</strong></div><div class="power-modern-value"><span>RESET / RESTORE CODE</span><strong>${b}</strong></div></div><div class="power-flow-panel">${inlineClearingSelf()}<h4>Is this yours, absorbed, or inherited?</h4><div class="power-flow-choices">${['You','Absorbed','Inherited'].map(x=>`<button class="power-flow-option ${u.origin===x?'is-selected':''}" onclick="elementalOrigin('${x}')">${x}</button>`).join('')}</div>${u.origin?`<div class="power-flow-location"><h4>Find its location</h4><button class="ghost-btn" onclick="openElementalLocation()">Open Clearing Location Chart →</button><label for="elemental-location-input">Location found</label><input id="elemental-location-input" value="${escapeHtml(u.location)}" oninput="elementalUpdateLocation(this.value)" placeholder="Enter the location found in the chart"><div class="power-flow-script"><h4>Say this to remove it</h4><p id="elemental-remove-phrase">${escapeHtml(elementalStatements()[0])}</p><haven-source-restore data-origin="${u.origin}"><h4>Then add the restore code by saying</h4><p id="elemental-restore-phrase">${escapeHtml(elementalStatements()[1])}</p></haven-source-restore></div></div>`:''}</div>`;}p.innerHTML=`<div class="power-modern-detail">${u.step?`<button class="ghost-btn" onclick="elementalGo(${u.step-1})">${u.step===4?'← Back to Elemental Codes':'← Back'}</button>`:''}${h}<div style="margin-top:18px"><button class="ghost-btn" onclick="elementalReset()">← Return to Elemental Alignment</button></div></div>`;}
 </script>
 <script>
 // Glossary rebuild: restore definitions injected for restore-code display.
@@ -6041,8 +6041,8 @@ function renderWoundModern() {
           <div class="power-flow-script">
             <h4>Say this to remove it</h4>
             <p id="wound-remove-phrase">“${escapeHtml(woundSpokenRemove(pair, woundBlocksUI.location, woundBlocksUI.origin))}”</p>
-            <h4>Then add the restore code by saying</h4>
-            <p id="wound-restore-phrase">“${escapeHtml(woundSpokenRestore(pair, woundBlocksUI.location))}”</p>
+            <haven-source-restore data-origin="${woundBlocksUI.origin}"><h4>Then add the restore code by saying</h4>
+            <p id="wound-restore-phrase">“${escapeHtml(woundSpokenRestore(pair, woundBlocksUI.location))}”</p></haven-source-restore>
           </div>
         </div>` : ''}
       </div>
@@ -6283,8 +6283,8 @@ function renderTraumaModern() {
           <div class="power-flow-script">
             <h4>Say this to remove it</h4>
             <p id="trauma-remove-phrase">“${escapeHtml(traumaSpokenRemove(pair, traumaBlocksUI.location, traumaBlocksUI.origin))}”</p>
-            <h4>Then add the restore code by saying</h4>
-            <p id="trauma-restore-phrase">“${escapeHtml(traumaSpokenRestore(pair, traumaBlocksUI.location))}”</p>
+            <haven-source-restore data-origin="${traumaBlocksUI.origin}"><h4>Then add the restore code by saying</h4>
+            <p id="trauma-restore-phrase">“${escapeHtml(traumaSpokenRestore(pair, traumaBlocksUI.location))}”</p></haven-source-restore>
           </div>
         </div>` : ''}
       </div>
@@ -8718,8 +8718,8 @@ function renderPowerModern() {
           <div id="power-flow-script" class="power-flow-script">
             <h4>Say this to remove it</h4>
             <p id="power-remove-phrase">“${escapeHtml(clearingStatementNoInnerQuotes(rootRemovePhrase || removePhrase))}”</p>
-            <h4>Then add the restore code by saying</h4>
-            <p id="power-restore-phrase">“${escapeHtml(clearingStatementNoInnerQuotes(restorePhrase))}”</p>
+            <haven-source-restore data-origin="${powerBlocksUI.origin}"><h4>Then add the restore code by saying</h4>
+            <p id="power-restore-phrase">“${escapeHtml(clearingStatementNoInnerQuotes(restorePhrase))}”</p></haven-source-restore>
           </div>
         </div>` : ''}
       </div>
@@ -8892,8 +8892,8 @@ function renderCoreModern() {
           <div id="power-flow-script" class="power-flow-script">
             <h4>Say this to remove it</h4>
             <p id="core-remove-phrase">“${escapeHtml(clearingStatementNoInnerQuotes(rootRemovePhrase || removePhrase))}”</p>
-            <h4>Then add the restore code by saying</h4>
-            <p id="core-restore-phrase">“${escapeHtml(clearingStatementNoInnerQuotes(restorePhrase))}”</p>
+            <haven-source-restore data-origin="${coreBlocksUI.origin}"><h4>Then add the restore code by saying</h4>
+            <p id="core-restore-phrase">“${escapeHtml(clearingStatementNoInnerQuotes(restorePhrase))}”</p></haven-source-restore>
           </div>
         </div>` : ''}
       </div>
@@ -9077,8 +9077,8 @@ function renderChartAModern() {
           <div class="power-flow-script">
             <h4>Say this to remove it</h4>
             <p id="charta-remove-phrase">“${escapeHtml(clearingStatementNoInnerQuotes(rootRemovePhrase || removePhrase))}”</p>
-            <h4>Then add the restore code by saying</h4>
-            <p id="charta-restore-phrase">“${escapeHtml(clearingStatementNoInnerQuotes(restorePhrase))}”</p>
+            <haven-source-restore data-origin="${chartABlocksUI.origin}"><h4>Then add the restore code by saying</h4>
+            <p id="charta-restore-phrase">“${escapeHtml(clearingStatementNoInnerQuotes(restorePhrase))}”</p></haven-source-restore>
           </div>
         </div>` : ''}
       </div>
@@ -9352,8 +9352,8 @@ function renderChartBModern() {
           <div class="power-flow-script">
             <h4>Say this to remove it</h4>
             <p id="chartb-remove-phrase">“${escapeHtml(clearingStatementNoInnerQuotes(rootRemovePhrase || removePhrase))}”</p>
-            <h4>Then add the restore code by saying</h4>
-            <p id="chartb-restore-phrase">“${escapeHtml(clearingStatementNoInnerQuotes(restorePhrase))}”</p>
+            <haven-source-restore data-origin="${chartBBlocksUI.origin}"><h4>Then add the restore code by saying</h4>
+            <p id="chartb-restore-phrase">“${escapeHtml(clearingStatementNoInnerQuotes(restorePhrase))}”</p></haven-source-restore>
           </div>
         </div>` : ''}
       </div>
@@ -11384,8 +11384,8 @@ function suppressionStandardClearing(item){
      <div class="power-flow-script">
        <h4>Say this to clear it</h4>
        <p id="suppression-standard-statement">“${escapeHtml(clearingStatementNoInnerQuotes(clear))}”</p>
-       <h4>Then add the restore code by saying</h4>
-       <p id="suppression-restore-statement">${restoreText?'“'+escapeHtml(clearingStatementNoInnerQuotes(restoreText))+'”':'No restore code is assigned to this block in the supplied Suppression chart.'}</p>
+       <haven-source-restore data-origin="${state.origin}"><h4>Then add the restore code by saying</h4>
+       <p id="suppression-restore-statement">${restoreText?'“'+escapeHtml(clearingStatementNoInnerQuotes(restoreText))+'”':'No restore code is assigned to this block in the supplied Suppression chart.'}</p></haven-source-restore>
      </div>
    </div>` : ''}
  </div>`;
@@ -11427,8 +11427,8 @@ function systemStandardClearing(item){
      <div class="power-flow-script">
        <h4>Say this to clear it</h4>
        <p id="system-standard-statement">“${escapeHtml(clearingStatementNoInnerQuotes(clear))}”</p>
-       <h4>Then add the restore code by saying</h4>
-       <p id="system-restore-statement">${restore?'“'+escapeHtml(clearingStatementNoInnerQuotes(restoreText))+'”':'No restore code is assigned to this block in the supplied System chart.'}</p>
+       <haven-source-restore data-origin="${state.origin}"><h4>Then add the restore code by saying</h4>
+       <p id="system-restore-statement">${restore?'“'+escapeHtml(clearingStatementNoInnerQuotes(restoreText))+'”':'No restore code is assigned to this block in the supplied System chart.'}</p></haven-source-restore>
      </div>
    </div>` : ''}
  </div>`;
@@ -14671,5 +14671,54 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 .global-age-control>.global-age-error,.global-age-control>.sub{margin:8px 16px 14px}
 @media(max-width:600px){.global-age-control>summary{align-items:flex-start;flex-wrap:wrap;padding:14px;gap:10px}.age-selector-copy{flex:1 1 100%}.age-selector-status{width:100%;justify-content:space-between}.age-selector-description{font-size:.84rem}}
 </style>
+
+<style id="source-restoration-style">
+haven-source-restore{display:block;min-width:0}
+.source-restore-controls{margin:10px 0;display:grid;gap:10px;color:var(--text);text-align:left}
+.source-restore-controls label{display:block;font-weight:700;color:#f5dfaa}
+.source-restore-controls input{width:100%;min-width:0;box-sizing:border-box;margin-top:6px}
+.source-restore-actions{display:flex;gap:8px;flex-wrap:wrap}
+.source-restore-actions button{flex:1 1 140px;white-space:normal;cursor:pointer}
+.source-restore-result{overflow-wrap:anywhere;line-height:1.45;margin:6px 0;color:var(--text)}
+.source-restore-controls [hidden],haven-source-restore [hidden]{display:none!important}
+</style>
+<script id="source-restoration-protocol">
+// One shared source-specific restoration rule. Removal statements and reference codes remain unchanged.
+function havenSourceRestorePhrase(phrase, name){
+ const source=String(name||'').trim();
+ const possessive=source?(source.endsWith('’s')||source.endsWith("'s")?source:source+'’s'):'the identified person’s';
+ // Only replace the final location target, never words within the restore code itself.
+ const index=String(phrase).toLowerCase().lastIndexOf(' in my ');
+ if(index<0)return '';
+ const prefix=phrase.slice(0,index), location=phrase.slice(index+7).replace(/^\d+-year-old self[’']s\s+/i,'');
+ return prefix+' in '+possessive+' '+location;
+}
+class HavenSourceRestore extends HTMLElement{
+ connectedCallback(){
+  if(this._ready)return;
+  const origin=(this.dataset.origin||'').toLowerCase();
+  if(origin!=='absorbed'&&origin!=='inherited')return;
+  const original=this.querySelector('p,strong');if(!original)return;
+  this._ready=true;original.hidden=true;const heading=this.querySelector('h4');if(heading)heading.hidden=true;
+  const controls=document.createElement('div');controls.className='source-restore-controls';
+  controls.innerHTML='<strong>Restoration is optional</strong><div>Do you choose to use the Restore Code for the identified source?</div><div class="source-restore-actions"><button type="button" class="power-flow-option" aria-pressed="false">Yes — Activate Restore Code</button><button type="button" class="power-flow-option" aria-pressed="false">No — Complete Clearing</button></div><label hidden>Source name or relationship (optional)<input type="text" autocomplete="off" placeholder="Enter name or relationship"></label><p class="source-restore-result" aria-live="polite" hidden></p>';
+  this.append(controls);
+  const [yes,no]=controls.querySelectorAll('button'),label=controls.querySelector('label'),input=controls.querySelector('input'),result=controls.querySelector('p');let choice='';
+  const update=()=>{
+   const raw=original.textContent.trim(), available=/I activate the restore code/i.test(raw);
+   yes.disabled=!available;
+   if(!available){label.hidden=true;result.hidden=false;result.textContent=raw||'No paired restore code is available.';return;}
+   label.hidden=choice!=='yes';result.hidden=!choice;
+   result.textContent=choice==='yes'?(havenSourceRestorePhrase(raw,input.value)||'Identify the clearing location before using the Restore Code.'):choice==='no'?'Clearing complete without restoration.':'';
+  };
+  const choose=value=>{choice=value;for(const [button,key] of [[yes,'yes'],[no,'no']]){button.setAttribute('aria-pressed',String(value===key));button.classList.toggle('is-selected',value===key);}update();};
+  yes.addEventListener('click',()=>choose('yes'));no.addEventListener('click',()=>choose('no'));input.addEventListener('input',update);
+  this._observer=new MutationObserver(update);this._observer.observe(original,{childList:true,characterData:true,subtree:true});update();
+ }
+ disconnectedCallback(){if(this._observer){this._observer.disconnect();this._ready=false;this.querySelector('.source-restore-controls')?.remove();}}
+}
+customElements.define('haven-source-restore',HavenSourceRestore);
+</script>
+
 </body>
 </html>
